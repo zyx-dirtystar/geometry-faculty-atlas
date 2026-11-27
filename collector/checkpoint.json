@@ -1382,6 +1382,16 @@
       "note": "三块分别是具名现行团队、曾经任职人员及过往博士论文；按网页分栏保留，组协作身份另核。"
     },
     {
+      "id": "bielefeld-namedAlternateRole-b81",
+      "school": "bielefeld",
+      "url": "https://www.uni-bielefeld.de/verwaltung/dezernat-sl/wahlen/",
+      "label": "Bielefeld · named appointments, publications and alternatives",
+      "status": "reference",
+      "count": 28,
+      "checked_at": "2026-11-27",
+      "note": "交叉 39 页 2026-06-23 选举公报数学学院职别、IDM 分类、现任 IMW 博士及研究组、CRC 具名刊文和 IRTG 个人博士档。对仍缺个人研究与职级的记具体原因。"
+    },
+    {
       "id": "bielefeld-numGroup-b78",
       "school": "bielefeld",
       "url": "https://www.uni-bielefeld.de/fakultaeten/mathematik/ag/numerik/members/",
@@ -1390,6 +1400,16 @@
       "count": 13,
       "checked_at": "2026-11-27",
       "note": "逐一读当前 13 名具名人员。按个人公开 CV、2026 学术署名和课程核对组页的职级及时间冲突。Storn 现单位 Leipzig，Nowak 的 Kaßmann 旧组记录对应 BI.discrete 现任；博士生按独立分栏。"
+    },
+    {
+      "id": "bielefeld-officialRoleAccess-b81",
+      "school": "bielefeld",
+      "url": "https://www.uni-bielefeld.de/fakultaeten/mathematik/team/personen/akademische_mitarbeitende/",
+      "label": "Bielefeld · 63 individual eKVV responses",
+      "status": "reference",
+      "count": 63,
+      "checked_at": "2026-11-27",
+      "note": "前批 63 条记录均对应不同可读取目录所列的 eKVV ID。逐个直接请求，全返回 HTTP 403。档案内容暂不可读，分组与任课替代资料另记。"
     },
     {
       "id": "bielefeld-openAlexScan-b79",
@@ -1422,6 +1442,56 @@
       "note": "读组负责人、博士后、博士生、旧成员栏目。具名岗位与 TRR 录入对照。"
     },
     {
+      "id": "bielefeld-pers_idm-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/pers_idm.js",
+      "label": "Bielefeld · Current IDM · named staff",
+      "status": "reference",
+      "count": 49,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
+      "id": "bielefeld-pers_idm_ehem-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/pers_idm_ehem.js",
+      "label": "Bielefeld · Former IDM staff",
+      "status": "reference",
+      "count": 5,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
+      "id": "bielefeld-pers_idm_emeriti-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/pers_idm_emeriti.js",
+      "label": "Bielefeld · IDM emeriti",
+      "status": "reference",
+      "count": 3,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
+      "id": "bielefeld-pers_idm_sek-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/pers_idm_sek.js",
+      "label": "Bielefeld · IDM office",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
+      "id": "bielefeld-pruefungsamt-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/pruefungsamt.js",
+      "label": "Bielefeld · Examinations office",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
       "id": "bielefeld-rcmGroup-b78",
       "school": "bielefeld",
       "url": "https://www.uni-bielefeld.de/zwe/fspm/mitglieder/",
@@ -1442,6 +1512,26 @@
       "note": "交叉核读学院研究主题与课题组入口、Voll 和 Bielefeld 公开个人主页、TRR 项目、合作学校、2023–26 BGTS 活动及具名教育、学分公告。组用名录与职级冲突单独保留，历史参会与博士名单不代替当前职位。"
     },
     {
+      "id": "bielefeld-sb_haushalt-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/sb_haushalt.js",
+      "label": "Bielefeld · Budget administration",
+      "status": "reference",
+      "count": 1,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
+      "id": "bielefeld-sek_dekan-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/sek_dekan.js",
+      "label": "Bielefeld · Dean’s office",
+      "status": "reference",
+      "count": 1,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
       "id": "bielefeld-sfb1283-b78",
       "school": "bielefeld",
       "url": "https://www.sfb1283.uni-bielefeld.de/Hostings/member",
@@ -1450,6 +1540,16 @@
       "count": 52,
       "checked_at": "2026-11-27",
       "note": "公开表包含 18 项目负责人、34 Investigator，Mercator Fellow 栏为空。DFG 资助登记为 2017–2026。项目卡用于确认方向和项目身份，历史姓名、院系聘任和退休不由项目网页单独判定。"
+    },
+    {
+      "id": "bielefeld-sfb1283-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/sfb1283.js",
+      "label": "Bielefeld · CRC administrative contact",
+      "status": "reference",
+      "count": 1,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
     },
     {
       "id": "bielefeld-sfb1283Dfg-b78",
@@ -1512,6 +1612,16 @@
       "note": "结构化提取 112 条 CRC 人员卡成员，含项目负责人、研究员、国际伙伴及合作人。逐人凭院系或项目具名工作地点判断，CRC 列名只作联合名单。"
     },
     {
+      "id": "bielefeld-trr358-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/trr358.js",
+      "label": "Bielefeld · TRR administrative public roster",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
+    },
+    {
       "id": "bielefeld-trrCall-b77",
       "school": "bielefeld",
       "url": "https://trr358.math.uni-bielefeld.de/JobOpenings",
@@ -1540,6 +1650,16 @@
       "count": 10,
       "checked_at": "2026-11-27",
       "note": "访问目录 363 个具名档、437 次日期安排。以核对日分出 427 已结束、3 正在访问、7 尚未开始。其单位口径为校际项目。访问不自动归入 Bielefeld 当前任职。"
+    },
+    {
+      "id": "bielefeld-verwaltung-b81",
+      "school": "bielefeld",
+      "url": "https://www.math.uni-bielefeld.de/ekvv/verwaltung.js",
+      "label": "Bielefeld · Academic management",
+      "status": "reference",
+      "count": 1,
+      "checked_at": "2026-11-27",
+      "note": "公开脚本由学校页嵌入。逐一按 eKVV 编号核对。这里仅使用院系分栏和公开名字，职级仍使用具名任职证据。"
     },
     {
       "id": "birmingham-28-geometry-physics",
