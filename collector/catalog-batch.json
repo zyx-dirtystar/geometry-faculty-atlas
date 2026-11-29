@@ -7678,8 +7678,8 @@
     },
     {
       "id": "bristol",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/11 个登记来源，1 条任职或方向待核。 已收录 18 位学者，个人主页 10、CV 5、指标 2。 校方人员查询取得数学 157、物理 195、计算机 167、工程数学 170、土木航空与设计 252、电机电子机械 208 条完整的院系记录。区分教学研究职称、荣休、博士后和空职称；同专题组、校级个人档及具名研究互证，识别黑洞几何、折叠曲面和弹性细丝的相关现任职位。已处理旧计算机名录中的 Neill Campbell，现任 UCL 已入库。Francisco Arana-Herrera 的 Rice 现职已查到；Bristol 招聘或并聘旧条目持续显示，当前状态待核。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/11 个登记来源，0 条任职或方向待核。 已收录 19 位学者，个人主页 11、CV 5、指标 3。 2026-11-30 完成校级公开名册对账。沿用全分页校方人事目录数学 157、物理 195、计算机 167、工程数学 170、土木航空和设计 252、电机电子机械 208 条全类别记录，以及数学分析与几何、数论和相关科研组、院系与本人档。Neill Campbell 已在 UCL 现任名单核实；黑洞几何、曲面折叠和弹性几何研究按具体数学贡献及现聘角色核对。数学专题站返回维护，使用官方人员和数学 Research Areas 替代。末项 Francisco Arana-Herrera 有 Bristol 当前具名 Fellow and Proleptic Lecturer、2026-08-01 起仍进行中的同名 Royal Society 项目（https://research-information.bris.ac.uk/en/projects/francisco-arana-herrera-urf-polygonal-billiards-classic-and-quant/）及学会具名接受记录（https://royalsociety.org/news/2025/11/early-career-fellowships-2025/）。Rice 从 2025 起的现任也有同期记录（https://math.rice.edu/math-department-faculty-start-year）。",
       "rosterLinks": [
         [
           "Academic Staff",
@@ -20833,6 +20833,71 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francisco-arana-herrera",
+      "name": "Francisco Arana-Herrera",
+      "aliases": [
+        "Francisco Andres Arana-Herrera",
+        "Francisco Andres Arana Herrera",
+        "Francisco Arana–Herrera"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Royal Society University Research Fellow and Proleptic Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Francisco-Arana-Herrera-edb2dc48-574c-4b0d-bcd7-925da30527c2/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://farana.rice.edu/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "本人现行主页和 Bristol、Rice、IAS 具名材料无公开 CV 链接；保留主页及发表入口。",
+      "publicationsUrl": "https://farana.rice.edu/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "查到 ORCID 关联且有本人署名 DOI 互证的 OpenAlex 作者档。已记录 type:article 论文数和累计引用。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5004586490",
+          "url": "https://openalex.org/A5004586490",
+          "orcid": "https://orcid.org/0000-0002-6509-0276",
+          "authorApiUrl": "https://api.openalex.org/authors/A5004586490",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5004586490,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-30",
+          "articles": 14,
+          "works": 21,
+          "citations": 143,
+          "hIndex": 8,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Counting hyperbolic multigeodesics with respect to the lengths of individual components and asymptotics of Weil–Petersson volumes",
+          "year": 2022,
+          "url": "https://doi.org/10.2140/gt.2022.26.1291"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Teichmüller spaces, hyperbolic surfaces and geodesic counts",
+          "url": "https://link.springer.com/article/10.1007/s00039-026-00740-6"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {

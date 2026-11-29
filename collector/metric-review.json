@@ -1012,7 +1012,8 @@
     "alexei-sourin": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
     "yifan-wang": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
     "yijie-shen": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
-    "guo-zhan-lum": "核查现任中心教师名册、校级个人档、本人实验室和具名论文；本批未见可直接采用的公开作者级论文数或累计引用。"
+    "guo-zhan-lum": "核查现任中心教师名册、校级个人档、本人实验室和具名论文；本批未见可直接采用的公开作者级论文数或累计引用。",
+    "francisco-arana-herrera": "查到 ORCID 关联且有本人署名 DOI 互证的 OpenAlex 作者档。已记录 type:article 论文数和累计引用。"
   },
   "evidence": {
     "ravi-vakil": {
@@ -11371,6 +11372,19 @@
           "url": "https://doi.org/10.1007/s10884-026-10526-x"
         }
       ]
+    },
+    "francisco-arana-herrera": {
+      "checkedAt": "2026-11-30",
+      "status": "accepted",
+      "authorId": "A5004586490",
+      "url": "https://openalex.org/A5004586490",
+      "identitySources": [
+        "https://www.ias.edu/scholars/francisco-andres-arana-herrera",
+        "https://orcid.org/0000-0002-6509-0276",
+        "https://farana.rice.edu/",
+        "https://doi.org/10.2140/gt.2022.26.1291"
+      ],
+      "note": "IAS 具名学者档证实 ORCID；与 OpenAlex 同一 ORCID 和本人主页、期刊 DOI 对照。采用 works 接口 type:article 和作者档累计引用；作者档 all works 与 works 查询索引计数的差异保留为不同口径。"
     }
   }
 }
