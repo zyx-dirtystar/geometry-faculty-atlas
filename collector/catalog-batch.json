@@ -1823,7 +1823,7 @@
     {
       "id": "warwick",
       "coverage": "sample",
-      "coverageNote": "已解析 2/3 个登记来源，45 条任职或方向待核。 已收录 9 位学者，个人主页 4、CV 2、指标 3。",
+      "coverageNote": "已解析 2/3 个登记来源，44 条任职或方向待核。 已收录 10 位学者，个人主页 5、CV 2、指标 3。",
       "rosterLinks": [
         [
           "Mathematics Institute Algebraic Geometry",
@@ -11823,8 +11823,24 @@
     {
       "id": "nottingham",
       "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，91 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 1。 已读取数学科学学院 Staff Listing 的职级及个人链接，并对照个人研究页核对部分 Fano、K 稳定性与双有理方向。需要逐人排除教学／行政、荣休、访问和联合单位重复记录。",
+      "coverageNote": "已解析 1/6 个登记来源，70 条任职或方向待核。 已收录 16 位学者，个人主页 13、CV 4、指标 4。 已核对英国数学学院按任职类别列出的 180 人名册、具名个人档与几何、代数算术和重力研究组。补入有相应几何成果的教员并记录已转 Warwick 的旧成员。英国相关院系和宁波及马来西亚校区仍需比对。",
       "rosterLinks": [
+        [
+          "Algebra, Arithmetic, and their Geometries",
+          "https://www.nottingham.ac.uk/mathematics/research/algebra-arithmetic-and-their-geometries.aspx"
+        ],
+        [
+          "Geometry and Symmetry",
+          "https://www.nottingham.ac.uk/mathematics/research/geometry-and-symmetry.aspx"
+        ],
+        [
+          "Gravity",
+          "https://www.nottingham.ac.uk/mathematics/research/gravity.aspx"
+        ],
+        [
+          "School of Mathematical Sciences · Full categorized staff listing",
+          "https://www.nottingham.ac.uk/mathematics/people/index.aspx"
+        ],
         [
           "数学科学学院个人主页索引",
           "https://www.maths.nottingham.ac.uk/personal/"
@@ -50792,6 +50808,181 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alexander-vishik",
+      "name": "Alexander Vishik",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Algebra",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/alexander.vishik",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzav/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.maths.nottingham.ac.uk/plp/pmzav/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, algebraic cobordism, motives, quadrics and cohomology operations",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/alexander.vishik"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "christian-wuthrich",
+      "name": "Christian Wuthrich",
+      "aliases": [
+        "Christian Wuthrich",
+        "Christian Wüthrich"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/christian.wuthrich",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzcw/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.maths.nottingham.ac.uk/plp/pmzcw/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic of elliptic curves, modular curves and Selmer groups",
+          "url": "https://www.maths.nottingham.ac.uk/plp/pmzcw/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "daniel-cavey",
+      "name": "Daniel Cavey",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Assistant Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/daniel.cavey2",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, toric Fano varieties, birational geometry and mirror symmetry of del Pezzo surfaces",
+          "url": "https://doi.org/10.4153/S0008439523000231"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fenglong-you",
+      "name": "Fenglong You",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Assistant Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/fenglong.you",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/fenglongyou/home",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/site/fenglongyou/home",
+      "cvType": "公开履历（主页所载任职和教育经历）",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/fenglong.you#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5032067473",
+          "url": "https://openalex.org/A5032067473",
+          "orcid": "https://orcid.org/0000-0003-4136-7426",
+          "authorApiUrl": "https://api.openalex.org/authors/A5032067473",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5032067473,type:article&per_page=1&select=id",
+          "articles": 14,
+          "works": 26,
+          "citations": 223,
+          "hIndex": 9,
+          "articleScope": "OpenAlex 作者作品，type:article",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, enumerative geometry, Gromov–Witten theory and mirror symmetry",
+          "url": "https://sites.google.com/site/fenglongyou/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "hamid-abban",
       "name": "Hamid Abban",
       "aliases": [],
@@ -50859,6 +51050,468 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ian-dryden",
+      "name": "Ian Dryden",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Deputy Head of School and Professor of Statistics",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/ian.dryden",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzild/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.maths.nottingham.ac.uk/plp/pmzild/cv/cv.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://www.maths.nottingham.ac.uk/plp/pmzild/cv/pubs.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Riemannian statistics and manifolds of curves and shapes",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/ian.dryden"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "johannes-hofscheier",
+      "name": "Johannes Hofscheier",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Assistant Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/johannes.hofscheier",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.johannes-hofscheier.de/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.johannes-hofscheier.de/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, spherical and toric varieties, Fano varieties and their polytopes",
+          "url": "https://www.johannes-hofscheier.de/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jorma-louko",
+      "name": "Jorma Louko",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Mathematical Physics",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/jorma.louko",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzjmtl/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/jorma.louko#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, global spacetime geometry and black-hole geons with Killing horizons",
+          "url": "https://doi.org/10.1088/1742-6596/222/1/012038"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "karthik-bharath",
+      "name": "Karthik Bharath",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Statistics, Head of Section Statistics & Probability",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/karthik.bharath",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://karthikbharath.github.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://karthikbharath.github.io/articles2.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5102781817",
+          "url": "https://openalex.org/A5102781817",
+          "orcid": "https://orcid.org/0000-0002-6692-3823",
+          "authorApiUrl": "https://api.openalex.org/authors/A5102781817",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5102781817,type:article&per_page=1&select=id",
+          "articles": 33,
+          "works": 60,
+          "citations": 503,
+          "hIndex": 14,
+          "articleScope": "OpenAlex 作者作品，type:article",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, shape spaces, manifold statistics and stochastic processes on Riemannian manifolds",
+          "url": "https://karthikbharath.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "katie-severn",
+      "name": "Katie Severn",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/katie.severn",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/personal/pmzks/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/katie.severn#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, statistical shape analysis and Riemannian methods on network spaces",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/katie.severn"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kirill-krasnov",
+      "name": "Kirill Krasnov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Mathematical Physics",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/kirill.krasnov",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzkk/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://scholar.google.com/citations?user=xniy3PIAAAAJ&hl=en",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5064326167",
+          "url": "https://openalex.org/A5064326167",
+          "orcid": "https://orcid.org/0000-0003-2800-3767",
+          "authorApiUrl": "https://api.openalex.org/authors/A5064326167",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5064326167,type:article&per_page=1&select=id",
+          "articles": 102,
+          "works": 155,
+          "citations": 6976,
+          "hIndex": 39,
+          "articleScope": "OpenAlex 作者作品，type:article",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and Complex geometry, special holonomy, Kähler structures, differential forms and geometric gravity",
+          "url": "https://www.maths.nottingham.ac.uk/plp/pmzkk/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luis-espath",
+      "name": "Luis Espath",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Assistant Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/luis.espath",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/luis.espath#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric continuum mechanics, geometry of surfaces and mechanics of enriched continua",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/luis.espath"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michael-tretyakov",
+      "name": "Michael Tretyakov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/michael.tretyakov",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzmt/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/michael.tretyakov#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic integrators, constrained dynamics and manifold-valued stochastic differential equations",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/michael.tretyakov"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "simon-preston",
+      "name": "Simon Preston",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Statistics and Applied Mathematics",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/simon.preston",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/plp/pmzspp/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/simon.preston#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, statistical geometry of shapes and data on Riemannian manifolds",
+          "url": "https://www.maths.nottingham.ac.uk/plp/pmzspp/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "susanne-pumpluen",
+      "name": "Susanne Pumpluen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/susanne.pumpluen",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/susanne.pumpluen#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, composition and Jordan algebras over algebraic varieties and Brauer–Severi varieties",
+          "url": "https://arxiv.org/abs/0708.4352"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "thomas-sotiriou",
+      "name": "Thomas Sotiriou",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Professor of Gravitational Physics, Head of Section Mathematical Physics",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/thomas.sotiriou",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.maths.nottingham.ac.uk/personal/pmzts/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.maths.nottingham.ac.uk/personal/pmzts/wp-content/uploads/sites/14/2026/05/CVsotiriou_0526.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/thomas.sotiriou#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, spacetime geometry, horizons, curvature and metric-affine gravitation",
+          "url": "https://www.maths.nottingham.ac.uk/personal/pmzts/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -100246,6 +100899,45 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alexander-kasprzyk",
+      "name": "Alexander Kasprzyk",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "warwick",
+          "department": "Mathematics Institute",
+          "title": "Associate Professor (Reader)",
+          "url": "https://warwick.ac.uk/fac/sci/maths/people/staff/kasprzyk/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://kasprzyk.work/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://kasprzyk.work/research/index.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, toric geometry, Fano varieties, mirror symmetry and birational classification",
+          "url": "https://kasprzyk.work/research/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
