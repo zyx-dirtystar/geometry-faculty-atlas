@@ -3339,11 +3339,23 @@
     {
       "id": "sissa",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，0 条任职或方向待核。 已收录 17 位学者，个人主页 11、CV 9、指标 0。  核对数学 29、物理 44、神经科学 21 名具名教员，交叉数学几何与数学物理组、独立项目和访客名单。补入数学方面的导出及实代数几何、Frobenius、辛几何与 RCD 和次黎曼几何；另补两位直接研究时空几何的物理教授。识别 Pavlo Gavrylenko 目前在 Birmingham，旧 SISSA 专题页过时，区分 Ugo Bruzzo 和 Ludwik Dabrowski 的访客身份。理论物理、联合 IGAP 与 IFPU 的任职及研究仍需对照。",
+      "coverageNote": "已解析 1/7 个登记来源，1 条任职或方向待核。 已收录 26 位学者，个人主页 16、CV 16、指标 0。 核对数学 29、物理 44、神经科学 21 位具名师资，并逐项对照 IGAP、理论物理及 mathLab。识别数学实验室双聘、理论物理的 Kähler、环面簇和统计物理的黎曼面方向；Pavlo Gavrylenko 已按现任 Birmingham 收录。IFPU 成员入口公开网页未返回具名清单，已用 SISSA 当期物理全表及校方小组页对照任职。Laura Donnay 现于 UMONS 带组；2025 SISSA 副教授和 IGAP 列名与当前物理总表缺名并存，SISSA 现任并聘待确认。",
       "rosterLinks": [
         [
           "Mathematics Area · Geometry and Mathematical Physics",
           "https://www.math.sissa.it/content/geometry-and-mathematical-physics/index.html"
+        ],
+        [
+          "IFPU · 联合所成员入口",
+          "https://www.ifpu.it/research-areas/people/"
+        ],
+        [
+          "IGAP · 联合研究所具名成员",
+          "https://www.igap-ts.it/members/"
+        ],
+        [
+          "mathLab · Faculty",
+          "https://www.mathlab.sissa.it/people/faculty"
         ],
         [
           "Neuroscience Area · 现任师资全表",
@@ -7259,7 +7271,7 @@
     {
       "id": "bristol",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，11 条任职或方向待核。 已收录 2 位学者，个人主页 1、CV 0、指标 2。 学术名册站点显示维护页。已从数学学院 Analysis and Geometry 与 Number Theory 研究页提取部分人员，并对照任职与成果门户。现任全名单及联合单位待核。",
+      "coverageNote": "已解析 1/5 个登记来源，11 条任职或方向待核。 已收录 3 位学者，个人主页 2、CV 1、指标 2。 学术名册站点显示维护页。已从数学学院 Analysis and Geometry 与 Number Theory 研究页提取部分人员，并对照任职与成果门户。现任全名单及联合单位待核。",
       "rosterLinks": [
         [
           "Academic Staff",
@@ -10051,7 +10063,7 @@
     {
       "id": "birmingham",
       "coverage": "sample",
-      "coverageNote": "已解析 2/4 个登记来源，9 条任职或方向待核。 已收录 3 位学者，个人主页 0、CV 0、指标 0。 已查 Geometry and Mathematical Physics 小组及最新科研门户。旧院系简介的职务与当前科研门户不同，荣誉和研究岗单列。 2026-11-29 具名任职核实 Constantin 的 Birmingham 物理数学副教授，Oxford 留学院现任。",
+      "coverageNote": "已解析 2/4 个登记来源，9 条任职或方向待核。 已收录 4 位学者，个人主页 0、CV 0、指标 0。 已查 Geometry and Mathematical Physics 小组及最新科研门户。旧院系简介的职务与当前科研门户不同，荣誉和研究岗单列。 2026-11-29 具名任职核实 Constantin 的 Birmingham 物理数学副教授，Oxford 留学院现任。",
       "rosterLinks": [
         [
           "Geometry and Mathematical Physics",
@@ -16353,6 +16365,46 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pavlo-gavrylenko",
+      "name": "Pavlo Gavrylenko",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://research.birmingham.ac.uk/en/persons/pavlo-gavrylenko/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry of isomonodromic deformations on tori, monodromy and symplectic structures",
+          "url": "https://research.birmingham.ac.uk/en/publications/monodromy-dependence-and-symplectic-geometry-of-isomonodromic-tau/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -68158,26 +68210,23 @@
       "affiliations": [
         {
           "schoolId": "sissa",
-          "department": "数学系",
+          "department": "Mathematics Area",
           "title": "Associate Professor",
           "url": "https://www.math.sissa.it/users/andrea-tobia-ricolfi/index.html",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
         "algebraic"
       ],
-      "tags": [
-        "Geometry",
-        "Algebraic Geometry"
-      ],
-      "homepage": null,
+      "tags": [],
+      "homepage": "https://aricolfi.github.io/",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": "https://www.math.sissa.it/user/1135/publications/index.html",
+      "cvUrl": "https://aricolfi.github.io/MATHS/CV.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://aricolfi.github.io/writing",
       "publicationCounts": [],
       "opportunities": [],
       "identityNote": "OpenAlex 姓名及机构检索未取得唯一吻合档案。",
@@ -68186,15 +68235,50 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Geometry",
-          "url": "https://www.math.sissa.it/content/geometry-and-mathematical-physics/index.html"
-        },
-        {
-          "text": "Algebraic Geometry",
-          "url": "https://www.math.sissa.it/users/andrea-tobia-ricolfi/index.html"
+          "text": "Algebraic geometry, enumerative geometry of sheaf moduli, Quot and Hilbert schemes, and derived categories",
+          "url": "https://aricolfi.github.io/"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "antonio-de-simone",
+      "name": "Antonio De Simone",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor of Structural Mechanics",
+          "url": "https://www.mathlab.sissa.it/people/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.sissa.it/~desimone/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~desimone/CV/cv.pdf",
+      "cvType": "本人主页公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of non-Euclidean plates and ribbons, isometric immersions and Gaussian curvature",
+          "url": "https://iris.sissa.it/retrieve/dd8a4bf7-447a-20a0-e053-d805fe0a8cb0/Ago_DeS_Kou_revised_no_col.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -68406,6 +68490,85 @@
       "recordStatus": "directory"
     },
     {
+      "id": "erik-tonni",
+      "name": "Erik Tonni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Associate Professor",
+          "url": "https://physics.sissa.it/en/faculty-members-physics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of higher-genus Riemann surfaces, period matrices and spin structures in conformal field theory",
+          "url": "https://arxiv.org/abs/1511.08328"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-benini",
+      "name": "Francesco Benini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor",
+          "url": "https://physics.sissa.it/en/faculty-members-physics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry of generalized Kähler manifolds and supersymmetric sigma models",
+          "url": "https://link.springer.com/article/10.1007/JHEP01%282016%29060"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "gabriele-benedetti",
       "name": "Gabriele Benedetti",
       "aliases": [],
@@ -68439,6 +68602,84 @@
         {
           "text": "Differential geometry and symplectic geometry, Hamiltonian dynamics on manifolds, symplectic systolic inequalities",
           "url": "https://www.sissa.it/it/bandi/selezione-pubblica-titoli-progetto-colloquio-conferimento-n-1-contratto-ricerca-area"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanni-noselli",
+      "name": "Giovanni Noselli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor",
+          "url": "https://www.mathlab.sissa.it/people/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.sissa.it/~gnoselli/home",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~gnoselli/cv",
+      "cvType": "本人公开 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of non-Euclidean elastic shells, prescribed metrics and spontaneous curvature in active surfaces",
+          "url": "https://arxiv.org/abs/2610.20330"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giulio-bonelli",
+      "name": "Giulio Bonelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor",
+          "url": "https://www.igap-ts.it/members/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of compact toric manifolds, framed sheaf moduli, equivariant Donaldson invariants and instanton moduli",
+          "url": "https://arxiv.org/abs/1509.00267"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -68510,9 +68751,9 @@
       "tags": [],
       "homepage": "https://sites.google.com/view/rizziluca/",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
+      "cvUrl": "https://drive.google.com/file/d/1A8RxwjDRlAok4VBZuHgS0YucWHQ8k4wO/view?usp=drive_link",
+      "cvType": "本人主页公开 PDF CV",
+      "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
       "opportunities": [],
@@ -68564,6 +68805,84 @@
         {
           "text": "Algebraic geometry and complex geometry, derived algebraic and complex analytic geometry, moduli of stacks",
           "url": "https://sites.google.com/view/marcelloporta/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mario-spera",
+      "name": "Mario Spera",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Associate Professor",
+          "url": "https://physics.sissa.it/en/faculty-members-physics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.units.it/data/curricula/46326.pdf",
+      "cvType": "的里雅斯特大学公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic and multisymplectic moment maps, geometric quantization and linking invariants",
+          "url": "https://arxiv.org/abs/1805.01696"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matteo-bertolini",
+      "name": "Matteo Bertolini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor",
+          "url": "https://physics.sissa.it/en/faculty-members-physics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.sissa.it/~bertmat/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~bertmat/cv.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Calabi–Yau singularities and geometric transitions of brane configurations",
+          "url": "https://arxiv.org/abs/1909.04682"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -68694,6 +69013,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "pasquale-calabrese",
+      "name": "Pasquale Calabrese",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor",
+          "url": "https://physics.sissa.it/en/faculty-members-physics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of higher-genus Riemann surfaces, spin structures and theta functions in entanglement theory",
+          "url": "https://arxiv.org/abs/1511.08328"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "rafael-torres-ruiz",
       "name": "Rafael Torres Ruiz",
       "aliases": [],
@@ -68728,6 +69086,46 @@
         {
           "text": "Differential geometry and complex geometry of smooth four-manifolds, symplectic structures, and generalized complex structures on ruled surfaces",
           "url": "https://doi.org/10.1112/blms.70016"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sergio-cecotti",
+      "name": "Sergio Cecotti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor",
+          "url": "https://physics.sissa.it/en/faculty-members-physics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.sissa.it/~cecotti/",
+      "homepageStatus": null,
+      "cvUrl": "https://bimsa.net/doc/cv/scecotti.pdf",
+      "cvType": "BIMSA 公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://inspirehep.net/author/profile/S.Cecotti.1",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry of special Kähler manifolds, geodesics and Calabi–Yau moduli",
+          "url": "https://arxiv.org/abs/2407.09866"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -68784,6 +69182,14 @@
           "url": "https://www.people.sissa.it/~grava/",
           "type": "primary",
           "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "bristol",
+          "title": "Professor",
+          "department": "School of Mathematics",
+          "url": "https://www.bristol.ac.uk/people/person/Tamara-Grava-6bd46857-33fd-474f-9334-defe80715c70/",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
         }
       ],
       "fields": [
