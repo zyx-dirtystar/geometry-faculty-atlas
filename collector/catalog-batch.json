@@ -4987,7 +4987,7 @@
     {
       "id": "polimi",
       "coverage": "sample",
-      "coverageNote": "已解析 2/12 个登记来源，31 条任职或方向待核。 已收录 23 位学者，个人主页 16、CV 11、指标 0。 数学 121 人的 MUR 名册与院系 37 位正教授、64 位副教授、20 位助理教授/研究员三表完整对照，同步核对几何代数 18、数学分析 41、应用数学物理 8、现代数学物理 9 和正式荣休栏。Borrelli 与 Riccobelli 已转任项目内其他学校且已有条目，Torelli 本人确认现为 Milano-Bicocca RTT。后续核对数学系几何边界和建筑、计算机、工程、物理、其他校区。",
+      "coverageNote": "已解析 2/13 个登记来源，0 条任职或方向待核。 已收录 29 位学者，个人主页 20、CV 14、指标 0。 数学 121 人的 MUR 名册与院系 37 位正教授、64 位副教授、20 位助理教授/研究员三表完整核对，几何代数 18、数学分析 41、两数学物理组 8/9、数值、统计、随机、量化金融及荣休分栏作方向交叉。核对物理 MUR 82，补液晶膜曲率。记录 Borrelli、Riccobelli 和 Torelli 的新任职及旧名册遗留。建筑、设计、结构、计算机和工程应用方向待对账。",
       "rosterLinks": [
         [
           "Department of Mathematics · Research groups",
@@ -5035,6 +5035,10 @@
         ],
         [
           "MUR · Current Mathematics Faculty (121 names)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Complete Physics faculty roster (82 active records)",
           "https://cercauniversita.mur.gov.it/"
         ]
       ],
@@ -68477,6 +68481,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "dario-monticelli",
+      "name": "Dario Monticelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=522&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=3521127&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A note on curvature of Riemannian manifolds",
+          "url": "https://doi.org/10.1016/j.jmaa.2012.10.044"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Riemannian curvature, geometric analysis and PDEs on complete manifolds",
+          "url": "https://doi.org/10.1016/j.jmaa.2012.10.044"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "davide-frapporti",
       "name": "Davide Frapporti",
       "aliases": [],
@@ -68549,6 +68597,50 @@
         {
           "text": "Algebraic geometry, projective curves, surfaces and Hilbert schemes",
           "url": "https://sites.google.com/view/enricoschlesinger/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fabio-cipriani",
+      "name": "Fabio Cipriani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=21&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=526148&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp12958",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Noncommutative potential theory and the sign of the curvature operator in Riemannian geometry",
+          "url": "https://re.public.polimi.it/handle/11311/556560"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, noncommutative differential geometry, curvature operators and Dirichlet forms",
+          "url": "https://re.public.polimi.it/handle/11311/556560"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -68681,6 +68773,50 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giulia-meglioli",
+      "name": "Giulia Meglioli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=622&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/giuliameglioli/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Global existence for a Leibenson type equation with reaction on Riemannian manifolds",
+          "url": "https://doi.org/10.1016/j.na.2025.113967"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric PDEs, diffusion and global existence on Riemannian manifolds",
+          "url": "https://doi.org/10.1016/j.na.2025.113967"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -68850,6 +68986,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "michele-correggi",
+      "name": "Michele Correggi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=679&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/michele-correggi",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Effects of Boundary Curvature on Surface Superconductivity",
+          "url": "https://re.public.polimi.it/handle/11311/1134374"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, boundary curvature and angular singularities in variational geometric analysis",
+          "url": "https://re.public.polimi.it/handle/11311/1134374"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "michele-graffeo",
       "name": "Michele Graffeo",
       "aliases": [],
@@ -68928,6 +69108,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "paolo-biscari",
+      "name": "Paolo Biscari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Physics",
+          "title": "Full Professor",
+          "url": "https://www.fisi.polimi.it/en/staff/paolo.biscari",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.fisi.polimi.it/en/staff/paolo.biscari",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp06815",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Curvature effects on the surface viscosity of nematic liquid crystals",
+          "url": "https://re.public.polimi.it/handle/11311/557289"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, liquid-crystal membranes, extrinsic surface curvature and geometric elasticity",
+          "url": "https://re.public.polimi.it/handle/11311/557289"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "paolo-lella",
       "name": "Paolo Lella",
       "aliases": [],
@@ -69000,6 +69224,50 @@
         {
           "text": "Differential geometry, geometric measure theory, anisotropic interfaces and variational surface geometry",
           "url": "https://www.math.cmu.edu/~ppiovano/PaoloPiovano.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pasquale-ciarletta",
+      "name": "Pasquale Ciarletta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=520&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ciarletta.faculty.polimi.it/",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=13099543&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://re.public.polimi.it/browse?type=author&authority=rp26217",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nonlinear Morphoelastic Theory of Biological Shallow Shells with Initial Stress",
+          "url": "https://re.public.polimi.it/handle/11311/1288756"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, differential geometry of morphoelastic shells, spontaneous Gaussian and mean curvatures",
+          "url": "https://re.public.polimi.it/handle/11311/1288756"
         }
       ],
       "checkedAt": "2026-11-29",
