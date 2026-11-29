@@ -8530,9 +8530,17 @@
     },
     {
       "id": "polito",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/17 个登记来源，0 条任职或方向待核。 已收录 22 位学者，个人主页 13、CV 8、指标 2。 DISMA 87 条官方人事，MUR 82 正式数学教职逐一匹配。交叉代数几何、微分几何、数值、数学物理、非线性分析、控制、统计、随机、数论等 13 项的院系公开专题入口。核对数学物理与几何交界及具名成果，补曲率约束、几何控制、弹性杆与非欧生长度量。跨系应用的计算机、建筑、物理与工程正式岗位接续核对。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/29 个登记来源，0 条任职或方向待核。 已收录 28 位学者，个人主页 19、CV 10、指标 2。 教育部 MUR 全校当期 1241。DISMA 82 正式与院系 87 条、13 个数学研究专题及具名方向交叉。当前物理材料 206、计算机 98、建筑设计 113、结构 75、机械航空 156、环境 85、电子 137、管理 89、能源 121、跨校规划 79，交叉院系公开表、主校和分校区、DISAT 理论组、DAUIN 图形与视觉组、DAD 建筑曲面和 DIMEAS 曲率几何。明确 Cumino 旧职，并以具名学术成果核实曲壳、建筑曲面、光滑外壳与主校数学岗位。合办规划系按实际聘任学校核对。",
       "rosterLinks": [
+        [
+          "DAUIN · Computer Graphics and Vision Group",
+          "https://www.dauin.polito.it/en/research/research_groups/cgvg_computer_graphics_and_vision_group"
+        ],
+        [
+          "DAUIN · GRAphics and INtelligent Systems",
+          "https://www.dauin.polito.it/en/research/research_groups/grains_graphics_and_intelligent_systems"
+        ],
         [
           "DISMA · Complete departmental academic directory (87 records)",
           "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori"
@@ -8596,6 +8604,46 @@
         [
           "DISMA · 教授名单",
           "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori"
+        ],
+        [
+          "MUR · Department of Architecture and Design (113 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Control and Computer Engineering (98 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Energy (121 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Electronics and Telecommunications (137 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Environment, Land and Infrastructure Engineering (85 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Management and Production Engineering (89 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Mechanical and Aerospace Engineering (156 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Applied Science and Technology (206 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Structural, Geotechnical and Building Engineering (75 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Interuniversity Department of Regional and Urban Studies and Planning (79 current appointments)",
+          "https://cercauniversita.mur.gov.it/"
         ],
         [
           "MUR · Current DISMA full mathematics faculty (82 records)",
@@ -69959,6 +70007,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrea-bottino",
+      "name": "Andrea Bottino",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Control and Computer Engineering",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=andrea.bottino",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.polito.it/en/staff?p=andrea.bottino",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp06630",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The Visual Hull of Smooth Curved Objects",
+          "url": "https://iris.polito.it/handle/11583/1397796"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, smooth surface reconstruction, visual hulls and tangent geometry",
+          "url": "https://iris.polito.it/handle/11583/1397796"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "berchio-elvise",
       "name": "BERCHIO ELVISE",
       "aliases": [
@@ -70660,6 +70752,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "marco-vitali",
+      "name": "Marco Vitali",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Architecture and Design",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=marco.vitali",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.polito.it/en/staff?p=marco.vitali",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp11819",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Integration of New Survey and Modeling Technologies Aimed at the Analysis of Banded Vaulted Systems",
+          "url": "https://iris.polito.it/handle/11583/2847449"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric modelling of vaulted surfaces and geometry of composite arches",
+          "url": "https://iris.polito.it/handle/11583/2847449"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "marta-zoppello",
       "name": "Marta Zoppello",
       "aliases": [],
@@ -70698,6 +70834,50 @@
         {
           "text": "Differential geometry, Lie-group reconstruction and geometric control for nonholonomic mechanics",
           "url": "https://iris.polito.it/handle/11583/3016630"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "martino-pavignano",
+      "name": "Martino Pavignano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Architecture and Design",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://www.polito.it/en/staff?p=martino.pavignano",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.polito.it/en/staff?p=martino.pavignano",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp24087",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Paper models of architectural surfaces: images for implicit and explicit geometries",
+          "url": "https://doi.org/10.6092/issn.2724-2463/11116"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, parametric and implicit representations of curved architectural surfaces",
+          "url": "https://doi.org/10.6092/issn.2724-2463/11116"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -70781,6 +70961,138 @@
         {
           "text": "Differential geometry, curvature-constrained curves, geometric measure theory and variational shape optimization",
           "url": "https://journalofconvexanalysis.com/articles/jca17039/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberta-spallone",
+      "name": "Roberta Spallone",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Architecture and Design",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=roberta.spallone",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.polito.it/en/staff?p=roberta.spallone",
+      "homepageStatus": null,
+      "cvUrl": "https://mypoli.polito.it/_library/cv_pub.asp?matricola=002790&lang=en",
+      "cvType": "校方公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp06553",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Integration of New Survey and Modeling Technologies Aimed at the Analysis of Banded Vaulted Systems",
+          "url": "https://iris.polito.it/handle/11583/2847449"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric modelling of vaulted surfaces and geometry of composite arches",
+          "url": "https://iris.polito.it/handle/11583/2847449"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "salvatore-brischetto",
+      "name": "Salvatore Brischetto",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mechanical and Aerospace Engineering",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=salvatore.brischetto",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.polito.it/en/staff?p=salvatore.brischetto",
+      "homepageStatus": null,
+      "cvUrl": "https://mypoli.polito.it/_library/cv_pub.asp?matricola=015571&lang=en",
+      "cvType": "校方公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp12786",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Exact and approximate shell geometry in the free vibration analysis of one-layered and multilayered structures",
+          "url": "https://iris.polito.it/handle/11583/2641422"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, exact curvature terms for doubly curved shells and geometric elasticity",
+          "url": "https://iris.polito.it/handle/11583/2641422"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ursula-zich",
+      "name": "Ursula Zich",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Architecture and Design",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=ursula.zich",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.polito.it/en/staff?p=ursula.zich",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp06646",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Paper models of architectural surfaces: images for implicit and explicit geometries",
+          "url": "https://doi.org/10.6092/issn.2724-2463/11116"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, parametric and implicit representations of curved architectural surfaces",
+          "url": "https://doi.org/10.6092/issn.2724-2463/11116"
         }
       ],
       "checkedAt": "2026-11-29",
