@@ -2631,7 +2631,7 @@
     {
       "id": "edinburgh",
       "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，15 条任职或方向待核。 已收录 3 位学者，个人主页 3、CV 3、指标 3。",
+      "coverageNote": "已解析 1/4 个登记来源，5 条任职或方向待核。 已收录 15 位学者，个人主页 12、CV 3、指标 3。 2026-11-29 比对 School of Mathematics 现任学术表、Hodge Institute Faculty、Mathematical Physics 与 Research Explorer 教职。增列代数、几何分析、辛几何及数学物理中有直接几何成果的现任人员，补到 15 人。Ben Davison 的爱丁堡讲席和伯克利教授职汇入同一学者条目。还需核当期科研门户其余页、Maxwell 联聘及其余会影响主名单的职级和方向。",
       "rosterLinks": [
         [
           "School of Mathematics Academic Staff",
@@ -2640,6 +2640,14 @@
         [
           "Edinburgh Hodge Institute · People",
           "https://hodge.maths.ed.ac.uk/?page_id=22"
+        ],
+        [
+          "School of Mathematics · Mathematical Physics People",
+          "https://maths.ed.ac.uk/research/structure-symmetry/mathematical-physics/people"
+        ],
+        [
+          "School of Mathematics · Research Explorer Profiles",
+          "https://www.research.ed.ac.uk/en/organisations/school-of-mathematics/persons/"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -4027,7 +4035,7 @@
     {
       "id": "zurich",
       "coverage": "sample",
-      "coverageNote": "已解析 2/8 个登记来源，1 条任职或方向待核。 已收录 4 位学者，个人主页 4、CV 3、指标 4。 上轮从校方可读快照登记 14 位现任、3 位访问及 9 位荣休或 titular。2026-11-25 重查教授总表、英德人员入口、访客入口均返回 Anubis 验证页，保留前次可读证据。替代来源涵盖本人的学校主页、Cattaneo 组、应用代数组、SwissMAP 具名档案、ZGSM 和任命公告。Christoph Kehle 的 UZH 主职及 MIT 在编休假已核，原误作 MIT 离任已更正。Nima Moshayedi 的校方教学项目与 PD 身份已查，仍缺现任科研聘用类型。研究站其余人员及访客覆盖仍待官方替代入口补核。",
+      "coverageNote": "已解析 2/10 个登记来源，0 条任职或方向待核。 已收录 6 位学者，个人主页 4、CV 3、指标 4。 上轮从校方可读快照登记 14 位现任、3 位访问及 9 位荣休或 titular。2026-11-25 重查教授总表、英德人员入口、访客入口均返回 Anubis 验证页，保留前次可读证据。替代来源涵盖本人的学校主页、Cattaneo 组、应用代数组、SwissMAP 具名档案、ZGSM 和任命公告。Christoph Kehle 的 UZH 主职及 MIT 在编休假已核，原误作 MIT 离任已更正。Nima Moshayedi 的校方教学项目与 PD 身份已查，仍缺现任科研聘用类型。研究站其余人员及访客覆盖仍待官方替代入口补核。 2026-11-29 从 I-Math Lecturer Programme、现任具名研究、UZH HR 任职说明和校级学院目录补证。当前教授总表仍遭 Anubis 拒绝。补录 Burrin、Rosenthal，Moshayedi 按授课资格与教学工作单列，旧 Safronov 已明确 Edinburgh 主聘。",
       "rosterLinks": [
         [
           "Applied Algebra Group · members",
@@ -4040,6 +4048,14 @@
         [
           "Institute of Mathematics · guest listing",
           "https://www.math.uzh.ch/en/guests/"
+        ],
+        [
+          "Human Resources · Privatdozents",
+          "https://www.pa.uzh.ch/en/employment-instructors/teaching-staff/a-z-teaching-staff.html"
+        ],
+        [
+          "I-Math · Lecturer Programme",
+          "https://www.math.uzh.ch/lecturerprogram"
         ],
         [
           "Institute of Mathematics · German member listing",
@@ -14522,21 +14538,25 @@
       "affiliations": [
         {
           "schoolId": "berkeley",
-          "department": "数学系",
+          "department": "Department of Mathematics",
           "title": "Chancellor’s Professor",
           "url": "https://math.berkeley.edu/people/ben-davison",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor and Personal Chair of Geometry and Representation Theory",
+          "url": "https://www.research.ed.ac.uk/en/persons/ben-davison/",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
         }
       ],
       "fields": [
         "algebraic"
       ],
-      "tags": [
-        "Geometry",
-        "Topology Algebra",
-        "Enumerative geometry and geometric representation theory"
-      ],
+      "tags": [],
       "homepage": null,
       "homepageStatus": "现有链接由不同学者共用，未核实到独立个人主页。",
       "cvUrl": null,
@@ -14551,15 +14571,11 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Geometry/Topology Algebra",
-          "url": "https://math.berkeley.edu/people/faculty"
-        },
-        {
-          "text": "Geometry/Topology Algebra / Enumerative geometry and geometric representation theory",
-          "url": "https://math.berkeley.edu/people/ben-davison"
+          "text": "Algebraic geometry, enumerative geometry of Calabi–Yau varieties, cohomological Donaldson–Thomas theory and nonabelian Hodge theory",
+          "url": "https://www.math.ubc.ca/events/oct-15-2026-tutte-polynomials-graphs-and-symplectic-duality"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -22635,6 +22651,123 @@
       "recordStatus": "directory"
     },
     {
+      "id": "ana-rita-pires",
+      "name": "Ana Rita Pires",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader in Mathematics",
+          "url": "https://www.research.ed.ac.uk/en/persons/ana-rita-pires/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~apires",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of toric symplectic four-manifolds, symplectic embedding and capacities of Hirzebruch surfaces",
+          "url": "https://www.research.ed.ac.uk/en/persons/ana-rita-pires/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "antony-maciocia",
+      "name": "Antony Maciocia",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor of Mathematics and Dean of Postgraduate Research",
+          "url": "https://edwebprofiles.ed.ac.uk/profile/antony-maciocia",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~amacioci",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, moduli of bundles and sheaves, abelian varieties, Fourier–Mukai transforms and enumerative geometry",
+          "url": "https://edwebprofiles.ed.ac.uk/profile/antony-maciocia"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "aram-karakhanyan",
+      "name": "Aram Karakhanyan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader in Mathematics",
+          "url": "https://www.research.ed.ac.uk/en/persons/aram-karakhanyan/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis, free boundaries, geometric measure theory and curvature measures of free boundaries",
+          "url": "https://webhomes.maths.ed.ac.uk/~aram/c.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "arend-bayer",
       "name": "Arend Bayer",
       "aliases": [],
@@ -22746,6 +22879,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "david-jordan",
+      "name": "David Jordan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Personal Chair of Categorical Symmetry",
+          "url": "https://www.research.ed.ac.uk/en/persons/david-jordan/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~djordan/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Noncommutative algebraic geometry, character varieties, quantum moduli spaces, geometric representation theory",
+          "url": "https://webhomes.maths.ed.ac.uk/~djordan/research.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ivan-cheltsov",
       "name": "Ivan Cheltsov",
       "aliases": [],
@@ -22836,6 +23008,85 @@
       "recordStatus": "directory"
     },
     {
+      "id": "johan-martens",
+      "name": "Johan Martens",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader in Mathematics",
+          "url": "https://webhomes.maths.ed.ac.uk/~jmartens/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~jmartens",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and symplectic geometry, moduli spaces arising in mathematical physics and geometric representation theory",
+          "url": "https://webhomes.maths.ed.ac.uk/~jmartens/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jon-pridham",
+      "name": "Jon Pridham",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Personal Chair of Derived Algebraic Geometry",
+          "url": "https://www.research.ed.ac.uk/en/persons/jon-pridham/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~jpridham/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Derived algebraic geometry and derived differential geometry, Poisson structures, smooth and algebraic stacks and deformation quantization",
+          "url": "https://doi.org/10.1016/j.difgeo.2026.102420"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "milena-hering",
       "name": "Milena Hering",
       "aliases": [],
@@ -22919,6 +23170,204 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "minhyong-kim",
+      "name": "Minhyong Kim",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Sir Edmund Whittaker Professor of Mathematical Sciences",
+          "url": "https://www.research.ed.ac.uk/en/persons/minhyong-kim/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.minhyongkim.net/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic geometry and algebraic geometry, Diophantine equations, rational points and non-abelian methods",
+          "url": "https://www.minhyongkim.net/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "nick-sheridan",
+      "name": "Nick Sheridan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Personal Chair of Mirror Symmetry",
+          "url": "https://www.research.ed.ac.uk/en/persons/nick-sheridan/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~nsherida/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, complex geometry and symplectic geometry, arithmetic homological mirror symmetry and deformation of Calabi–Yau mirrors",
+          "url": "https://www.research.ed.ac.uk/en/persons/nick-sheridan/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pavel-safronov",
+      "name": "Pavel Safronov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader in Mathematics",
+          "url": "https://www.research.ed.ac.uk/en/persons/pavel-safronov/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/psafronov//",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Derived algebraic geometry, shifted Poisson structures, geometric quantization",
+          "url": "https://sites.google.com/site/psafronov/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tim-adamo",
+      "name": "Tim Adamo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader in Mathematical Physics",
+          "url": "https://www.research.ed.ac.uk/en/persons/tim-adamo/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry via twistor theory, self-dual gravity and hyperkähler manifolds",
+          "url": "https://arxiv.org/abs/2103.16984"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tudor-dimofte",
+      "name": "Tudor Dimofte",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor and Personal Chair of Physical Mathematics",
+          "url": "https://maths.ed.ac.uk/research/structure-symmetry/mathematical-physics/people",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://tudor.faculty.ucdavis.edu/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Derived algebraic geometry, mathematical gauge theory, geometric structures of supersymmetric field theories and symplectic duality",
+          "url": "https://www.dimoftelab.com/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -88281,6 +88730,84 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "claire-burrin",
+      "name": "Claire Burrin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "zurich",
+          "department": "Institute of Mathematics",
+          "title": "Assistant Professor of Mathematics",
+          "url": "https://user.math.uzh.ch/burrin/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic surfaces, closed geodesics and arithmetic equidistribution",
+          "url": "https://user.math.uzh.ch/burrin/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "joachim-rosenthal",
+      "name": "Joachim Rosenthal",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "zurich",
+          "department": "Institute of Mathematics",
+          "title": "Professor of Applied Mathematics",
+          "url": "https://www.math.uzh.ch/member?cHash=94ceca2f35fda2017d4226509909506b&key1=604&semId=9",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Applied algebraic geometry, algebraic curves and varieties in coding theory, algebraic systems theory",
+          "url": "https://user.math.uzh.ch/rosenthal/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
