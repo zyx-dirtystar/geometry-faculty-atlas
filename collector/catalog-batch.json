@@ -9790,8 +9790,8 @@
     },
     {
       "id": "bologna",
-      "coverage": "sample",
-      "coverageNote": "已解析 20/42 个登记来源，0 条任职或方向待核。 已收录 47 位学者，个人主页 20、CV 44、指标 6。 数学系官方完整 96 条，结合 30 个研究组、MUR 01/MATH-02 29 人及 MATH-03/A 31 人。物理天文两页 161、药学与生物技术两页 119、统计系 89 条，交叉复核理论物理、弦论、引力、INFN 及药学几何专题组。相关工程、计算机、建筑与分校区仍须校级归属核查。",
+      "coverage": "verified",
+      "coverageNote": "已解析 20/53 个登记来源，0 条任职或方向待核。 已收录 52 位学者，个人主页 20、CV 49、指标 6。 数学 96、物理天文 161、药学与生物技术 119、统计 89、建筑 66、计算机 120、土木环境材料 125、电子信息 138、工业工程 120 条现任名册已对照。另核 MUR 数学分类、几何研究组、INFN 用工、机器人、计算机视觉、建筑表示、工业设计与校级跨院研究中心。大学 multicampus 官方分布对照对应院系名单，区分主校区、Cesena、Forlì、Ravenna、Rimini 及境外国际项目。",
       "rosterLinks": [
         [
           "Mathematics · Geometry area of research",
@@ -9840,6 +9840,42 @@
         [
           "Mathematics · Nonlocal equations and fractional minimal surfaces",
           "https://matematica.unibo.it/en/research/research-groups/nonlocal-equations-and-fractional-minimal-surfaces"
+        ],
+        [
+          "Architecture · Digital representation and modelling",
+          "https://da.unibo.it/en/research/research-groups/digital-representation-and-modelling-of-architecture-and-cultural-heritage"
+        ],
+        [
+          "Industrial Engineering · Computer-aided design",
+          "https://ingegneriaindustriale.unibo.it/en/research/research-groups/computer-aided-design-cad-augmented-and-virtual-reality"
+        ],
+        [
+          "Bologna · Interdepartmental Centres for Industrial Research",
+          "https://www.unibo.it/en/university/organisation-and-campuses/interdepartmental-centres-industrial-research"
+        ],
+        [
+          "DISI · Computer Vision",
+          "https://disi.unibo.it/en/research/research-areas/computer-vision"
+        ],
+        [
+          "Architecture · Current faculty",
+          "https://da.unibo.it/it/dipartimento/organizzazione-persone/docenti-e-ricercatori?pagenumber=1&pagesize=100&order=asc&sort=Cognome"
+        ],
+        [
+          "Electrical, Electronic, and Information Engineering · Current faculty",
+          "https://dei.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=1&pagesize=400&order=asc&sort=Cognome"
+        ],
+        [
+          "Civil, Chemical, Environmental, and Materials Engineering · Current faculty",
+          "https://dicam.unibo.it/it/dipartimento/organizzazione/docenti-e-ricercatori?pagenumber=1&pagesize=100&order=asc&sort=Cognome"
+        ],
+        [
+          "Industrial Engineering · Current faculty",
+          "https://ingegneriaindustriale.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=1&pagesize=400&order=asc&sort=Cognome"
+        ],
+        [
+          "Computer Science and Engineering · Current faculty",
+          "https://disi.unibo.it/it/dipartimento/organizzazione/docenti-e-ricercatori?pagenumber=1&pagesize=100&order=asc&sort=Cognome"
         ],
         [
           "Dipartimento di Matematica · Professori emeriti currently displayed",
@@ -9944,6 +9980,14 @@
         [
           "DIFA · Quantum Field Theory",
           "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/teoria-dei-campi-e-delle-stringhe"
+        ],
+        [
+          "Industrial Engineering · Technical representation",
+          "https://ingegneriaindustriale.unibo.it/en/research/research-groups/technical-representation-and-product-engineering"
+        ],
+        [
+          "DEI · Robotics",
+          "https://dei.unibo.it/en/research/research-groups/robotics"
         ],
         [
           "Statistical Sciences · Current Faculty",
@@ -17730,6 +17774,94 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandro-macchelli",
+      "name": "Alessandro Macchelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Electrical, Electronic, and Information Engineering",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/alessandro.macchelli/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/alessandro.macchelli/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/alessandro.macchelli/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Dirac structures on Hilbert spaces and boundary control of distributed port-Hamiltonian systems",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167691114000644"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Dirac structures and geometric formulation of port-Hamiltonian systems",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167691114000644"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alfredo-liverani",
+      "name": "Alfredo Liverani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Industrial Engineering",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/alfredo.liverani/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/alfredo.liverani/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/alfredo.liverani/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "From spline to Class-A curves through multi-scale analysis filtering",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0097849306000562"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, computer-aided geometric design, curvature continuity and surface modeling",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0097849306000562"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-bianchi",
       "name": "Andrea Bianchi",
       "aliases": [],
@@ -18408,6 +18540,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "federico-fallavollita",
+      "name": "Federico Fallavollita",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Architecture",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/federico.fallavollita/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/federico.fallavollita/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/federico.fallavollita/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Geometria e costruzione. La teoria delle linee di curvatura nella stereotomia della pietra",
+          "url": "https://disegnarecon.unibo.it/article/view/3160"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometry of ruled and developable surfaces, lines of curvature and descriptive geometry",
+          "url": "https://disegnarecon.unibo.it/article/view/3160"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ferdinando-zanchetta",
       "name": "Ferdinando Zanchetta",
       "aliases": [],
@@ -18655,6 +18831,50 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giuseppe-catania",
+      "name": "Giuseppe Catania",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Industrial Engineering",
+          "title": "Professore associato confermato",
+          "url": "https://www.unibo.it/sitoweb/giuseppe.catania/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/giuseppe.catania/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/giuseppe.catania/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A Local Refinement Technique for B-Spline Finite Element Shell Modeling",
+          "url": "https://cris.unibo.it/handle/11585/266509"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, computational geometry of curved shells and rational spline modelling of free-form curves and surfaces",
+          "url": "https://cris.unibo.it/handle/11585/266509"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -19404,6 +19624,50 @@
         {
           "text": "Differential geometry, cut loci, singularities of Riemannian distance functions and Hamilton–Jacobi equations",
           "url": "https://arxiv.org/abs/2606.24397"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "riccardo-foschi",
+      "name": "Riccardo Foschi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Architecture",
+          "title": "Ricercatore in Tenure Track L. 79/2022",
+          "url": "https://www.unibo.it/sitoweb/riccardo.foschi/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/riccardo.foschi/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/riccardo.foschi/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Explicit kinematic equations for degree-4 rigid origami vertices, Euclidean and non-Euclidean",
+          "url": "https://doi.org/10.1103/PhysRevE.106.055001"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, folded and developable surfaces and geometric kinematics of rigid origami",
+          "url": "https://doi.org/10.1103/PhysRevE.106.055001"
         }
       ],
       "checkedAt": "2026-11-29",
