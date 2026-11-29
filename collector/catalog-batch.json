@@ -1527,11 +1527,19 @@
     {
       "id": "harvard",
       "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，4 条任职或方向待核。 已收录 11 位学者，个人主页 7、CV 4、指标 2。 已核录数学系 2026–27 研究方向表的具名人员，对照资深导师表。中心联聘和新增任职另待核。",
+      "coverageNote": "已解析 1/5 个登记来源，0 条任职或方向待核。 已收录 18 位学者，个人主页 7、CV 4、指标 2。 已核录数学系 2026–27 研究方向表的具名人员，对照资深导师表。中心联聘和新增任职另待核。 2026-11-29 对照院系 2026–27 正式方向表、现任 Faculty 公共索引、资深教师方向、官方研究发表、SEAS 应用数学名单及 CMSA 公共索引。现任名册及 CMSA 直连 403，采用可读官网索引与具名资料交叉。本批补四条任职或方向待核及 Williams、Seigal、Weber。正式中心跨聘和数学物理相关研究教师仍待核到单位级。",
       "rosterLinks": [
         [
           "数学系 2026–27 Faculty Research Areas（PDF）",
           "https://www.math.harvard.edu/wp-content/uploads/Faculty-research-areas-2026.pdf"
+        ],
+        [
+          "SEAS · Applied Mathematics Faculty & Research",
+          "https://seas.harvard.edu/applied-mathematics/faculty-research"
+        ],
+        [
+          "CMSA · People",
+          "https://cmsa.fas.harvard.edu/people/"
         ],
         [
           "数学系 Faculty",
@@ -4730,8 +4738,8 @@
     },
     {
       "id": "uc-irvine",
-      "coverage": "sample",
-      "coverageNote": "已解析 5/16 个登记来源，0 条任职或方向待核。 已收录 13 位学者，个人主页 0、CV 0、指标 0。 数学系迁移后的 Core Faculty 四页 41 张具名卡已逐页对照校课程目录、三位联属、两页 24 名荣休、Geometry and Topology 两页 24 张、Algebra and Number Theory 两页 20 张、数学物理六张，以及 SCGTC 七名项目教师。校目录未细列学者研究时，依据本人或校方研究介绍补列复几何、微分几何、代数几何人选。旧官网教师入口迁移后 404。Richard Schoen 和 Daqing Wan 当前列荣休，James Weatherall 列数学联属及 LPS 主聘。另比对物理理论粒子组，仍需核实可能的跨院几何主名单及逆问题方向边界。",
+      "coverage": "verified",
+      "coverageNote": "已解析 5/19 个登记来源，0 条任职或方向待核。 已收录 16 位学者，个人主页 0、CV 0、指标 0。 数学系 Core Faculty 依新站四页核到末页共 41 名。当期教师与三位数学联属、24 位荣休、24 张几何与拓扑卡、20 张代数与数论卡、6 张数学物理卡、分析／偏微分方程七位项目教师与 SCGTC 七位项目教师对照。校课程目录与上述名单有差异时采用具名当前角色。Math Fellow 招聘明确最长三年的博士后型任职。研究范围覆盖流形与曲率、复结构与 Kähler 几何、流形逆问题及交换与非交换代数几何。查相邻 LPS 与理论粒子组，课题参与、原数学联属和短期访客分别处理。具名证据支持 16 名现任数学教师。",
       "rosterLinks": [
         [
           "代数和数论分组 1/2",
@@ -4740,6 +4748,10 @@
         [
           "代数和数论分组 2/2",
           "https://math.uci.edu/research-field/Algebra-and-Number-Theory/page/2/"
+        ],
+        [
+          "数学系分析和偏微分方程 · 交叉教师",
+          "https://www.math.uci.edu/research/analysis-and-partial-differential-equations"
         ],
         [
           "数学系联属教师 1/1",
@@ -4782,6 +4794,10 @@
           "https://math.uci.edu/research-field/Geometry-and-Topology/page/2/"
         ],
         [
+          "数学系 Math Fellow · 正式任期来源",
+          "https://recruit.ap.uci.edu/JPF10250"
+        ],
+        [
           "旧数学目录入口 · 迁移记录",
           "https://www.math.uci.edu/people?field_position_tid%5B%5D=61&keys="
         ],
@@ -4796,6 +4812,10 @@
         [
           "Southern California Geometry and Topology Center · Directory",
           "https://sites.google.com/uci.edu/scgtc/directory"
+        ],
+        [
+          "物理理论研究组 · Person Categories",
+          "https://webapps.ps.uci.edu/~theory/people.html"
         ]
       ],
       "checkedAt": "2026-11-29"
@@ -28499,6 +28519,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "anna-seigal",
+      "name": "Anna Seigal",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Harvard John A. Paulson School of Engineering and Applied Sciences",
+          "title": "Assistant Professor of Applied Mathematics",
+          "url": "https://seas.harvard.edu/person/anna-seigal",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Applied algebraic geometry, algebraic statistics, tensors and multilinear algebra",
+          "url": "https://seigal.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "barry-mazur",
       "name": "Barry Mazur",
       "aliases": [],
@@ -28627,6 +28686,85 @@
       "recordStatus": "directory"
     },
     {
+      "id": "dan-freed",
+      "name": "Dan Freed",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Mathematics",
+          "title": "Shiing-Shen Chern Professor of Mathematics",
+          "url": "https://cmsa.fas.harvard.edu/ss_people/dan-freed/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and global analysis, mathematical gauge theory, instantons and geometry of four-manifolds",
+          "url": "https://people.math.harvard.edu/~dafr/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "denis-auroux",
+      "name": "Denis Auroux",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Mathematics",
+          "title": "Herchel Smith Professor of Mathematics",
+          "url": "https://www.math.harvard.edu/graduate/senior-faculty-research-interests/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Symplectic geometry, complex geometry and algebraic geometry at the interface with homological mirror symmetry, special Lagrangian fibrations on Kähler manifolds",
+          "url": "https://people.math.harvard.edu/~auroux/papers/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "joseph-harris",
       "name": "Joseph Harris",
       "aliases": [],
@@ -28710,6 +28848,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lauren-williams",
+      "name": "Lauren Williams",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Mathematics",
+          "title": "Dwight Parker Robinson Professor of Mathematics",
+          "url": "https://www.math.harvard.edu/peoples-categories/faculty/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and algebraic combinatorics, Schubert varieties, toric degenerations and Grassmannian mirror symmetry",
+          "url": "https://people.math.harvard.edu/~williams/papers.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -28797,6 +28974,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "melanie-weber",
+      "name": "Melanie Weber",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Harvard John A. Paulson School of Engineering and Applied Sciences",
+          "title": "Assistant Professor of Applied Mathematics and of Computer Science",
+          "url": "https://weber.seas.harvard.edu/people/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Riemannian geometry in geometric optimization, manifold optimization in curved spaces and discrete curvature",
+          "url": "https://melanie-weber.com/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -29035,6 +29251,85 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tomer-schlank",
+      "name": "Tomer Schlank",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Mathematics",
+          "title": "Professor of Mathematics",
+          "url": "https://www.math.harvard.edu/peoples-categories/faculty/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic geometry and algebraic topology, étale homotopy obstructions to rational points on algebraic varieties",
+          "url": "https://sites.google.com/view/tomer-schlank"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yum-tong-siu",
+      "name": "Yum-Tong Siu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Mathematics",
+          "title": "William Elwood Byerly Professor of Mathematics",
+          "url": "https://www.math.harvard.edu/peoples-categories/faculty/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and algebraic geometry, several complex variables, invariant plurigenera of compact Kähler manifolds and multiplier ideal sheaves",
+          "url": "https://people.math.harvard.edu/~siu/siu_reprints/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -70503,6 +70798,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "katsiaryna-krupchyk",
+      "name": "Katsiaryna Krupchyk",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "uc-irvine",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.uci.edu/person/krupchyk-katya/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry at the interface with geometric inverse problems, spectral determination of Riemannian manifolds and differential forms",
+          "url": "https://www.math.uci.edu/~krupchyk/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "kenneth-ascher",
       "name": "Kenneth Ascher",
       "aliases": [],
@@ -70584,6 +70918,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "manuel-reyes",
+      "name": "Manuel Reyes",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "uc-irvine",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://math.uci.edu/person/reyes-manuel/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Noncommutative algebraic geometry, ring theory and noncommutative spectra",
+          "url": "https://www.math.uci.edu/~mreyes/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "nathan-kaplan",
       "name": "Nathan Kaplan",
       "aliases": [],
@@ -70617,6 +70990,45 @@
         {
           "text": "Arithmetic algebraic geometry and point counts on families of algebraic varieties over finite fields",
           "url": "https://ps.uci.edu/fprofile/nathan-kaplan/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "patrick-q-guidotti",
+      "name": "Patrick Q. Guidotti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "uc-irvine",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.uci.edu/person/guidotti-patrick/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis including curve shortening flow, finite total curvature and numerical geometry of manifolds",
+          "url": "https://www.math.uci.edu/~gpatrick/pubs.html"
         }
       ],
       "checkedAt": "2026-11-29",

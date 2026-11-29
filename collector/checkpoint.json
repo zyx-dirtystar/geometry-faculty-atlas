@@ -6002,6 +6002,26 @@
       "note": "已核录 2026–27 学年院系研究方向表中所有具名人员。资深教职采用院系资深导师表的任职及更细研究词条，博士后及短期项目分类保留。"
     },
     {
+      "id": "harvard-applied-math-b83",
+      "school": "harvard",
+      "url": "https://seas.harvard.edu/applied-mathematics/faculty-research",
+      "label": "SEAS · Applied Mathematics Faculty & Research",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "Applied Algebra and Geometry 专题与学术教师交叉，核查 Anna Seigal、Melanie Weber 的数学正式教职。"
+    },
+    {
+      "id": "harvard-cmsa-people-b83",
+      "school": "harvard",
+      "url": "https://cmsa.fas.harvard.edu/people/",
+      "label": "CMSA · People",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "直连 403，公开索引可读，区分具名讲席主任、在编研究员、博士后与外部合作者。"
+    },
+    {
       "id": "harvard-math",
       "school": "harvard",
       "url": "https://www.math.harvard.edu/peoples-categories/faculty/",
@@ -19062,6 +19082,16 @@
       "note": "官网新站第 2/2 页，8 张具名卡。按分栏与现任核心名录交叉。分组、联属和荣休仅用于比对研究或身份。"
     },
     {
+      "id": "uci-analysis-b83",
+      "school": "uc-irvine",
+      "url": "https://www.math.uci.edu/research/analysis-and-partial-differential-equations",
+      "label": "数学系分析和偏微分方程 · 交叉教师",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "旧站可读快照列七名项目教师。与当期新站 Core Faculty 同人比对，并核有实质几何研究的人员。"
+    },
+    {
       "id": "uci-assoc-b82-1",
       "school": "uc-irvine",
       "url": "https://math.uci.edu/role/associated-faculty/",
@@ -19162,6 +19192,16 @@
       "note": "官网新站第 2/2 页，12 张具名卡。按分栏与现任核心名录交叉。分组、联属和荣休仅用于比对研究或身份。"
     },
     {
+      "id": "uci-math-fellow-b83",
+      "school": "uc-irvine",
+      "url": "https://recruit.ap.uci.edu/JPF10250",
+      "label": "数学系 Math Fellow · 正式任期来源",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "2026 招聘说明为最多三年博士后型职务。新站 Math Fellow 分栏和旧站对外说明与核心教师名册分开。"
+    },
+    {
       "id": "uci-old-directory-b82",
       "school": "uc-irvine",
       "url": "https://www.math.uci.edu/people?field_position_tid%5B%5D=61&keys=",
@@ -19200,6 +19240,16 @@
       "count": 0,
       "checked_at": "2026-11-29",
       "note": "公开分开列七位项目 Faculty 与按学期资助项。七位教师与数学核心名册比对。"
+    },
+    {
+      "id": "uci-theory-people-b83",
+      "school": "uc-irvine",
+      "url": "https://webapps.ps.uci.edu/~theory/people.html",
+      "label": "物理理论研究组 · Person Categories",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "现任粒子理论七名、天体粒子与宇宙学两名、荣休和访问两名。交叉研究简介里 Ratz 的主线为弦现象学与味对称，Rajaraman 为弦物理与超引力，暂无数学系教职。本批的数学教职名单按系名录与几何研究中心录入。"
     },
     {
       "id": "ucl-acca-imp31",
@@ -571125,13 +571175,6 @@
     {
       "url": "https://www.math.harvard.edu/graduate/senior-faculty-research-interests/",
       "cache_id": "profile-1aac5cc5ecf555c6",
-      "status": "source_error",
-      "record": null,
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.math.harvard.edu/people/schlank-tomer/",
-      "cache_id": "profile-eca823662dc8c876",
       "status": "source_error",
       "record": null,
       "checked_at": "2026-11-24"
