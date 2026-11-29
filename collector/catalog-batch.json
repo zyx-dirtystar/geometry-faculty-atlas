@@ -9791,7 +9791,7 @@
     {
       "id": "bologna",
       "coverage": "sample",
-      "coverageNote": "已解析 20/22 个登记来源，78 条任职或方向待核。 已收录 11 位学者，个人主页 3、CV 9、指标 6。 已读取数学系 Docenti e ricercatori 第 1–6 页与 Geometria delle varietà 的成员页。已交叉核对具有明确 Fano、Hodge 与超 Kähler 方向的人员。其余教授的个人方向、跨系任职和未覆盖的研究组仍待核。 英文 Geometry 24 个具名研究方向与合同级别已核。另读复分析、几何测度论、Carnot 群、代数与代数几何等官方研究组。 院系官网的现行荣休名单列 6 张具名卡片，另核历史荣休档案的任期与状态。 2026-11-29 从校方现任教授、几何研究和 2026/27 具名课程核实 Pozzetti，增加复几何及微分几何。",
+      "coverageNote": "已解析 20/33 个登记来源，0 条任职或方向待核。 已收录 41 位学者，个人主页 20、CV 38、指标 6。 数学系官方完整在任名册 96 条，与 30 个官方研究组交叉，包括代数与几何、次黎曼几何、几何测度及曲率、几何建模和复分析。MUR 补核 01/MATH-02 29 人与 MATH-03/A 31 人，识别药学与生物技术系的两位现任几何教员。物理、数据与统计、工程和分校区的交叉名册待补核。",
       "rosterLinks": [
         [
           "Mathematics · Geometry area of research",
@@ -9850,6 +9850,46 @@
           "https://math.unibo.it/en/research/research-groups/commutative-algebra-and-classical-algebraic-geometry"
         ],
         [
+          "Mathematics research group · Commutative Algebra And Classical Algebraic Geometry",
+          "https://matematica.unibo.it/en/research/research-groups/commutative-algebra-and-classical-algebraic-geometry"
+        ],
+        [
+          "Mathematics research group · Complex Analysis",
+          "https://matematica.unibo.it/en/research/research-groups/complex-analysis"
+        ],
+        [
+          "Mathematics research group · Geometric Analysis In Phase Space And Pdes",
+          "https://matematica.unibo.it/en/research/research-groups/geometric-analysis-in-phase-space-and-pdes"
+        ],
+        [
+          "Mathematics research group · Geometric Analysis On Carnot Groups",
+          "https://matematica.unibo.it/en/research/research-groups/geometric-analysis-on-carnot-groups"
+        ],
+        [
+          "Mathematics research group · Geometric And Computational Topology",
+          "https://matematica.unibo.it/en/research/research-groups/geometric-and-computational-topology"
+        ],
+        [
+          "Mathematics research group · Geometric Measure Theory",
+          "https://matematica.unibo.it/en/research/research-groups/geometric-measure-theory"
+        ],
+        [
+          "Mathematics research group · Geometric Modeling And Processing",
+          "https://matematica.unibo.it/en/research/research-groups/geometric-modeling-and-processing"
+        ],
+        [
+          "Mathematics research group · Geometry Of Varieties",
+          "https://matematica.unibo.it/en/research/research-groups/geometry-of-varieties"
+        ],
+        [
+          "Mathematics research group · Nonlocal Equations And Fractional Minimal Surfaces",
+          "https://matematica.unibo.it/en/research/research-groups/nonlocal-equations-and-fractional-minimal-surfaces"
+        ],
+        [
+          "Mathematics research group · Properties Of Subelliptic Operators",
+          "https://matematica.unibo.it/en/research/research-groups/properties-of-subelliptic-operators"
+        ],
+        [
           "数学系人员目录",
           "https://math.unibo.it/en/department/people"
         ],
@@ -9876,6 +9916,10 @@
         [
           "Docenti e ricercatori · 6",
           "https://matematica.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=6&pagesize=16&order=asc&sort=Cognome"
+        ],
+        [
+          "Department of Mathematics · Current staff (96 rows)",
+          "https://matematica.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=1&pagesize=200&order=asc&sort=Cognome"
         ],
         [
           "Geometria delle varietà",
@@ -17650,6 +17694,90 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrea-bianchi",
+      "name": "Andrea Bianchi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Ricercatore in Tenure Track L. 79/2022",
+          "url": "https://www.unibo.it/sitoweb/andrea.bianchi37",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.dm.unibo.it/~andrea.bianchi37/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/andrea.bianchi37/download/CV_Bianchi.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/andrea.bianchi37/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Moduli spaces of Riemann surfaces as Hurwitz spaces",
+          "url": "https://arxiv.org/abs/2112.10864"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Algebraic geometry, moduli of Riemann surfaces and Hurwitz spaces",
+          "url": "https://arxiv.org/abs/2112.10864"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andrea-bonfiglioli",
+      "name": "Andrea Bonfiglioli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/andrea.bonfiglioli6",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/andrea.bonfiglioli6/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/andrea.bonfiglioli6/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, stratified Lie groups, Carnot geometry, sub-Laplacians and differential structures",
+          "url": "https://www.unibo.it/sitoweb/andrea.bonfiglioli6/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-petracci",
       "name": "Andrea Petracci",
       "aliases": [],
@@ -17713,6 +17841,90 @@
       "recordStatus": "directory"
     },
     {
+      "id": "annalisa-baldi",
+      "name": "Annalisa Baldi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa associata",
+          "url": "https://www.unibo.it/sitoweb/annalisa.baldi2",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/annalisa.baldi2/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/annalisa.baldi2/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Compensated compactness for differential forms in Carnot groups and applications",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870809003181"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, intrinsic differential forms, currents and geometric inequalities on Carnot groups",
+          "url": "https://www.unibo.it/sitoweb/annalisa.baldi2/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "annamaria-montanari",
+      "name": "Annamaria Montanari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/annamaria.montanari",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/annamaria.montanari/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/annamaria.montanari/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and Complex geometry, sub-Riemannian structures, Levi curvature and the Levi–Monge–Ampère equation",
+          "url": "https://www.unibo.it/sitoweb/annamaria.montanari/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "antonella-grassi",
       "name": "Antonella Grassi",
       "aliases": [],
@@ -17769,6 +17981,167 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "berardo-ruffini",
+      "name": "Berardo Ruffini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/berardo.ruffini",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://cvgmt.sns.it/person/973/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/berardo.ruffini/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/berardo.ruffini/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, quantitative isoperimetric inequalities, shape optimization and geometric measure theory",
+          "url": "https://www.unibo.it/sitoweb/berardo.ruffini/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "carolina-vittoria-beccari",
+      "name": "Carolina Vittoria Beccari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa associata",
+          "url": "https://www.unibo.it/sitoweb/carolina.beccari2",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~beccari/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/carolina.beccari2/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/carolina.beccari2/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, numerical geometry of curves and surfaces, subdivision and spline modeling",
+          "url": "https://www.dm.unibo.it/~beccari/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "daniele-morbidelli",
+      "name": "Daniele Morbidelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/daniele.morbidelli",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/daniele.morbidelli/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/daniele.morbidelli/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Stability of isometric maps in the Heisenberg group",
+          "url": "https://www.dm.unibo.it/~arcozzi/quasiiso.pdf"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian metric geometry, isometries and Carnot groups",
+          "url": "https://www.unibo.it/sitoweb/daniele.morbidelli/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "eleonora-cinti",
+      "name": "Eleonora Cinti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa associata",
+          "url": "https://www.unibo.it/sitoweb/eleonora.cinti5",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~eleonora.cinti5/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/eleonora.cinti5/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/eleonora.cinti5/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, nonlocal minimal surfaces and fractional mean curvature flow",
+          "url": "https://www.unibo.it/sitoweb/eleonora.cinti5/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -17877,6 +18250,246 @@
       "recordStatus": "directory"
     },
     {
+      "id": "eugenio-vecchi",
+      "name": "Eugenio Vecchi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/eugenio.vecchi2",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/eugenio.vecchi2/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/eugenio.vecchi2/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, intrinsic curvature of curves and surfaces, Heisenberg geometry and geometric analysis",
+          "url": "https://manet.dm.unibo.it/fellow.php?f=vecchi"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fausto-ferrari",
+      "name": "Fausto Ferrari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/fausto.ferrari",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~ferrari/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/fausto.ferrari/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/fausto.ferrari/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, curvature measures, Carnot–Carathéodory metrics and nonlocal geometric analysis",
+          "url": "https://www.unibo.it/sitoweb/fausto.ferrari/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ferdinando-zanchetta",
+      "name": "Ferdinando Zanchetta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Pharmacy and Biotechnology",
+          "title": "Ricercatore a tempo determinato tipo a) (junior)",
+          "url": "https://www.unibo.it/sitoweb/ferdinando.zanchett2/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/ferdinandozanchetta/home",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/ferdinando.zanchett2/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Unstable operations on K-theory for singular schemes",
+          "url": "https://doi.org/10.1016/j.aim.2021.107716"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, algebraic K-theory, singular schemes and Grothendieck–Riemann–Roch",
+          "url": "https://doi.org/10.1016/j.aim.2021.107716"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-uguzzoni",
+      "name": "Francesco Uguzzoni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato confermato",
+          "url": "https://www.unibo.it/sitoweb/francesco.uguzzoni",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/francesco.uguzzoni/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/francesco.uguzzoni/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and Complex geometry, Carnot groups and Webster scalar curvature of CR manifolds",
+          "url": "https://www.unibo.it/sitoweb/francesco.uguzzoni/pubblicazioni?page=2"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanna-citti",
+      "name": "Giovanna Citti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/giovanna.citti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~citti/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/giovanna.citti/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/giovanna.citti/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian structures, geometric analysis on Lie groups and intrinsic surfaces",
+          "url": "https://www.unibo.it/sitoweb/giovanna.citti/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanni-eugenio-comi",
+      "name": "Giovanni Eugenio Comi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/giovannieugenio.comi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://cvgmt.sns.it/person/1949/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/giovannieugenio.comi/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/giovannieugenio.comi/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric measure theory, Gauss–Green formulas and divergence on stratified groups",
+          "url": "https://cvgmt.sns.it/person/1949/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giovanni-mongardi",
       "name": "Giovanni Mongardi",
       "aliases": [],
@@ -17921,6 +18534,128 @@
       "recordStatus": "directory"
     },
     {
+      "id": "jacopo-gandini",
+      "name": "Jacopo Gandini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/jacopo.gandini",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~jacopo.gandini/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/jacopo.gandini/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/jacopo.gandini/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, equivariant embeddings, flag varieties and spherical varieties",
+          "url": "https://www.unibo.it/sitoweb/jacopo.gandini/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lars-halvard-halle",
+      "name": "Lars Halvard Halle",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/larshalvard.halle",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/lars-halvard-halle",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/larshalvard.halle/download/HALLECV-FEB2024.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/larshalvard.halle/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, degenerations of abelian varieties, curves and Calabi–Yau varieties",
+          "url": "https://www.unibo.it/sitoweb/larshalvard.halle/download/HALLECV-FEB2024.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "loredana-lanzani",
+      "name": "Loredana Lanzani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/loredana.lanzani2",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The Cauchy–Szegő Projection for Domains in Cⁿ with Minimal Smoothness: Weighted Theory",
+          "url": "https://doi.org/10.1007/s12220-026-02341-z"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, pseudoconvex complex domains, complex linear convexity and Cauchy–Szegő analysis",
+          "url": "https://doi.org/10.1007/s12220-026-02341-z"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "luca-battistella",
       "name": "Luca Battistella",
       "aliases": [],
@@ -17961,6 +18696,46 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luca-marchese",
+      "name": "Luca Marchese",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/luca.marchese4",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dm.unibo.it/~luca.marchese4/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.unibo.it/sitoweb/luca.marchese4/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Differential geometry, translation surfaces, flat metrics and Teichmüller dynamics",
+          "url": "https://ems.press/content/serial-article-files/43461"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -18088,6 +18863,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "lucia-romani",
+      "name": "Lucia Romani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/lucia.romani",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/lucia.romani/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/lucia.romani/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, tangent-plane continuity of subdivision surfaces, surface geometry and spline modelling",
+          "url": "https://seminari.dm.unibo.it/mat/seminars/2019/05/02/lucia-romani"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-moraschini",
+      "name": "Marco Moraschini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/marco.moraschini2",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dm.unibo.it/~marco.moraschini2/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/marco.moraschini2/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/marco.moraschini2/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, simplicial volume of hyperbolic manifolds and geometric topology",
+          "url": "https://cris.unibo.it/retrieve/handle/11585/888591/cde26564-6532-42ba-8d50-6af27908d547/aam%20%28003%29.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "maria-beatrice-pozzetti",
       "name": "Maria Beatrice Pozzetti",
       "aliases": [],
@@ -18108,9 +18961,9 @@
       "tags": [],
       "homepage": null,
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
+      "cvUrl": "https://www.unibo.it/sitoweb/beatrice.pozzetti/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
       "opportunities": [],
@@ -18122,6 +18975,94 @@
         {
           "text": "Complex geometry of complex hyperbolic manifolds, differential geometry of symmetric spaces, and geometric structures through higher Teichmüller theory",
           "url": "https://www.unibo.it/sitoweb/beatrice.pozzetti/ricerca"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "maria-carla-tesi",
+      "name": "Maria Carla Tesi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa associata",
+          "url": "https://www.unibo.it/sitoweb/mariacarla.tesi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~tesi/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/mariacarla.tesi/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/mariacarla.tesi/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Compensated compactness for differential forms in Carnot groups and applications",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870809003181"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Rumin complexes, intrinsic differential forms and analysis on Carnot groups",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870809003181"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "nicola-arcozzi",
+      "name": "Nicola Arcozzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/nicola.arcozzi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~arcozzi/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/nicola.arcozzi/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/nicola.arcozzi/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Stability of isometric maps in the Heisenberg group",
+          "url": "https://www.dm.unibo.it/~arcozzi/quasiiso.pdf"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian geometry, geodesics, isometries and analysis on metric spaces",
+          "url": "https://www.dm.unibo.it/~arcozzi/quasiiso.pdf"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -18164,6 +19105,252 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-albano",
+      "name": "Paolo Albano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/paolo.albano",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/paolo.albano/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/paolo.albano/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Obstacles and Singularities of Riemannian Distance Functions",
+          "url": "https://arxiv.org/abs/2606.24397"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, cut loci, singularities of Riemannian distance functions and Hamilton–Jacobi equations",
+          "url": "https://arxiv.org/abs/2606.24397"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "rita-fioresi",
+      "name": "Rita Fioresi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Pharmacy and Biotechnology",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/rita.fioresi/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/rita.fioresi/download/en/Europass_CV%20%2812%29.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Differential geometry, algebraic supergeometry, supergroups and quantum deformations",
+          "url": "https://www.unibo.it/sitoweb/rita.fioresi/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-pagaria",
+      "name": "Roberto Pagaria",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/roberto.pagaria",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.dm.unibo.it/~roberto.pagaria/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/roberto.pagaria/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/roberto.pagaria/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, toric and abelian arrangements, configuration spaces and their cohomology",
+          "url": "https://www.unibo.it/sitoweb/roberto.pagaria/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "serena-morigi",
+      "name": "Serena Morigi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/serena.morigi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/serena.morigi/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/serena.morigi/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nonlocal Surface Fairing",
+          "url": "https://cris.unibo.it/handle/11585/110213"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric surface evolution, mean curvature and mesh parametrization",
+          "url": "https://cris.unibo.it/handle/11585/110213"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sergio-venturini",
+      "name": "Sergio Venturini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Ricercatore confermato",
+          "url": "https://www.unibo.it/sitoweb/sergio.venturini",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/sergio.venturini/cv",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/sergio.venturini/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Differential geometry, contact geometry of complex foliations and holomorphic invariants",
+          "url": "https://www.unibo.it/sitoweb/sergio.venturini/pubblicazioni"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "simonetta-abenda",
+      "name": "Simonetta Abenda",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professoressa associata confermata",
+          "url": "https://www.unibo.it/sitoweb/simonetta.abenda",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/simonetta.abenda/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/simonetta.abenda/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, real algebraic curves, Grassmannians and spectral geometry of integrable systems",
+          "url": "https://site.unibo.it/seminar-algebra-geometry/it/elenco-seminari/simonetta-abenda-universita-di-bologna"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -18223,6 +19410,85 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-riolo",
+      "name": "Stefano Riolo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/stefano.riolo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dm.unibo.it/~stefano.riolo/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/stefano.riolo/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/stefano.riolo/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, hyperbolic structures and geometric topology of manifolds",
+          "url": "https://www.unibo.it/sitoweb/stefano.riolo/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "vittorio-martino",
+      "name": "Vittorio Martino",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Mathematics",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/vittorio.martino3",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unibo.it/~martino/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/vittorio.martino3/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/vittorio.martino3/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and Complex geometry, sub-Riemannian and Riemannian geometry, curvature and geometric PDE",
+          "url": "https://www.unibo.it/sitoweb/vittorio.martino3/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
