@@ -5347,7 +5347,7 @@
     {
       "id": "padua",
       "coverage": "sample",
-      "coverageNote": "已解析 2/8 个登记来源，2 条任职或方向待核。 已收录 37 位学者，个人主页 30、CV 8、指标 0。 已取得数学系 UniFind 164 人全名册，核对数学系个人档、代数及复几何、几何与全局分析、分析方向名册。沿用已有确认。Francis Sullivan 与 Maurizio Candilera 只找到旧教员或未注明日期的联系页。物理及工程院系与研究中心仍待对账。",
+      "coverageNote": "已解析 2/12 个登记来源，2 条任职或方向待核。 已收录 46 位学者，个人主页 32、CV 12、指标 0。 已比对 UniFind 数学 164、物理天文 250、土木环境建筑 180、信息工程 239、工业工程 232 人的全员名册与针对几何研究的分组。记录 INFN 分工、荣休及转任。Francis Sullivan 和 Maurizio Candilera 的现任正式教职缺少可查的日期和同人来源，学院系别仍在对账。",
       "rosterLinks": [
         [
           "Area :: Dipartimento di Matematica “Tullio Levi-Civita”",
@@ -5376,6 +5376,22 @@
         [
           "Docenti · Dipartimento di Matematica",
           "https://docenti.math.unipd.it/"
+        ],
+        [
+          "UniFind · Information Engineering",
+          "https://unifind.unipd.it/resource/orgunit/108844?language=en-US"
+        ],
+        [
+          "UniFind · Physics and Astronomy",
+          "https://unifind.unipd.it/resource/orgunit/108838?language=en-US"
+        ],
+        [
+          "UniFind · Industrial Engineering",
+          "https://unifind.unipd.it/resource/orgunit/108834?language=en-US"
+        ],
+        [
+          "UniFind · Civil, Environmental and Architectural Engineering",
+          "https://unifind.unipd.it/resource/orgunit/108833?language=en-US"
         ],
         [
           "UniFind · Department of Mathematics",
@@ -58090,6 +58106,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "fabio-apruzzi",
+      "name": "Fabio Apruzzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/fabio.apruzzi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp299522?type=all",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Complex geometry, Calabi–Yau constructions and elliptic fibrations in geometric engineering",
+          "url": "https://arxiv.org/abs/1507.03235"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "federico-bambozzi",
       "name": "Federico Bambozzi",
       "aliases": [],
@@ -58327,6 +58383,123 @@
       "recordStatus": "directory"
     },
     {
+      "id": "franco-rampazzo",
+      "name": "Franco Rampazzo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/franco.rampazzo/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~rampazzo/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, nonsmooth differential geometry, Lie brackets and Riemannian foliations",
+          "url": "https://www.math.unipd.it/~rampazzo/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gianguido-dall-agata",
+      "name": "Gianguido Dall'Agata",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Ordinario",
+          "url": "https://www.unipd.it/contatti/gianguido.dallagata",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://userswww.pd.infn.it/~dallagat/research.html",
+      "homepageStatus": null,
+      "cvUrl": "https://dataweb.unipd.it/persone/sites/default/files/CV_1EBE2747663421C4CBA040A2633B4BDA_EN.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp24890",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, special structures and intrinsic torsion of warped compactifications",
+          "url": "https://arxiv.org/abs/hep-th/0311146"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gianpaolo-savio",
+      "name": "Gianpaolo Savio",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Civil, Environmental and Architectural Engineering",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/gianpaolo.savio",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://wwwassets.unipd.it/sites/default/files/alkemy_didattica/documents/CV_77C3879CF715B2B4F8C7867AEFBB8926_IT_2.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, differential quantities of free-form surfaces and geometric surface design",
+          "url": "https://www.dicea.unipd.it/en/node/670"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giorgio-stefani",
       "name": "Giorgio Stefani",
       "aliases": [],
@@ -58523,6 +58696,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "luca-martucci",
+      "name": "Luca Martucci",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unipd.it/resource/person/110311",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://wwwassets.unipd.it/sites/default/files/alkemy_didattica/documents/CV_781B881E039C0D78A149A4F4C0D208C4_IT_0.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Differential geometry, generalized complex geometry and geometric structures in flux compactification",
+          "url": "https://www.unipd.it/data/cv/cv-en/781B881E039C0D78A149A4F4C0D208C4.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "luca-prelli",
       "name": "Luca Prelli",
       "aliases": [],
@@ -58674,6 +58887,46 @@
         {
           "text": "Differential geometry, differential-geometric structures in nonholonomic mechanics and geometric control",
           "url": "https://www.math.unipd.it/en/department/people/marco.favretti/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-matone",
+      "name": "Marco Matone",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/marco.matone",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp00476",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Algebraic geometry, Riemann surfaces, moduli of curves and singular spin structures",
+          "url": "https://www.research.unipd.it/cris/rp/rp00476"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -58937,7 +59190,7 @@
       "cvUrl": null,
       "cvType": null,
       "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": null,
+      "publicationsUrl": "https://www.math.unipd.it/~tommasi/publi.html",
       "publicationCounts": [],
       "opportunities": [],
       "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
@@ -58973,6 +59226,45 @@
       "tags": [],
       "homepage": "https://www.math.unipd.it/~rossip/",
       "homepageStatus": null,
+      "cvUrl": "https://wwwassets.unipd.it/sites/default/files/pdf_imported_files/Curriculum%20Vitae%20Paolo%20Rossi_1.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://www.math.unipd.it/~rossip/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, moduli spaces of curves, Gromov–Witten theory and integrable hierarchies",
+          "url": "https://www.math.unipd.it/en/department/people/paolo.rossi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pierpaolo-mastrolia",
+      "name": "Pierpaolo Mastrolia",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Ordinario",
+          "url": "https://www.unipd.it/contatti/pierpaolo.mastrolia",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
       "cvStatus": "独立 CV 待核对。",
@@ -58985,8 +59277,8 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Algebraic geometry, moduli spaces of curves, Gromov–Witten theory and integrable hierarchies",
-          "url": "https://www.math.unipd.it/en/department/people/paolo.rossi/"
+          "text": "Algebraic geometry, intersection theory, relative cohomology and logarithmic forms in Feynman integral geometry",
+          "url": "https://doi.org/10.1007/JHEP02(2019)139"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -59113,6 +59405,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "roberto-volpato",
+      "name": "Roberto Volpato",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/roberto.volpato",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://unifind.unipd.it/resource/person/13292",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Algebraic geometry, K3 surfaces, symplectic automorphisms and Riemann-surface supermoduli",
+          "url": "https://cmtp.uniroma2.it/seminari-new2.php?pagina=18"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "sergej-monavari",
       "name": "Sergej Monavari",
       "aliases": [],
@@ -59146,6 +59478,45 @@
         {
           "text": "Algebraic geometry, enumerative geometry, moduli spaces and Donaldson–Thomas theory",
           "url": "https://www.math.unipd.it/en/department/people/sergej.monavari/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-massai",
+      "name": "Stefano Massai",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Physics and Astronomy Galileo Galilei",
+          "title": "Professore Associato",
+          "url": "https://unifind.unipd.it/resource/person/203382",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp32855",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, differential geometry of string backgrounds, Stenzel metrics and torus fibrations",
+          "url": "https://www.research.unipd.it/cris/rp/rp32855"
         }
       ],
       "checkedAt": "2026-11-29",
