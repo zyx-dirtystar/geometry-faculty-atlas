@@ -5666,9 +5666,17 @@
     },
     {
       "id": "ntu-singapore",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/20 个登记来源，0 条任职或方向待核。 已收录 16 位学者，个人主页 16、CV 6、指标 0。 2026-11-30 沿用先前数学 70 名册记录及 53 科研岗位、物理 64 名册记录、NIE 26 卡、计算与数据科学学院 121 卡、机械航空教师及关键词、机器人研究中心、CEQM、CQT 和 IAS。新增核对材料 56、化工与生物技术 86、土木环境 66、生科 70、电机 130、计算学院交叉委任 5 和机械航空研究人员 99 条。补隐式曲面、高斯曲率和光学纤维丛，核实 Leonard Tristan Huang 的具名算子代数成果以及 K. Jimmy Hsia 于 2026-08-01 全职转赴东部理工大学。继续追查高级讲师兼 PI 的职级边界、几何力学合作论文现任署名、亚洲环境学院与新加坡三维打印中心。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/24 个登记来源，0 条任职或方向待核。 已收录 17 位学者，个人主页 17、CV 6、指标 0。 2026-11-30 完成校级公开名册对账。沿用数学 70 名册记录及 53 个科研岗位、物理 64、NIE 28、计算学院 121 正式卡及 5 跨聘、机械航空全教师与关键词及 99 科研职员、材料 56、化工及生物技术 86、土木环境 66、生科 70、电机 130。本次补核环境学院 38 教师及 41 科研人员、3D 打印中心 55、机器人研究中心 60，以及校级目录、CEQM、CQT、IAS 和几何研讨活动。新增核实 Wang、Sourin、Shen 和 Lum 的现任教授及方向。Yong 的曲率研究已确认，现任 Senior Lecturer 与结束时间从本校名册及本人履历核实。Hsia、Liu、Huang 与 Linghu 的南洋理工研究或名册痕迹按新雇用单位和公开履历处理。数学教授、独立研究人员及跨院名单同时覆盖职级和研究边界。个人计量只采用现成可确认来源。",
       "rosterLinks": [
+        [
+          "Asian School of the Environment · faculty",
+          "https://www.ntu.edu.sg/ase/aboutus/staff-directory/faculty"
+        ],
+        [
+          "Asian School of the Environment · research staff",
+          "https://www.ntu.edu.sg/ase/aboutus/staff-directory/research-staff"
+        ],
         [
           "Computing and Data Science · faculty",
           "https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds"
@@ -5734,6 +5742,10 @@
           "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
         ],
         [
+          "Singapore Centre for 3D Printing · faculty",
+          "https://www.ntu.edu.sg/sc3dp/about-us/our-people/faculty-directory"
+        ],
+        [
           "数学学部教师名录",
           "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
         ],
@@ -5744,6 +5756,10 @@
         [
           "Robotics Research Centre · groups and faculty PIs",
           "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups"
+        ],
+        [
+          "Robotics Research Centre · faculty investigators and research staff",
+          "https://www.ntu.edu.sg/rrc/our-people"
         ],
         [
           "Biological Sciences · leadership and academic categories",
@@ -54816,6 +54832,53 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "guo-zhan-lum",
+      "name": "Guo Zhan Lum",
+      "aliases": [
+        "Lum Guo Zhan",
+        "Lum, Guo Zhan"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "School of Mechanical and Aerospace Engineering",
+          "title": "Associate Professor",
+          "url": "https://www.ntu.edu.sg/rrc/our-people",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/ntuminiaturesoftroboticslab/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核查现任中心教师名册、校级个人档、本人实验室和具名论文；本批未见可直接采用的公开作者级论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Shape-programmable magnetic soft matter",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068264/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of programmable elastic curves, planar curvature fields and inverse shape design for soft structures",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068264/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
