@@ -4019,7 +4019,7 @@
     {
       "id": "pisa",
       "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，13 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 2、指标 0。 已查看数学系 Geometry 页面及研究生研究方向说明，覆盖复／微分、代数与算术等研究组。用校级个人档案确认部分任职，其他人仍待与本校当前人员列表对账。",
+      "coverageNote": "已解析 1/4 个登记来源，1 条任职或方向待核。 已收录 30 位学者，个人主页 27、CV 19、指标 0。 比萨数学系公开人事源共 523 条含历史及非教职，按现行内部职级和起止日期筛选。对照几何、代数、分析与数学物理，核证复动力系统、超曲曲率、辛填充、Hodge 度量、代数模空间、奇异空间微分几何及广义相对论。已核实 Carlo Petronio、Daniele Angella、Jasmin Raissy 和 Gennaro Amendola 在其他单位任职，以及 Rita Pardini 退休。Michele Grassi 现职及跨院和边界研究尚待下一批。",
       "rosterLinks": [
         [
           "Dipartimento di Matematica · Docenti",
@@ -4032,6 +4032,10 @@
         [
           "数学系 Geometria · People",
           "https://people.dm.unipi.it/geom/peoplelist.html"
+        ],
+        [
+          "Department of Mathematics · 官方职级及聘期目录",
+          "https://manage.dm.unipi.it/api/v0/public/staff-list/"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -59556,6 +59560,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandra-pluda",
+      "name": "Alessandra Pluda",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://alessandra-pluda.wixsite.com/website",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curvature flow of networks and surfaces, mean curvature and curvature bounds",
+          "url": "https://alessandra-pluda.wixsite.com/website/publications"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-di-lorenzo",
       "name": "Andrea Di Lorenzo",
       "aliases": [],
@@ -59597,6 +59640,475 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrea-maffei",
+      "name": "Andrea Maffei",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/maffei/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.dm.unipi.it/gaiffi/currmaffei.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of quiver varieties, actions of algebraic groups and geometric representation theory",
+          "url": "https://ems.press/journals/cmh/articles/473"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andrea-tamburelli",
+      "name": "Andrea Tamburelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/andrea-tamburelli-176733-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/~a019210/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://pagine.dm.unipi.it/~a019210/CV.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of anti-de Sitter manifolds, maximal surfaces, Teichmüller spaces and geometric structures",
+          "url": "https://pagine.dm.unipi.it/~a019210/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "bruno-martelli",
+      "name": "Bruno Martelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/bruno-martelli-4024-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://web.dm.unipi.it/martelli/",
+      "homepageStatus": null,
+      "cvUrl": "https://users.dm.unipi.it/martelli/files/cv_it.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic three- and four-manifolds and their totally geodesic submanifolds",
+          "url": "https://web.dm.unipi.it/martelli/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-lombardo",
+      "name": "Davide Lombardo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/davide-lombardo-122726/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://users.dm.unipi.it/lombardo/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.dm.unipi.it/lombardo/files/CVita.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of abelian varieties, Jacobians, and rational or integral points on curves",
+          "url": "https://people.dm.unipi.it/lombardo/Publications.php"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "diego-conti",
+      "name": "Diego Conti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/conti/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of homogeneous metrics, special holonomy, symplectic six-manifolds and SU(3) structures",
+          "url": "https://arxiv.org/abs/math/0601002"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ekaterina-pervova",
+      "name": "Ekaterina Pervova",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Researcher",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of diffeological vector pseudobundles, diffeological connections and smooth structures",
+          "url": "https://arpi.unipi.it/retrieve/e0d6c928-2980-fcf8-e053-d805fe0aa794/diffeology_connections.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ettore-minguzzi",
+      "name": "Ettore Minguzzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/ettore-minguzzi-202104/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/ettore-minguzzi/home",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/ettore-minguzzi/cv",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian manifolds, causal structure and Lorentzian distance",
+          "url": "https://arxiv.org/abs/2608.19502"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fabrizio-bianchi",
+      "name": "Fabrizio Bianchi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://people.cs.dm.unipi.it/bianchi/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.cs.dm.unipi.it/bianchi/cv-eng_fabrizio_bianchi_25-01.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of holomorphic dynamics on projective spaces, parameter spaces and stability of holomorphic maps",
+          "url": "https://people.cs.dm.unipi.it/bianchi/research.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "filippo-gianluca-callegaro",
+      "name": "Filippo Gianluca Callegaro",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/~callegaro/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.dm.unipi.it/~callegaro/files/cv_en_callegaro.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry of toric arrangements, their complements and cohomology",
+          "url": "https://arxiv.org/abs/1806.02195"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-sala",
+      "name": "Francesco Sala",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://web.dm.unipi.it/sala/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.dm.unipi.it/sala/assets/pdf/francesco_sala_curriculum_vitae.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of moduli stacks of sheaves, cohomological Hall algebras, and geometric representation theory",
+          "url": "https://www.dm.unipi.it/research/areas/algebra/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gabriele-viaggi",
+      "name": "Gabriele Viaggi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Tenure-Track Assistant Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/gabriele-viaggi-216573/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/~a058753/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://pagine.dm.unipi.it/~a058753/cv2025.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic 3-manifolds, Teichmüller theory and random 3-manifold geometry",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/topo.70096"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanni-gaiffi",
+      "name": "Giovanni Gaiffi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giovanni-gaiffi-4670-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/~gaiffi/papersnew.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of compactifications of toric and subspace arrangements, wonderful models and their cohomologies",
+          "url": "https://arxiv.org/abs/2205.00443"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giulio-bresciani",
       "name": "Giulio Bresciani",
       "aliases": [],
@@ -59630,6 +60142,594 @@
         {
           "text": "Algebraic geometry and arithmetic geometry of fundamental groups, stacks and rational points",
           "url": "https://sites.google.com/view/bresciani/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gregory-james-pearlstein",
+      "name": "Gregory James Pearlstein",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/gregory-james-pearlstein-167739/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://users.math.msu.edu/users/gpearl/vitae-2012.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, complex geometry and differential geometry of mixed Hodge structures, period domains and their metrics",
+          "url": "https://arxiv.org/abs/1407.4082"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "guido-franchetti",
+      "name": "Guido Franchetti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Fixed-Term Assistant Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/guido-franchetti-200534/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gravitational instantons, ALF Riemannian manifolds and harmonic forms",
+          "url": "https://arxiv.org/abs/1410.2864"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "leonardo-patimo",
+      "name": "Leonardo Patimo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Type B Assistant Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/leonardo-patimo-195215-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://lpatimo.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://lpatimo.github.io/CVshort.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Schubert varieties, intersection cohomology and geometric representation theory",
+          "url": "https://doi.org/10.1016/j.jalgebra.2021.10.003"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luis-ferroni",
+      "name": "Luis Ferroni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Tenure-Track Assistant Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/luis-ferroni-210613/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/ferroniluis/home/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and algebraic combinatorics of matroid Chow rings, Grassmannians, and intersection cohomology",
+          "url": "https://arxiv.org/abs/2212.03190"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-abate",
+      "name": "Marco Abate",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/marco-abate-5723/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/abate/",
+      "homepageStatus": null,
+      "cvUrl": "https://pagine.dm.unipi.it/abate/resources/Home/Curriculum/Curriculum-italiano/curr_Abate_breve.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and holomorphic dynamics of complex manifolds, local discrete systems and geodesics",
+          "url": "https://arxiv.org/abs/0903.3289"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-franciosi",
+      "name": "Marco Franciosi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/marco-franciosi-3979/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/~a008702/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.dm.unipi.it/franciosi/curric-2016.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of canonical rings, algebraic curves and surfaces, and their moduli",
+          "url": "https://arxiv.org/abs/1107.0579"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mario-salvetti",
+      "name": "Mario Salvetti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/mario-salvetti-4036/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/salvetti/personale.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of complements of complex hyperplane arrangements, configuration spaces and arrangement cohomology",
+          "url": "https://arxiv.org/abs/0705.2874"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "massimo-caboara",
+      "name": "Massimo Caboara",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Researcher",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/massimo-caboara-4935/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/caboara/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, computational algebraic geometry, Gröbner bases, Gröbner fans and varieties",
+          "url": "https://umi.dm.unibo.it/wp-content/uploads/2020/12/canidatura_massimo_caboara.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matteo-novaga",
+      "name": "Matteo Novaga",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/matteo-novaga-339/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/novaga/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.dm.unipi.it/novaga/varie/curriculum.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of curvature-driven flows for curves, networks and hypersurfaces",
+          "url": "https://arxiv.org/abs/math/0302164"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mattia-talpo",
+      "name": "Mattia Talpo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/talpo/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.dm.unipi.it/talpo/stuff/cv.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, logarithmic geometry, root stacks, moduli of sheaves and degeneration",
+          "url": "https://people.dm.unipi.it/talpo/stuff/posterV5.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-lisca",
+      "name": "Paolo Lisca",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/paolo-lisca-4806/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.dm.unipi.it/~lisca/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of contact manifolds and symplectic fillings, Stein structures and low-dimensional manifolds",
+          "url": "https://arxiv.org/abs/math/0312354"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-frigerio",
+      "name": "Roberto Frigerio",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/roberto-frigerio-2647/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/frigerio/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.dm.unipi.it/frigerio/files/curr.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic manifolds with geodesic boundary, bounded cohomology and simplicial volume",
+          "url": "https://people.dm.unipi.it/frigerio/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sandro-manfredini",
+      "name": "Sandro Manfredini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Researcher",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/sandro-manfredini-5746/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/manfredi/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry of algebraic plane curves and their braid monodromy",
+          "url": "https://arpi.unipi.it/retrieve/e0d6c92c-6b79-fcf8-e053-d805fe0aa794/manuscripta1371.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tamas-szamuely",
+      "name": "Tamás Szamuely",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/tamas/",
+      "homepageStatus": null,
+      "cvUrl": "https://pagine.dm.unipi.it/tamas/cv.pdf",
+      "cvType": "具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry, étale fundamental groups, algebraic cycles and rational points",
+          "url": "https://pagine.dm.unipi.it/tamas/publ.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "valentino-magnani",
+      "name": "Valentino Magnani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/magnani/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of sub-Riemannian manifolds, Heisenberg groups and geometric measure theory",
+          "url": "https://arxiv.org/abs/2302.00040"
         }
       ],
       "checkedAt": "2026-11-29",
