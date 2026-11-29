@@ -5347,11 +5347,15 @@
     {
       "id": "padua",
       "coverage": "sample",
-      "coverageNote": "已解析 2/5 个登记来源，18 条任职或方向待核。 已收录 3 位学者，个人主页 3、CV 2、指标 0。 已用数学系现任个人档案确认部分代数几何组成员的职级。其他研究组和只有旧主页的任职仍待核。",
+      "coverageNote": "已解析 2/8 个登记来源，2 条任职或方向待核。 已收录 37 位学者，个人主页 30、CV 8、指标 0。 已取得数学系 UniFind 164 人全名册，核对数学系个人档、代数及复几何、几何与全局分析、分析方向名册。沿用已有确认。Francis Sullivan 与 Maurizio Candilera 只找到旧教员或未注明日期的联系页。物理及工程院系与研究中心仍待对账。",
       "rosterLinks": [
         [
           "Area :: Dipartimento di Matematica “Tullio Levi-Civita”",
           "https://www.math.unipd.it/en//research/research-areas/sub-area/research-area/17/"
+        ],
+        [
+          "Analysis",
+          "https://www.math.unipd.it/en/research/research-areas/sub-area/research-area/21/"
         ],
         [
           "Dipartimento di Matematica · Personale",
@@ -5362,12 +5366,20 @@
           "https://www.math.unipd.it/~bertapel/geometry.html"
         ],
         [
+          "Geometry and global analysis",
+          "https://www.math.unipd.it/en/research/research-areas/sub-area/research-area/19/"
+        ],
+        [
           "Geometria Algebrica e Teoria dei Numeri · People",
           "https://docenti.math.unipd.it/geometria/people"
         ],
         [
           "Docenti · Dipartimento di Matematica",
           "https://docenti.math.unipd.it/"
+        ],
+        [
+          "UniFind · Department of Mathematics",
+          "https://unifind.unipd.it/resource/orgunit/108845?language=en-US"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -57723,13 +57735,327 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandra-bertapelle",
+      "name": "Alessandra Bertapelle",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/alessandra.bertapelle/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~bertapel",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, 1-motives, Barsotti–Tate groups and varieties over valuation fields",
+          "url": "https://www.math.unipd.it/en/department/people/alessandra.bertapelle/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andrea-d-agnolo",
+      "name": "Andrea D'Agnolo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/andrea.d'agnolo/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~dagnolo",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, analytic D-modules and microlocal sheaf theory on complex manifolds",
+          "url": "https://www.math.unipd.it/en/department/people/andrea.d'agnolo/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andriy-regeta",
+      "name": "Andriy Regeta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore (RTD-B)",
+          "url": "https://www.math.unipd.it/en/department/people/andriy.regeta/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, automorphisms of algebraic varieties, Cremona groups and algebraic groups",
+          "url": "https://www.math.unipd.it/en/department/people/andriy.regeta/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "annalisa-massaccesi",
+      "name": "Annalisa Massaccesi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/annalisa.massaccesi/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric measure theory of currents, minimal networks and Carnot groups",
+          "url": "https://www.math.unipd.it/en/department/people/annalisa.massaccesi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "bruno-chiarellotto",
+      "name": "Bruno Chiarellotto",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/bruno.chiarellotto/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~chiarbru",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, realizations of motives, p-adic Hodge theory and derived analytic geometry",
+          "url": "https://www.math.unipd.it/en/department/people/bruno.chiarellotto/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "cristiana-bertolin",
+      "name": "Cristiana Bertolin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/cristiana.bertolin/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [
+        "Algebraic geometry, motives and periods"
+      ],
+      "homepage": "https://www.math.unipd.it/~bertolin",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, motives and periods",
+          "url": "https://www.math.unipd.it/en/research/research-areas/sub-area/research-area/16/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-barilari",
+      "name": "Davide Barilari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/davide.barilari/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~barilari/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian geometry, curvature and geometric control",
+          "url": "https://www.math.unipd.it/en/department/people/davide.barilari/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-vittone",
+      "name": "Davide Vittone",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/davide.vittone/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://davidevittonewebsite.wordpress.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian geometry, geometric measure theory and Carnot groups",
+          "url": "https://www.math.unipd.it/en/department/people/davide.vittone/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ernesto-carlo-mistretta",
       "name": "Ernesto Carlo Mistretta",
       "aliases": [],
       "affiliations": [
         {
           "schoolId": "padua",
-          "department": "数学系",
+          "department": "Department of Mathematics Tullio Levi-Civita",
           "title": "Professore Associato",
           "url": "https://www.math.unipd.it/en/department/people/ernesto_carlo.mistretta/",
           "type": "primary",
@@ -57740,14 +58066,7 @@
         "algebraic"
       ],
       "tags": [
-        "(Vector bundles, positivity, stability",
-        "Moduli spaces",
-        "Projective varieties)",
-        "Algebraic and arithmetic geometry research group",
-        "Algebraic geometry, curves, and vector bundles",
-        ":",
-        "- Chow rings of projective varieties",
-        "- Moduli spaces of curves"
+        "Algebraic geometry, curves, and vector bundles"
       ],
       "homepage": "https://www.math.unipd.it/~ernesto/",
       "homepageStatus": null,
@@ -57763,27 +58082,90 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "(Vector bundles, positivity, stability.; Moduli spaces; Projective varieties)",
-          "url": "https://www.math.unipd.it/en//research/research-areas/sub-area/research-area/17/"
-        },
-        {
-          "text": "Algebraic and arithmetic geometry research group",
-          "url": "https://www.math.unipd.it/~bertapel/geometry.html"
-        },
-        {
           "text": "Algebraic geometry, curves, and vector bundles",
-          "url": "https://www.math.unipd.it/~ernesto/"
-        },
-        {
-          "text": ":",
-          "url": "https://www.math.unipd.it/en/department/people/ernesto_carlo.mistretta/"
-        },
-        {
-          "text": "My research interests: - Vector bundles on projective varieties, their moduli spaces, positivity; - Chow rings of projective varieties; - Moduli spaces of curves; - Complex surfaces.",
           "url": "https://www.math.unipd.it/~ernesto/"
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "federico-bambozzi",
+      "name": "Federico Bambozzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/federico.bambozzi/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.federicobambozzi.eu/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.federicobambozzi.eu/documents/CV.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Complex geometry, derived algebraic and analytic geometry, Stein and non-Archimedean spaces",
+          "url": "https://www.math.unipd.it/en/department/people/federico.bambozzi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "federico-piazzon",
+      "name": "Federico Piazzon",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/federico.piazzon/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~fpiazzon/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, pluripotential theory, complex polynomial approximation and equilibrium measures",
+          "url": "https://www.math.unipd.it/en/department/people/federico.piazzon/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -57793,7 +58175,7 @@
       "affiliations": [
         {
           "schoolId": "padua",
-          "department": "数学系",
+          "department": "Department of Mathematics Tullio Levi-Civita",
           "title": "Professore Ordinario",
           "url": "https://www.math.unipd.it/en/department/people/francesco.bottacin/",
           "type": "primary",
@@ -57804,12 +58186,7 @@
         "algebraic"
       ],
       "tags": [
-        "(vector bundles",
-        "higgs bundles",
-        "moduli spaces)",
-        "Algebraic and arithmetic geometry research group",
-        "Algebraic geometry and Poisson structures on moduli spaces",
-        ":"
+        "Algebraic geometry and Poisson structures on moduli spaces"
       ],
       "homepage": "https://www.math.unipd.it/~bottacin/",
       "homepageStatus": null,
@@ -57825,23 +58202,833 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "(vector bundles; higgs bundles; moduli spaces)",
-          "url": "https://www.math.unipd.it/en//research/research-areas/sub-area/research-area/17/"
-        },
-        {
-          "text": "Algebraic and arithmetic geometry research group",
-          "url": "https://www.math.unipd.it/~bertapel/geometry.html"
-        },
-        {
           "text": "Algebraic geometry and Poisson structures on moduli spaces",
           "url": "https://www.math.unipd.it/users/~bottacin/ricerca_en.htm"
-        },
-        {
-          "text": ":",
-          "url": "https://www.math.unipd.it/en/department/people/francesco.bottacin/"
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-esposito",
+      "name": "Francesco Esposito",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/francesco.esposito/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, quiver Grassmannians, orbits in symmetric varieties and algebraic groups",
+          "url": "https://www.unipd.it/en/sites/en.unipd.it/files/Panel_MAT_16.02.23.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-fasso",
+      "name": "Francesco Fassò",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/francesco.fasso'/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~fasso",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.math.unipd.it/~fasso/research/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic geometry, geometric mechanics and constrained Hamiltonian systems",
+          "url": "https://www.math.unipd.it/en/department/people/francesco.fasso'/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francescopaolo-montefalcone",
+      "name": "Francescopaolo Montefalcone",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore Confermato",
+          "url": "https://www.math.unipd.it/en/department/people/francescopaolo.montefalcone/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian geometry, Carnot groups and minimal surfaces",
+          "url": "https://www.math.unipd.it/en/department/people/francescopaolo.montefalcone/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giorgio-stefani",
+      "name": "Giorgio Stefani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore (RTT)",
+          "url": "https://www.math.unipd.it/en/department/people/giorgio.stefani/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://giorgiostefani.weebly.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian curvature, metric measure spaces and geometric analysis",
+          "url": "https://www.esi.ac.at/static/assets/extras/reports/ESI_Report_2024.43f879fc9471.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanna-carnovale",
+      "name": "Giovanna Carnovale",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/giovanna.carnovale/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~carnoval",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, algebraic groups, conjugacy classes and perverse sheaves",
+          "url": "https://www.math.unipd.it/en/department/people/giovanna.carnovale/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "guido-de-philippis",
+      "name": "Guido De Philippis",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/guido.de_philippis/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://cvgmt.sns.it/person/22/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis, minimal surfaces, Carnot groups and geometric measure theory",
+          "url": "https://cvgmt.sns.it/person/22/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jakob-scholbach",
+      "name": "Jakob Scholbach",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/jakob.scholbach/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://jakobscholbach.github.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry, motives and the Langlands program",
+          "url": "https://www.math.unipd.it/en/department/people/jakob.scholbach/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luca-baracco",
+      "name": "Luca Baracco",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/luca.baracco/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~baracco/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.unipd.it/~baracco/CV_baracco2020%20%281%29.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Differential geometry, analytic discs, complex boundary geometry and symplectic billiards",
+          "url": "https://www.math.unipd.it/en/department/people/luca.baracco/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luca-prelli",
+      "name": "Luca Prelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/luca.prelli/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, sheaves on analytic spaces, subanalytic sites and D-modules",
+          "url": "https://www.math.unipd.it/en/department/people/luca.prelli/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luis-c-garcia-naranjo",
+      "name": "Luis C. García-Naranjo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/en/contatti/luis.garcianaranjo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~garciana",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.unipd.it/~garciana/files/cvLGN.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Lie-group geometry, almost-Poisson structures and nonholonomic mechanics",
+          "url": "https://doi.org/10.1007/s00332-024-10084-w"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luisa-fiorot",
+      "name": "Luisa Fiorot",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/luisa.fiorot/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~fiorot/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Algebraic geometry, D-modules, de Rham complexes and derived categories",
+          "url": "https://www.math.unipd.it/en/department/people/luisa.fiorot/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-favretti",
+      "name": "Marco Favretti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore Confermato",
+          "url": "https://www.math.unipd.it/en/department/people/marco.favretti/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~favretti",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, differential-geometric structures in nonholonomic mechanics and geometric control",
+          "url": "https://www.math.unipd.it/en/department/people/marco.favretti/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matteo-longo",
+      "name": "Matteo Longo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/matteo.longo/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~mlongo/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry of elliptic curves, Heegner points and Iwasawa theory",
+          "url": "https://www.math.unipd.it/en/department/people/matteo.longo/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mattia-fogagnolo",
+      "name": "Mattia Fogagnolo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore (RTT)",
+          "url": "https://www.math.unipd.it/en/department/people/mattia.fogagnolo/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/mattiafogagnolo/home-page",
+      "homepageStatus": null,
+      "cvUrl": "https://drive.google.com/file/d/1l6OMMZ-4sZFXq4KsPVeP9Shkz9ILY9Tq/view",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Riemannian geometry, curvature in low regularity and geometric flows",
+          "url": "https://www.math.unipd.it/en/department/people/mattia.fogagnolo/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "maurizio-cailotto",
+      "name": "Maurizio Cailotto",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore Confermato",
+          "url": "https://www.math.unipd.it/en/department/people/maurizio.cailotto/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~maurizio",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, non-Archimedean geometry, cohomology of varieties and differential modules",
+          "url": "https://www.math.unipd.it/en/department/people/maurizio.cailotto/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michele-fornea",
+      "name": "Michele Fornea",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore (RTD-B)",
+          "url": "https://www.math.unipd.it/en/department/people/michele.fornea/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp389117",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry of Shimura varieties, plectic Jacobians and Abel–Jacobi maps",
+          "url": "https://www.math.unipd.it/en/department/people/michele.fornea/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "nicola-mazzari",
+      "name": "Nicola Mazzari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/nicola.mazzari/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://nimath.github.io",
+      "homepageStatus": null,
+      "cvUrl": "https://nimath.github.io/cv/",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://nimath.github.io/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Complex geometry, abelian varieties, mixed Hodge structures and de Rham cohomology",
+          "url": "https://www.math.unipd.it/en/department/people/nicola.mazzari/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "olga-bernardi",
+      "name": "Olga Bernardi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore",
+          "url": "https://www.math.unipd.it/en/department/people/olga.bernardi/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~obern",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic topology and mathematical billiards",
+          "url": "https://www.math.unipd.it/en/department/people/olga.bernardi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "orsola-tommasi",
+      "name": "Orsola Tommasi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/orsola.tommasi/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~tommasi",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, moduli spaces and cohomology of algebraic varieties",
+          "url": "https://www.math.unipd.it/en/department/people/orsola.tommasi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-rossi",
+      "name": "Paolo Rossi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/paolo.rossi/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~rossip/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, moduli spaces of curves, Gromov–Witten theory and integrable hierarchies",
+          "url": "https://www.math.unipd.it/en/department/people/paolo.rossi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pietro-polesello",
+      "name": "Pietro Polesello",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore",
+          "url": "https://www.math.unipd.it/en/department/people/pietro.polesello/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~pietro",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, deformation quantization, algebroid stacks and D-modules on complex manifolds",
+          "url": "https://www.math.unipd.it/~pietro/index_ing.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -57853,7 +59040,7 @@
       "affiliations": [
         {
           "schoolId": "padua",
-          "department": "数学系",
+          "department": "Department of Mathematics Tullio Levi-Civita",
           "title": "Professore Associato",
           "url": "https://www.math.unipd.it/en/department/people/remke_nanne.kloosterman/",
           "type": "primary",
@@ -57861,13 +59048,10 @@
         }
       ],
       "fields": [
+        "algebraic",
         "complex"
       ],
-      "tags": [
-        "(Elliptic surfaces and elliptic fibrations",
-        "Noether-Lefschetz theory",
-        "Singularity theory)"
-      ],
+      "tags": [],
       "homepage": "https://www.math.unipd.it/~klooster/",
       "homepageStatus": null,
       "cvUrl": "https://www.unipd.it/data/cv/cv-en/6ED89B3A3A362120C986CCC92035A9A2.pdf",
@@ -57882,15 +59066,128 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "(Elliptic surfaces and elliptic fibrations; Noether-Lefschetz theory; Singularity theory)",
-          "url": "https://www.math.unipd.it/en//research/research-areas/sub-area/research-area/17/"
-        },
-        {
-          "text": "Algebraic and complex geometry, elliptic surfaces and fibrations, Hodge loci and singularities",
+          "text": "Algebraic geometry and Complex geometry, elliptic fibrations, Hodge loci and singularities",
           "url": "https://www.math.unipd.it/en/department/people/remke_nanne.kloosterman/"
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-monti",
+      "name": "Roberto Monti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Ordinario",
+          "url": "https://www.math.unipd.it/en/department/people/roberto.monti/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~monti/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.unipd.it/~monti/CV/CV.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://www.math.unipd.it/~monti/pubblicazioni.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis, sub-Riemannian geodesics and Heisenberg geometry",
+          "url": "https://www.math.unipd.it/en/department/people/roberto.monti/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sergej-monavari",
+      "name": "Sergej Monavari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Ricercatore a tempo determinato (RTT)",
+          "url": "https://www.math.unipd.it/en/department/people/sergej.monavari/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/sergej-monavari-math/events",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, enumerative geometry, moduli spaces and Donaldson–Thomas theory",
+          "url": "https://www.math.unipd.it/en/department/people/sergej.monavari/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "valentina-franceschi",
+      "name": "Valentina Franceschi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professoressa Associata",
+          "url": "https://events.math.unipd.it/circolimatematici/docenti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/franceschivale/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian and weighted manifolds, curvature and isoperimetric problems",
+          "url": "https://www.math.unipd.it/en/department/people/valentina.franceschi/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
