@@ -10883,7 +10883,7 @@
     {
       "id": "birmingham",
       "coverage": "sample",
-      "coverageNote": "已解析 2/16 个登记来源，2 条任职或方向待核。 已收录 20 位学者，个人主页 7、CV 3、指标 0。 已核对数学 81、物理天文 79、计算机 94、电子电气 53、机械 60、土木 39 位及迪拜学术名册和轨道中心。新确认 Jack Binysh 的几何研究。旧几何建模页中的 Alan Ball 和 Robert Cripps 未在现任名册出现，旧具名任职与新名单尚无法互证。",
+      "coverageNote": "已解析 2/18 个登记来源，3 条任职或方向待核。 已收录 22 位学者，个人主页 9、CV 5、指标 1。 已核对数学 81、物理天文 79、计算机 94、电子电气 53、机械 60、土木 39 位及迪拜学术名册和轨道中心。新确认 Jack Binysh 的几何研究。旧几何建模页中的 Alan Ball 和 Robert Cripps 未在现任名册出现，旧具名任职与新名单尚无法互证。 2026-11-30 交叉暨南联合学院 35 张专业教师卡、27 张导师卡及校方课程。新入 Haoren Xiong、Peter Tiňo，并补本人主页和公开 CV。确认 Sachs 已任 Lancaster、Kombrink 在伯明翰是荣誉研究员且正式任 Bremen；Gong、Huang、Fan 的正式教职在暨南。2025 年合作办学报告附件跳转校内认证，继续按公开教师组逐人交叉。Cripps 与 Cross 的 2022 曲线连续性论文补明历史署名；公司/大学现任卡未确认两人职级。Alan Ball 的站点地图仍链接陈旧个人档，未见近期岗位资料；三人现任状态仍待核。",
       "rosterLinks": [
         [
           "Geometry and Mathematical Physics",
@@ -10920,6 +10920,14 @@
         [
           "Our staff and students - University of Birmingham",
           "https://www.birmingham.ac.uk/research/centres-institutes/research-in-mathematics/algebra/members"
+        ],
+        [
+          "Jinan–Birmingham · Professional teaching staff",
+          "https://birmingham.jnu.edu.cn/37941/list.htm"
+        ],
+        [
+          "Jinan–Birmingham · Academic mentors",
+          "https://birmingham.jnu.edu.cn/37983/list.htm"
         ],
         [
           "School of Mathematics · Academic staff",
@@ -17639,6 +17647,56 @@
       "recordStatus": "directory"
     },
     {
+      "id": "haoren-xiong",
+      "name": "Haoren Xiong",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/haoren-xiong",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/haorenxiong-math/",
+      "homepageStatus": null,
+      "cvUrl": "https://drive.google.com/file/d/1wEO1ravXmw4b7awYgAX8ybP9kz1DH-Fs/view?usp=sharing",
+      "cvType": "本人公开学术 CV（PDF）",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/view/haorenxiong-math/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "伯明翰科研门户的 ORCID 与 OpenAlex A5076743281 对应，但其作品列表混入另一位重庆大学同名作者的论文。已与本人公开论文表核对，合并档案的计数留空。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Asymptotic expansions for semilinear waves on asymptotically flat spacetimes",
+          "year": 2026,
+          "url": "https://link.springer.com/article/10.1007/s13324-026-01264-w"
+        },
+        {
+          "title": "Generic simplicity of resonances in obstacle scattering",
+          "year": 2023,
+          "url": "https://doi.org/10.1090/tran/8894"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric microlocal analysis of asymptotically flat Lorentzian manifolds, and Hadamard shape variation for scattering resonances",
+          "url": "https://link.springer.com/article/10.1007/s13324-026-01264-w"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "jack-binysh",
       "name": "Jack Binysh",
       "aliases": [],
@@ -17959,6 +18017,71 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "peter-tino",
+      "name": "Peter Tiňo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Computer Science",
+          "title": "Professor of Complex and Adaptive Systems",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/computer-science/academic-staff/tino-peter-cs",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://petertino.github.io/web/",
+      "homepageStatus": null,
+      "cvUrl": "https://petertino.github.io/web/cv_pt.pdf",
+      "cvType": "本人公开学术 CV（2026-07-01，PDF）",
+      "cvStatus": null,
+      "publicationsUrl": "https://petertino.github.io/web/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "Springer 作者、2026 个人 CV 和大学岗位同人，ORCID 精确匹配 OpenAlex。记录作者索引总成果和累计引用。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5051182859",
+          "url": "https://openalex.org/A5051182859",
+          "orcid": "https://orcid.org/0000-0003-2330-128X",
+          "authorApiUrl": "https://api.openalex.org/authors/A5051182859",
+          "works": 348,
+          "citations": 10013,
+          "hIndex": 43,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Dualistic Geometry of Locally Inherited Parametrized Densities on Riemannian Manifolds",
+          "year": 2022,
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-04293-5_5"
+        },
+        {
+          "title": "Population-Based Optimization on Riemannian Manifolds",
+          "year": 2022,
+          "url": "https://link.springer.com/book/10.1007/978-3-031-04293-5",
+          "type": "研究专著"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and information geometry of probability densities on Riemannian manifolds, induced dual connections, and Riemannian manifold optimization",
+          "url": "https://link.springer.com/chapter/10.1007/978-3-031-04293-5_5"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
