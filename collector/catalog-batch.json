@@ -231,7 +231,7 @@
     {
       "id": "oxford",
       "coverage": "sample",
-      "coverageNote": "已解析 7/15 个登记来源，0 条任职或方向待核。 已收录 19 位学者，个人主页 11、CV 8、指标 15。 数学研究所当前 A–Z 按十种真实目录标签登记 647 项（含 Academic Faculty 118、Emeritus 42、Postdoctoral Research Associate 65 和跨列重复）。交叉核对 Geometry、Algebra、Number Theory 和 Centre for Nonlinear PDE 等具名名册，继续核其他数学组、学院和联合中心。 原名单 17 条任职或方向待核均核具名来源。增加几何、数学物理与拓扑的论文和跨院入口。学院兼职、数学物理与计算机科学的相关研究组仍继续核对。 加入粒子理论组 52 张具名名卡，并核实 Lukas 和 Constantin 的 Calabi–Yau 研究。",
+      "coverageNote": "已解析 7/18 个登记来源，0 条任职或方向待核。 已收录 26 位学者，个人主页 11、CV 12、指标 15。 数学研究所当前 A–Z 按十种真实目录标签登记 647 项（含 Academic Faculty 118、Emeritus 42、Postdoctoral Research Associate 65 和跨列重复）。交叉核对 Geometry、Algebra、Number Theory 和 Centre for Nonlinear PDE 等具名名册，继续核其他数学组、学院和联合中心。 原名单 17 条任职或方向待核均核具名来源。增加几何、数学物理与拓扑的论文和跨院入口。学院兼职、数学物理与计算机科学的相关研究组仍继续核对。 加入粒子理论组 52 张具名名卡，并核实 Lukas 和 Constantin 的 Calabi–Yau 研究。 2026-11-29 重读 Academic Faculty 全段 118 名，对照几何、代数、OxPDE 几何分析、数学物理和数论专题。补录等距浸入、调和映射流、Lorentzian 时空几何和四条算术或代数几何主聘。更新 Joyce 的 Savilian 讲席与学院。Oxford 的专业研究长聘、独立研究基金岗位及跨学院任职范围仍待对账。",
       "rosterLinks": [
         [
           "Mathematical Institute Algebra Group",
@@ -262,6 +262,10 @@
           "https://www.maths.ox.ac.uk/groups/geometry/members"
         ],
         [
+          "Mathematical Physics · Members",
+          "https://www.maths.ox.ac.uk/groups/mathematical-physics/members"
+        ],
+        [
           "Mathematical Institute · Mathematical Physics group members",
           "https://www.maths.ox.ac.uk/groups/mathematical-physics/members"
         ],
@@ -272,6 +276,14 @@
         [
           "Mathematical Institute · Number Theory",
           "https://www.maths.ox.ac.uk/groups/number-theory/members"
+        ],
+        [
+          "Number Theory · Prospective Students",
+          "https://www.maths.ox.ac.uk/groups/number-theory/information-prospective-students"
+        ],
+        [
+          "OxPDE · Geometric Analysis",
+          "https://www.maths.ox.ac.uk/groups/oxpde/oxpde-research-topics/geometric-analysis"
         ],
         [
           "Mathematical Institute People List",
@@ -48779,6 +48791,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alan-lauder",
+      "name": "Alan Lauder",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics and University Lecturer",
+          "url": "https://www.maths.ox.ac.uk/people/alan.lauder",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry and computational number theory, p-adic cohomology and point counting on varieties over finite fields",
+          "url": "https://people.maths.ox.ac.uk/lauder/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "alexander-ritter",
       "name": "Alexander Ritter",
       "aliases": [
@@ -49132,11 +49183,11 @@
       "affiliations": [
         {
           "schoolId": "oxford",
-          "department": "数学系",
-          "title": "Professor of Mathematics",
-          "url": "https://www.maths.ox.ac.uk/people/dominic.joyce",
+          "department": "Mathematical Institute",
+          "title": "Savilian Professor of Geometry",
+          "url": "https://www.maths.ox.ac.uk/node/70074",
           "type": "primary",
-          "checkedAt": "2026-11-25"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
@@ -49145,8 +49196,7 @@
         "differential"
       ],
       "tags": [
-        "Geometry",
-        "Research groups Geometry"
+        "Geometry"
       ],
       "homepage": "https://people.maths.ox.ac.uk/~joyce/",
       "homepageStatus": null,
@@ -49186,15 +49236,11 @@
           "url": "https://people.maths.ox.ac.uk/~joyce/resint.html"
         },
         {
-          "text": "Research groups Geometry",
-          "url": "https://www.maths.ox.ac.uk/people/dominic.joyce"
-        },
-        {
           "text": "个人研究或论文来源",
           "url": "https://www.maths.ox.ac.uk/people/dominic.joyce"
         }
       ],
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -49263,6 +49309,45 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gui-qiang-g-chen",
+      "name": "Gui-Qiang G. Chen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Statutory Professor in the Analysis of Partial Differential Equations",
+          "url": "https://www.maths.ox.ac.uk/people/gui-qiang.chen",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.maths.ox.ac.uk/system/files/users/cv/CV_38.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis and differential geometry of low-regularity isometric immersions of Riemannian manifolds",
+          "url": "https://www.maths.ox.ac.uk/people/gui-qiang.chen"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -49352,6 +49437,45 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "james-newton",
+      "name": "James Newton",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics",
+          "url": "https://www.maths.ox.ac.uk/people/james.newton",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.maths.ox.ac.uk/system/files/users/cv/current-cv_4.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic geometry of Shimura curves and eigenvarieties, p-adic Galois representations and automorphic forms",
+          "url": "https://www.maths.ox.ac.uk/system/files/users/cv/current-cv_4.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -49479,6 +49603,45 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jonathan-pila",
+      "name": "Jonathan Pila",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics and Reader in Mathematical Logic",
+          "url": "https://www.maths.ox.ac.uk/people/jonathan.pila",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic geometry and Diophantine geometry, rational point counting, André–Oort and Zilber–Pink problems",
+          "url": "https://www.maths.ox.ac.uk/node/41510"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -49826,6 +49989,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "melanie-rupflin",
+      "name": "Melanie Rupflin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics",
+          "url": "https://www.maths.ox.ac.uk/people/melanie.rupflin",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis, differential geometry of surfaces, harmonic maps and Teichmüller harmonic map flow",
+          "url": "https://www.maths.ox.ac.uk/people/melanie.rupflin"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "pierrick-bousseau",
       "name": "Pierrick Bousseau",
       "aliases": [],
@@ -49905,6 +50107,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "qian-wang",
+      "name": "Qian Wang",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics",
+          "url": "https://www.maths.ox.ac.uk/people/qian.wang",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.maths.ox.ac.uk/system/files/users/cv/CV_Qian_Wang_2023_1.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian geometry and geometric analysis, causal geometry of Einstein spacetimes and null hypersurfaces",
+          "url": "https://www.maths.ox.ac.uk/people/qian.wang"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "richard-earl",
       "name": "Richard Earl",
       "aliases": [],
@@ -49958,6 +50199,46 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sakura-schafer-nameki",
+      "name": "Sakura Schafer-Nameki",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "oxford",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematical Physics",
+          "url": "https://www.maths.ox.ac.uk/people/sakura.schafer-nameki",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.maths.ox.ac.uk/system/files/users/cv/Schafer-Nameki-CV-2026-08-Web_1.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry in mathematical physics, Calabi–Yau threefolds, intersection theory and Higgs bundle moduli",
+          "url": "https://www.maths.ox.ac.uk/people/sakura.schafer-nameki"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
