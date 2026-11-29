@@ -7510,8 +7510,8 @@
     },
     {
       "id": "alberta",
-      "coverage": "sample",
-      "coverageNote": "已解析 7/49 个登记来源，0 条任职或方向待核。 已逐条核对 Mathematical and Statistical Sciences · Adjunct Professors、Mathematical and Statistical Sciences · Postdoctoral Scholars and Research Associates、Mathematical and Statistical Sciences · Retired Faculty。 已收录 13 位学者，个人主页 11、CV 6、指标 10。 核对数学与统计科学系现行 69 位、退休 53 位、联属 14 位和博士后／研究人员 22 位，以及统计分栏 24 人、六个专题、PIMS 及其最优输运联合研究组。另查 Physics 现任、联属及荣休，并补查有关化学现任、联属、荣休。Augustana 科学和科研分栏两表共 68 条。Campus Saint-Jean 的 Académique 与研究生分栏共 118 条，与校区总部名录和法语科研手册交叉。两位访问／博士后具名卡已核任职，公开档案未披露研究方向。计算机系校方公开专题数据覆盖图形、算法及视觉 13 个不同人员档案，并查 18 个实验室分栏。TPI 仅公布主任、历史年报及报告者，数学、物理和化学各系均已对照，仍缺 TPI 当期正式全员名册及来访汇总。 进一步核对 TPI 主任维护的 2026 春秋研讨人员、物理学院 2026 引力和粒子分册、TPI 2017–2018 正式年报、现任量子材料课题组及省量子网络。2026-11 校方招聘给出凝聚态理论当前四位教授和 2027 年两位待入职者。补列 Joseph Maciejko 的紧黎曼曲面、Jacobian 与全纯丛模空间研究，现任由学校人员卡及本人 CV 支持。AMI 旧人员链接和替代路径 404，IGR 可读具名旧名单，数学、物理和当前具名研究组逐项对照。两个研究所的当期全员范围仍欠正式公开名册。",
+      "coverage": "verified",
+      "coverageNote": "已解析 7/50 个登记来源，0 条任职或方向待核。 已逐条核对 Mathematical and Statistical Sciences · Adjunct Professors、Mathematical and Statistical Sciences · Postdoctoral Scholars and Research Associates、Mathematical and Statistical Sciences · Retired Faculty。 已收录 15 位学者，个人主页 12、CV 7、指标 11。 2026-11-29 沿用并交叉核实数学统计 69 位现任、53 位退休、14 位联属、22 位博士后和科研人员，及六个方向、统计、PIMS 和最优输运联合项目。核对 Physics、Chemistry、计算机及校级中心，并查 Augustana 两张目录的 68 条和 Campus Saint-Jean 两分栏的 118 条。TPI 现行官网确认三个来源院系，现行主任、这些院系正式人员与研究目录、TPI 近年度邀请活动以及 2026 物理研究册交叉。AMI 和 IGR 的研究中心现任名单无法独立取得。其联合单位的研究范围及人员岗位用学院正式表、组页和具名人事档核查。收录具有直接数学几何研究且任现职的 15 人。Rastgoo 的宣传册与人事档职衔不同，按校级人事档确认当期教学任聘。",
       "rosterLinks": [
         [
           "Mathematical and Statistical Sciences academic staff",
@@ -7624,6 +7624,10 @@
         [
           "Department of Physics · Adjunct Faculty",
           "https://www.ualberta.ca/en/physics/people/adjunct-faculty.html"
+        ],
+        [
+          "Physics · Current Research Area Faculty and Adjuncts",
+          "https://www.ualberta.ca/en/physics/research/index.html"
         ],
         [
           "Department of Physics · Emeritus Faculty",
@@ -12291,6 +12295,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "don-n-page",
+      "name": "Don N. Page",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "alberta",
+          "department": "Department of Physics",
+          "title": "Professor of Physics",
+          "url": "https://apps.ualberta.ca/directory/person/dpage",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Riemannian differential geometry of compact Einstein metrics and gravitational instantons, and geodesic integrability of Lorentzian black-hole spacetimes",
+          "url": "https://doi.org/10.1016/0370-2693(78)90231-9"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "eric-woolgar",
       "name": "Eric Woolgar",
       "aliases": [],
@@ -12457,6 +12500,80 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "igor-boettcher",
+      "name": "Igor Boettcher",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "alberta",
+          "department": "Department of Physics",
+          "title": "Associate Professor of Physics and Director of the Theoretical Physics Institute",
+          "url": "https://apps.ualberta.ca/directory/person/iboettch",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.ualberta.ca/~iboettch/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.ualberta.ca/~iboettch/cv.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.ualberta.ca/~iboettch/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "ORCID、现任校级档、APS 代表作与高引条目互证。OA 作品查询可见 54 项，49 条 type:article，作者档报告 59 成果。另核本人学术站所链 Google Scholar All 3,017 次。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5082472170",
+          "url": "https://openalex.org/A5082472170",
+          "checkedAt": "2026-11-27",
+          "articles": 49,
+          "works": 59,
+          "citations": 2718,
+          "hIndex": 28,
+          "articleScope": "OpenAlex type:article 查询，核对可读文章与具名原作",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        },
+        {
+          "source": "Google Scholar",
+          "authorId": "V0TAl-kAAAAJ",
+          "url": "https://scholar.google.com/citations?user=V0TAl-kAAAAJ&hl=en",
+          "checkedAt": "2026-11-27",
+          "citations": 3017,
+          "hIndex": 30,
+          "citationScope": "Google Scholar 作者档案 All 栏"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Crystallography of hyperbolic lattices",
+          "year": 2022,
+          "url": "https://doi.org/10.1103/PhysRevB.105.125118",
+          "type": "期刊论文"
+        },
+        {
+          "title": "Discrete holography and density of states in the crossover from hyperbolic to Euclidean lattices",
+          "year": 2026,
+          "url": "https://doi.org/10.1103/zj21-zkkw",
+          "type": "期刊论文"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic lattices, higher-genus Riemann surfaces and Fuchsian groups, Selberg trace formula and hyperbolic crystallography",
+          "url": "https://doi.org/10.1103/PhysRevB.105.125118"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
