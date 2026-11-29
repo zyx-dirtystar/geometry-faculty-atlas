@@ -11071,8 +11071,16 @@
     {
       "id": "ukm",
       "coverage": "sample",
-      "coverageNote": "已解析 2/2 个登记来源，2 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 0、指标 0。 已阅数学科学系学术人员与数学项目的 15 张教师卡、校级科研档案入口及职称查询。复分析与复几何分别判断。跨单位及兼职人员待核。",
+      "coverageNote": "已解析 2/9 个登记来源，0 条任职或方向待核。 已收录 6 位学者，个人主页 1、CV 0、指标 0。 已阅数学科学系学术人员与数学项目的 15 张教师卡、校级科研档案入口及职称查询。复分析与复几何分别判断。跨单位及兼职人员待核。 2026-11-29 核对 14 名 DELTA 理论与应用数学组、45 位应用物理教师卡、18 位物理研究生专家、空间科学中心 10 人、机械与制造 41 人、机器人 7 位及数学教育 3 位。确认两位原待核者的工作主要为复分析和单叶函数。应用物理和数学中补入流形曲率、曲时空、全纯量子化等交叉研究。个人 UKM Sarjana 多个入口 HTTPS 无法读取，数学原收录者任职和方向已有院系交叉。视觉信息研究所附属页可读，Associate Fellows 页取超时，跨院研究者与应用物理三位的精确等级未齐，仍保留校级待核。",
       "rosterLinks": [
+        [
+          "DELTA · Theoretical and Applied Mathematics",
+          "https://www.ukm.my/delta/staff-department/kluster-matematik-teori-dan-gunaan/"
+        ],
+        [
+          "Faculty of Education · Mathematics Education",
+          "https://fpendidikan.ukm.my/team_designation/pendidikan-matematik/"
+        ],
         [
           "Department of Mathematical Sciences · Mathematics Programme",
           "https://www.ukm.my/jsmt/staff-department/mathematics-programme/"
@@ -11080,6 +11088,26 @@
         [
           "数学系或所属学院人员入口",
           "https://www.ukm.my/jsmt/staff-department/academic/"
+        ],
+        [
+          "Mechanical and Manufacturing Engineering · academic staff",
+          "https://www.ukm.my/jkmp/staff-department/academic-staff/"
+        ],
+        [
+          "Applied Physics · academic staff",
+          "https://www.ukm.my/fst/akademik-jfg/"
+        ],
+        [
+          "Physics · postgraduate experts",
+          "https://www.ukm.my/siswazahfst/physics/"
+        ],
+        [
+          "Control Systems and Robotics · current research team",
+          "https://www.ukm.my/jkees/control-robotics-group/"
+        ],
+        [
+          "Space Science Centre · people",
+          "https://www.ukm.my/ipi/staff-department/pusat-sains-angkasa/"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -83005,6 +83033,217 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ahmad-hazazi-ahmad-sumadi",
+      "name": "Ahmad Hazazi Ahmad Sumadi",
+      "aliases": [
+        "Ahmad Hazazi Sumadi",
+        "Dr. Ahmad Hazazi Ahmad Sumadi"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Department of Applied Physics",
+          "title": "Academic staff (Applied Physics)",
+          "url": "https://www.ukm.my/fst/akademik-jfg/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [
+        "geometry of qubit states and complex projective space"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已核任职卡与具名论文；没有可快速核对身份和口径的计量档案。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of Kähler manifolds and holomorphic quantization; geometry of qubit states and complex projective space",
+          "url": "https://arxiv.org/abs/2504.16426"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "anuar-alias",
+      "name": "Anuar Alias",
+      "aliases": [
+        "Anuar bin Alias",
+        "Dr. Anuar Alias"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Department of Applied Physics",
+          "title": "Academic staff; Deputy Chair of Applied Physics",
+          "url": "https://www.ukm.my/jfg/news/tahniah-diucapkan-kepada-dr-anuar-alias-di-atas-pelantikan-semula-sebagai-timbalan-pengerusi-jfg/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "校方物理研究生页给出 Google Scholar e3L6FfAAAAAJ 和匹配 ORCID。作者级论文数或累计引用没有可直接读取的具名输出。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian metrics, wormhole throats, braneworld spacetime and geometrodynamics",
+          "url": "https://arxiv.org/abs/2203.05989"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "azman-jalar",
+      "name": "Azman Jalar",
+      "aliases": [
+        "Azman Jalar @ Jalil",
+        "Azman Jalar @ Jalal"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Department of Applied Physics · Institute of Microengineering and Nanoelectronics",
+          "title": "Professor",
+          "url": "https://www.ukm.my/imen/research-fellows/assoc-prof-dr-azman-jalar-2/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已核院系和跨单位教授档及具名论文。可见两方向成果入口没有可直接采用的同口径合计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of braneworld Lorentzian metrics and spacetime curvature in geometrodynamics",
+          "url": "https://arxiv.org/abs/2203.05989"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mohd-almie-alias",
+      "name": "Mohd Almie Alias",
+      "aliases": [
+        "Mohd. Almie Alias",
+        "Dr. Mohd Almie Alias"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Department of Mathematical Sciences · Mathematics Programme",
+          "title": "Senior Lecturer",
+          "url": "https://www.ukm.my/jsmt/staff-department/mathematics-programme/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已读数学教师卡、DELTA 和具名论文。机构字段入口在本次读取未返回内容，暂没有已验证合计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric evolution of interfaces, curvature-controlled tissue growth, mean curvature, and level-set methods",
+          "url": "https://doi.org/10.1002/cnm.3279"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "muhamad-ashraf-azman",
+      "name": "Muhamad Ashraf Azman",
+      "aliases": [
+        "Dr. Muhamad Ashraf Azman"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Department of Applied Physics",
+          "title": "Academic staff (Applied Physics)",
+          "url": "https://www.ukm.my/fst/akademik-jfg/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "物理研究生页给出 Google Scholar l-NipUoAAAAJ、Scopus 58183300800 和 ORCID。Google Scholar 本次公开读取无结果，数字留空。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of relativistic stellar spacetime models, gravitational metrics and black-hole models",
+          "url": "https://knova.um.edu.my/research_publications_2021_2025/4855/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
