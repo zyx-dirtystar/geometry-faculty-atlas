@@ -5235,11 +5235,59 @@
     {
       "id": "ntu-singapore",
       "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，2 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 0、指标 0。",
+      "coverageNote": "已解析 1/13 个登记来源，0 条任职或方向待核。 已收录 13 位学者，个人主页 13、CV 4、指标 0。 2026-11-29 核对数学 70 名册记录及 53 科研岗位、物理 64 名册记录、NIE 20 学术人事卡及 8 职员、计算与数据科学学院 121 卡、机械航空教师和关键词目录、机器人研究中心、CEQM、CQT 和 IAS 访问表。现任新增覆盖模曲线、几何表示、曲面曲率、几何力学、量子态度量及酉群几何；纠正 Wang Li-Lian 的复几何误收，确认 Bernhard Schmidt 为有限几何和组合设计。Math Lecturer Leonard Huang 的官方兴趣列多种几何；目前作品集中于算子代数，需确认是否有三方向的独立研究。物理软物质膜曲率与跨院工程独立研究岗位仍待对照。论文计量沿用现成、身份明确的来源，当前研究页中的发表列表仅作方向和入口记录。",
       "rosterLinks": [
+        [
+          "Computing and Data Science · faculty",
+          "https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds"
+        ],
+        [
+          "Emergent Quantum Materials · principal investigators",
+          "https://www.ntu.edu.sg/spms/research/ceqm/our-people/investigators"
+        ],
+        [
+          "Emergent Quantum Materials · research staff",
+          "https://www.ntu.edu.sg/spms/research/ceqm/our-people/research-staff"
+        ],
+        [
+          "Centre for Quantum Technologies · basic science investigators",
+          "https://www.cqt.sg/research/basic-science/"
+        ],
+        [
+          "Institute of Advanced Studies · dated visiting faculty",
+          "https://www.ntu.edu.sg/ias/our-people/visiting-professors"
+        ],
+        [
+          "Mechanical and Aerospace Engineering · research keywords",
+          "https://www.ntu.edu.sg/mae/research/knowledge-portal/keywords-search"
+        ],
+        [
+          "Mechanical and Aerospace Engineering · faculty",
+          "https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff"
+        ],
+        [
+          "Mathematical Sciences · full, joint, adjunct and visiting faculty",
+          "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
+        ],
+        [
+          "NIE · Mathematics and Mathematics Education people",
+          "https://www.ntu.edu.sg/nie/about-us/academic-departments/mathematics-and-mathematics-education/mme-staff"
+        ],
+        [
+          "Physics · full, joint, adjunct and visiting faculty",
+          "https://www.ntu.edu.sg/spms/about-us/physics/people/faculty"
+        ],
         [
           "数学学部教师名录",
           "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
+        ],
+        [
+          "Mathematical Sciences · research staff",
+          "https://www.ntu.edu.sg/spms/about-us/mathematics/people/research-staff"
+        ],
+        [
+          "Robotics Research Centre · groups and faculty PIs",
+          "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -47263,48 +47311,549 @@
       "recordStatus": "directory"
     },
     {
-      "id": "wang-li-lian",
-      "name": "WANG Li-Lian",
-      "aliases": [],
+      "id": "bo-yang",
+      "name": "Bo Yang",
+      "aliases": [
+        "YANG Bo",
+        "Yang, Bo"
+      ],
       "affiliations": [
         {
           "schoolId": "ntu-singapore",
-          "department": "数学系",
-          "title": "Professor",
-          "url": "https://dr.ntu.edu.sg/cris/rp/rp00548",
+          "department": "Division of Physics and Applied Physics",
+          "title": "Associate Professor",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00595",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
-        "complex"
+        "differential"
       ],
-      "tags": [
-        "Research Interests: Spectral methods",
-        "Algorithms",
-        "Analysis and applications",
-        "Computational fluid dynamics",
-        "Computational electromagnetics"
-      ],
-      "homepage": "https://personal.ntu.edu.sg/lilian",
+      "tags": [],
+      "homepage": "https://sites.google.com/view/yang-bo/home",
       "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
       "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": "https://blogs.ntu.edu.sg/wanglilian/publications/",
+      "publicationsUrl": null,
       "publicationCounts": [],
       "opportunities": [],
-      "identityNote": "OpenAlex 姓名及机构检索未取得唯一吻合档案。",
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
       "metrics": [],
       "identityUrl": null,
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Research Interests: Spectral methods; Algorithms; Analysis and applications; Triangular spectral-element methods for PDEs in complex geometries; Computational fluid dynamics; Computational electromagnetics",
-          "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
+          "text": "Differential geometry of quantum Hall states, Hilbert-space metric variations, and geometric dynamics of fractional quantum liquids",
+          "url": "https://dr.ntu.edu.sg/server/api/core/bitstreams/536985c3-5ccc-42e2-a599-765c7b6d71a4/content"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "cyrus-mostajeran",
+      "name": "Cyrus Mostajeran",
+      "aliases": [
+        "MOSTAJERAN, Cyrus",
+        "Cyrus Sam Mostajeran"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Nanyang Assistant Professor (NRF Fellow)",
+          "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.cyrusmostajeran.com/home",
+      "homepageStatus": null,
+      "cvUrl": "https://www.cyrusmostajeran.com/resume",
+      "cvType": "本人主页 Resume 具名履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.cyrusmostajeran.com/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of positive-definite matrices, Riemannian optimization, and curvature in programmable materials",
+          "url": "https://www.cyrusmostajeran.com/publications"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "domenico-campolo",
+      "name": "Domenico Campolo",
+      "aliases": [
+        "CAMPOLO, Domenico"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "School of Mechanical and Aerospace Engineering",
+          "title": "Professor in Human Robotics",
+          "url": "https://www.ntu.edu.sg/cartin/our-people",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www3.ntu.edu.sg/home/d.campolo/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of special Euclidean Lie groups and intrinsic Riemannian metrics on equilibrium manifolds for manipulation",
+          "url": "https://doi.org/10.1017/dce.2025.11"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "emile-takahiro-okada",
+      "name": "Emile Takahiro Okada",
+      "aliases": [
+        "OKADA Emile Takahiro",
+        "Emile Okada"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Nanyang Assistant Professor",
+          "url": "https://dr.ntu.edu.sg/entities/person/Emile-Takahiro-Okada",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://emileokada.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://emileokada.com/CV/emile_cv.pdf",
+      "cvType": "本人学术站公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of nilpotent orbit varieties and the geometric Springer correspondence in representation theory",
+          "url": "https://arxiv.org/abs/2303.10713"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fedor-duzhin",
+      "name": "Fedor Duzhin",
+      "aliases": [
+        "DUZHIN, Fedor"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Senior Lecturer",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00728",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/fedorduzhin/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of smooth plane curves and convex hypersurfaces, and periodic trajectories in mathematical billiards",
+          "url": "https://arxiv.org/abs/math/0604236"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francois-gay-balmaz",
+      "name": "François Gay-Balmaz",
+      "aliases": [
+        "GAY-BALMAZ, Francois Joachim Marcel",
+        "François Joachim Marcel Gay-Balmaz",
+        "Francois Gay-Balmaz"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp02301",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://francoisgaybalmaz.github.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://francoisgaybalmaz.github.io/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "本人具名研究页提供 Google Scholar 档案入口 tKlUuGYAAAAJ。本次公开访问无可读取结果，因此未填论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic and Poisson manifolds, geometric mechanics, and geometric variational principles for continua",
+          "url": "https://www.lmd.ens.fr/gay-balmaz/Site/Research.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jianmin-zheng",
+      "name": "Jianmin Zheng",
+      "aliases": [
+        "ZHENG Jianmin",
+        "Zheng, Jianmin"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "College of Computing and Data Science",
+          "title": "Professor",
+          "url": "https://dr.ntu.edu.sg/entities/person/Zheng-Jianmin",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.ntu.edu.sg/asjmzheng/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://personal.ntu.edu.sg/asjmzheng/publ.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of spline surfaces, curvature tensors, rational offsets and geometric surface modeling",
+          "url": "https://personal.ntu.edu.sg/asjmzheng/publ.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "juan-pablo-ortega",
+      "name": "Juan-Pablo Ortega",
+      "aliases": [
+        "ORTEGA, Juan-Pablo",
+        "Juan Pablo Ortega"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Lee Soo Ying Professor of Mathematics",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp01317",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://juan-pablo-ortega.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://juan-pablo-ortega.com/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic and Poisson manifolds, momentum maps, symmetry reduction and geometric mechanics",
+          "url": "https://juan-pablo-ortega.com/publications/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "justin-song",
+      "name": "Justin Song",
+      "aliases": [
+        "SONG, Justin",
+        "Justin C. W. Song",
+        "Justin C.W. Song"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Physics and Applied Physics",
+          "title": "Associate Professor; Provost's Chair in Physics",
+          "url": "https://www.ntu.edu.sg/spms/news-events/events/detail/2026/03/23/default-calendar/an-introduction-to-geometric-phases-in-quantum-materials",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/justincsong/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Bloch states, Berry curvature, quantum metric and metric-dipole effects in nonreciprocal transport",
+          "url": "https://arxiv.org/abs/2202.08284"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kelin-xia",
+      "name": "Kelin Xia",
+      "aliases": [
+        "XIA Kelin",
+        "XIA, Kelin"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.ntu.edu.sg/xiakelin/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://personal.ntu.edu.sg/xiakelin/Kelin_CV.pdf",
+      "cvType": "本人 NTU 学术站公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of molecular surfaces, Gaussian and mean curvature, and variational minimal-surface models",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760017/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mile-gu",
+      "name": "Mile Gu",
+      "aliases": [
+        "GU Mile",
+        "GU, Mile"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Physics and Applied Physics",
+          "title": "Associate Professor",
+          "url": "https://www.cqt.sg/people/mile-gu/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.quantumcomplexity.org/milegu/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.quantumcomplexity.org/wp-content/uploads/2022/03/Mile_CV_2022-01-23-1.pdf",
+      "cvType": "本人研究组公开 PDF CV（2022-01）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of unitary groups, Riemannian geodesics and optimal control for quantum circuits",
+          "url": "https://arxiv.org/abs/quant-ph/0603161"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "san-ling",
+      "name": "San Ling",
+      "aliases": [
+        "LING San",
+        "Ling, San"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Mathematical Sciences",
+          "title": "Distinguished Nanyang Professor",
+          "url": "https://dr.ntu.edu.sg/cris/rp/rp00398",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://personal.ntu.edu.sg/lingsan",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://personal.ntu.edu.sg/lingsan/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of modular curves, Jacobians, rational cuspidal subgroups and Galois representations",
+          "url": "https://personal.ntu.edu.sg/lingsan/publications.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ying-he",
+      "name": "Ying He",
+      "aliases": [
+        "HE Ying",
+        "He, Ying"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "College of Computing and Data Science",
+          "title": "Professor",
+          "url": "https://dr.ntu.edu.sg/entities/person/He-Ying",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.ntu.edu.sg/yhe/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校现任教师资料、本人研究或所列成果；现成来源未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Discrete differential geometry of surfaces, intrinsic geodesics, and manifold splines",
+          "url": "https://personal.ntu.edu.sg/yhe/papers/2022-cad_dgg_vtp.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
