@@ -13312,6 +13312,36 @@
       "note": "核对具名目录的研究、院系及职位，处理跨列、荣休和现任。物理另交叉研究组与 IGC；数学导师名单与数学教员名单互核。"
     },
     {
+      "id": "pisa-central-physics-b123",
+      "school": "pisa",
+      "url": "https://www.unipi.it/en/about-us/organisation/units/dipartimenti-en/dipartimento-di-fisica-469999-en/",
+      "label": "University directory · Physics academic staff",
+      "status": "reference",
+      "count": 92,
+      "checked_at": "2026-11-29",
+      "note": "中央人事名录剥离研究合同和行政人员，补充分系名单交叉检查。"
+    },
+    {
+      "id": "pisa-civil-industrial-b123",
+      "school": "pisa",
+      "url": "https://www.unipi.it/ateneo/organizzazione/strutture/dipartimenti/dipartimento-di-ingegneria-civile-e-industriale-499999/",
+      "label": "Civil and Industrial Engineering · 师资与荣休",
+      "status": "reference",
+      "count": 111,
+      "checked_at": "2026-11-29",
+      "note": "官方名册的 109 名教职与 2 名荣休，按薄壳、材料、机器人和曲面相关方向查漏。"
+    },
+    {
+      "id": "pisa-computer-science-b123",
+      "school": "pisa",
+      "url": "https://di.unipi.it/en/people/",
+      "label": "Department of Computer Science · Faculty",
+      "status": "reference",
+      "count": 81,
+      "checked_at": "2026-11-29",
+      "note": "计算机系全教职按正、副、助理和荣休标签对照当前研究方向；关联另查。"
+    },
+    {
       "id": "pisa-docenti-json",
       "school": "pisa",
       "url": "https://manage.dm.unipi.it/api/v0/public/staff-list/?qualification__in=PO%2CPA%2CRTDa%2CRTDb%2CRTT%2CRIC&is_internal=true&status=current",
@@ -13350,6 +13380,16 @@
       "count": 100,
       "checked_at": "2026-11-29",
       "note": "校方公开数学人员数据 523 条，按内部职级和聘期截点逐项筛选，保留有效教学研究角色及荣休和研究合同供核对。"
+    },
+    {
+      "id": "pisa-physics-b123",
+      "school": "pisa",
+      "url": "https://www.df.unipi.it/dipartimento/persone/",
+      "label": "Department of Physics · 正式教研与荣休",
+      "status": "reference",
+      "count": 105,
+      "checked_at": "2026-11-29",
+      "note": "部门 98 名教授研究员及 7 名荣休逐项转录，对照中央人事名录、理论组及具名档。"
     },
     {
       "id": "pku-bicmr",

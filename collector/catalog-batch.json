@@ -4019,8 +4019,20 @@
     {
       "id": "pisa",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，1 条任职或方向待核。 已收录 30 位学者，个人主页 27、CV 19、指标 0。 比萨数学系公开人事源共 523 条含历史及非教职，按现行内部职级和起止日期筛选。对照几何、代数、分析与数学物理，核证复动力系统、超曲曲率、辛填充、Hodge 度量、代数模空间、奇异空间微分几何及广义相对论。已核实 Carlo Petronio、Daniele Angella、Jasmin Raissy 和 Gennaro Amendola 在其他单位任职，以及 Rita Pardini 退休。Michele Grassi 现职及跨院和边界研究尚待下一批。",
+      "coverageNote": "已解析 1/8 个登记来源，1 条任职或方向待核。 已收录 39 位学者，个人主页 34、CV 25、指标 0。 数学系公开人事 523 条含历年合同，按内部职级与聘期筛选；对照几何、代数、分析与数学物理，核证三个领域。物理系 98 名教研和 7 名荣休，对照中央 92 条教职目录及理论组；并核计算机全系、土木与工业工程 109 名教职及 2 名荣休。识别黑洞时空、度量仿射几何、光锥及曲率弹性方向；补核数学几何分析。Michele Grassi 旧页与现职名单缺名仍待校核；信息工程及剩余跨学科边界需继续。",
       "rosterLinks": [
+        [
+          "University directory · Physics academic staff",
+          "https://www.unipi.it/en/about-us/organisation/units/dipartimenti-en/dipartimento-di-fisica-469999-en/"
+        ],
+        [
+          "Civil and Industrial Engineering · 师资与荣休",
+          "https://www.unipi.it/ateneo/organizzazione/strutture/dipartimenti/dipartimento-di-ingegneria-civile-e-industriale-499999/"
+        ],
+        [
+          "Department of Computer Science · Faculty",
+          "https://di.unipi.it/en/people/"
+        ],
         [
           "Dipartimento di Matematica · Docenti",
           "https://manage.dm.unipi.it/api/v0/public/staff-list/?qualification__in=PO%2CPA%2CRTDa%2CRTDb%2CRTT%2CRIC&is_internal=true&status=current"
@@ -4036,6 +4048,10 @@
         [
           "Department of Mathematics · 官方职级及聘期目录",
           "https://manage.dm.unipi.it/api/v0/public/staff-list/"
+        ],
+        [
+          "Department of Physics · 正式教研与荣休",
+          "https://www.df.unipi.it/dipartimento/persone/"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -59718,6 +59734,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "bozhidar-velichkov",
+      "name": "Bozhidar Velichkov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/velichkov/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of minimal and free-boundary surfaces, area functionals and variational regularity",
+          "url": "https://arxiv.org/abs/2503.02535"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "bruno-martelli",
       "name": "Bruno Martelli",
       "aliases": [],
@@ -59874,6 +59929,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "emanuele-paolini",
+      "name": "Emanuele Paolini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/~paolini/",
+      "homepageStatus": null,
+      "cvUrl": "https://pagine.dm.unipi.it/paolini/curriculum.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of minimal surfaces, prescribed curvature, and mean curvature regularity of minimal boundaries",
+          "url": "https://cvgmt.sns.it/document/7203/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ettore-minguzzi",
       "name": "Ettore Minguzzi",
       "aliases": [],
@@ -59907,6 +60001,45 @@
         {
           "text": "Differential geometry of Lorentzian manifolds, causal structure and Lorentzian distance",
           "url": "https://arxiv.org/abs/2608.19502"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "eugene-stepanov",
+      "name": "Eugene Stepanov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://cvgmt.sns.it/person/26/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of currents tangent to smooth distributions, metric geometry, rectifiability and geometric measure theory",
+          "url": "https://arxiv.org/abs/1907.07456"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -60070,6 +60203,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "giovanni-alberti",
+      "name": "Giovanni Alberti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/giovanni-alberti-349/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/alberti/ricerca/ricerca.html",
+      "homepageStatus": null,
+      "cvUrl": "https://pagine.dm.unipi.it/alberti/ricerca/altro/GiovanniAlberti-cv-eng.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric measure theory of currents tangent to smooth distributions, regularity and geometric variational problems",
+          "url": "https://arxiv.org/abs/1907.07456"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giovanni-gaiffi",
       "name": "Giovanni Gaiffi",
       "aliases": [],
@@ -60103,6 +60275,45 @@
         {
           "text": "Algebraic geometry of compactifications of toric and subspace arrangements, wonderful models and their cohomologies",
           "url": "https://arxiv.org/abs/2205.00443"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanni-marozzi",
+      "name": "Giovanni Marozzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Physics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giovanni-marozzi-127282-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unipi.it/en/about-us/organisation/people/giovanni-marozzi-127282-en/",
+      "cvType": "校方个人档所刊公开 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of light-cone and cosmological spacetimes, null coordinates and covariant averages",
+          "url": "https://arxiv.org/abs/2510.25690"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -60228,6 +60439,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "leonardo-gualtieri",
+      "name": "Leonardo Gualtieri",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Physics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/leonardo-gualtieri-177718-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/unipi.it/gualtieri/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/unipi.it/gualtieri/cv",
+      "cvType": "校方链接的个人 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of relativistic spacetimes, perturbations of Kerr geometry and tidal deformations of rotating compact objects",
+          "url": "https://arxiv.org/abs/1503.07365"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "leonardo-patimo",
       "name": "Leonardo Patimo",
       "aliases": [],
@@ -60339,6 +60589,45 @@
         {
           "text": "Complex geometry and holomorphic dynamics of complex manifolds, local discrete systems and geodesics",
           "url": "https://arxiv.org/abs/0903.3289"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-crisostomi",
+      "name": "Marco Crisostomi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Physics",
+          "title": "Fixed-Term Assistant Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/marco-crisostomi-186975/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian and modified-gravity metrics, higher derivatives and diffeomorphism invariance",
+          "url": "https://arxiv.org/abs/1710.04531"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -60540,6 +60829,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "omar-zanusso",
+      "name": "Omar Zanusso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Physics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/omar-zanusso-138113-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/a/unipi.it/pisa-theory-group/people/zanusso-omar",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unicam.it/sites/default/files/bandi/procedure/cv/partecipanti/2022/CV%20Omar%20Zanusso.pdf",
+      "cvType": "卡梅里诺大学公示的具名 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of metric-affine and Weylian connections, projective transformations and ambient conformal geometry",
+          "url": "https://arxiv.org/abs/2208.10872"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "paolo-lisca",
       "name": "Paolo Lisca",
       "aliases": [],
@@ -60612,6 +60940,45 @@
         {
           "text": "Differential geometry of hyperbolic manifolds with geodesic boundary, bounded cohomology and simplicial volume",
           "url": "https://people.dm.unipi.it/frigerio/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-paroni",
+      "name": "Roberto Paroni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Civil and Industrial Engineering",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/roberto-paroni-125600/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://docenti.ing.unipi.it/r.paroni/pub.htm",
+      "homepageStatus": null,
+      "cvUrl": "https://docenti.ing.unipi.it/r.paroni/vita_rp.pdf",
+      "cvType": "本人研究网站公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry in elasticity of curved shells, surface geometry and curvature in lower-dimensional variational models",
+          "url": "https://arxiv.org/abs/2507.23545"
         }
       ],
       "checkedAt": "2026-11-29",
