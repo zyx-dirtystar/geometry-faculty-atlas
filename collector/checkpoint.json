@@ -11042,6 +11042,26 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "montreal-acs-b110",
+      "school": "montreal",
+      "url": "https://diro.umontreal.ca/repertoire-departement/professeurs-associes-et-invites/",
+      "label": "DIRO · associés et invités",
+      "status": "reference",
+      "count": 38,
+      "checked_at": "2026-11-29",
+      "note": "38 位联属、访问及部分荣誉岗位，已与正规师资和跨校雇主对照。"
+    },
+    {
+      "id": "montreal-am2-b110",
+      "school": "montreal",
+      "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs-associes/",
+      "label": "Mathématiques · professeurs associés",
+      "status": "reference",
+      "count": 11,
+      "checked_at": "2026-11-29",
+      "note": "11 位联属记录，单独核关联与荣休等类别。"
+    },
+    {
       "id": "montreal-cirget-b109",
       "school": "montreal",
       "url": "https://cirget.uqam.ca/fr/membres.html",
@@ -11052,6 +11072,36 @@
       "note": "跨校中心常驻 26 名；单列本校四位，其他学校按名单主聘。研究人员与博士后另对照人事，中心成员身份本身不默认教师。"
     },
     {
+      "id": "montreal-cour-b110",
+      "school": "montreal",
+      "url": "https://recherche.umontreal.ca/unite-de-recherche/is/ur14535/",
+      "label": "Institut Courtois · team",
+      "status": "reference",
+      "count": 14,
+      "checked_at": "2026-11-29",
+      "note": "校级研究单位 1 位主任及 13 位研究者，与研究所独立团队页的负责人、研究人员、博士后、联属各栏及院系现任交叉。"
+    },
+    {
+      "id": "montreal-crman-b110",
+      "school": "montreal",
+      "url": "https://www.crmath.ca/en/laboratoires/mathematical-analysis-laboratory/mathematical-analysis-member/",
+      "label": "CRM · Mathematical Analysis Laboratory",
+      "status": "reference",
+      "count": 37,
+      "checked_at": "2026-11-29",
+      "note": "记录常驻及附属成员的跨校归属，任职用具名院系而非 CRM 会员分栏确认。"
+    },
+    {
+      "id": "montreal-crmmp-b110",
+      "school": "montreal",
+      "url": "https://www.crmath.ca/en/mathematical-physics-laboratory/mathematical-physics-members/",
+      "label": "CRM · Mathematical Physics Laboratory",
+      "status": "reference",
+      "count": 36,
+      "checked_at": "2026-11-29",
+      "note": "记录常驻及附属成员的跨校归属，任职用具名院系而非 CRM 会员分栏确认。"
+    },
+    {
       "id": "montreal-cs-b109",
       "school": "montreal",
       "url": "https://diro.umontreal.ca/repertoire-departement/professeurs/",
@@ -11060,6 +11110,26 @@
       "count": 50,
       "checked_at": "2026-11-29",
       "note": "50 张现任教师卡，筛查曲面及几何建模、数值、量子和机器人方向。"
+    },
+    {
+      "id": "montreal-csesp-b110",
+      "school": "montreal",
+      "url": "https://diro.umontreal.ca/repertoire-departement/professeurs-affectes-esp/",
+      "label": "DIRO · cross-department graduate supervisors",
+      "status": "reference",
+      "count": 15,
+      "checked_at": "2026-11-29",
+      "note": "15 位可联合指导研究生的校内人员，核对数学、物理及其他家系。"
+    },
+    {
+      "id": "montreal-dirm-b110",
+      "school": "montreal",
+      "url": "https://dms.umontreal.ca/fr/repertoire-departement/charges-de-cours",
+      "label": "Mathématiques · chargés de cours",
+      "status": "reference",
+      "count": 19,
+      "checked_at": "2026-11-29",
+      "note": "19 位合同讲师；研究方向候选与独立正规教授名册交叉。"
     },
     {
       "id": "montreal-emer-b109",
@@ -11092,14 +11162,44 @@
       "note": "引力方向索引列两名。与独立人事目录互证实职及联属类别，理论物理其他分栏仍需仔细对照。"
     },
     {
+      "id": "montreal-ligum-b110",
+      "school": "montreal",
+      "url": "https://recherche.umontreal.ca/unite-de-recherche/is/ur14567/",
+      "label": "DIRO · Laboratoire d’informatique graphique",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-29",
+      "note": "校方研究单位的两个具名负责人。Mikhail 为正规 DIRO 教员，Pierre 当期人事为关联及荣誉。"
+    },
+    {
+      "id": "montreal-litq-b110",
+      "school": "montreal",
+      "url": "https://recherche.umontreal.ca/unite-de-recherche/is/ur14562/",
+      "label": "DIRO · Laboratoire d’informatique théorique et quantique",
+      "status": "reference",
+      "count": 6,
+      "checked_at": "2026-11-29",
+      "note": "六位校内具名成员，研究分组为量子计算、离散、图论与密码。"
+    },
+    {
       "id": "montreal-math-b109",
       "school": "montreal",
       "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
       "label": "Mathématiques et statistique · corps professoral régulier",
-      "status": "reference",
+      "status": "parsed",
       "count": 34,
       "checked_at": "2026-11-29",
       "note": "法语正规教授全表，恢复页面实际展示 34 人。含一张无链接的 Leonid Rybnikov 卡，另从校域具名页校验。逐人对照研究专题、CV 和跨校成员。"
+    },
+    {
+      "id": "montreal-mathpost-b110",
+      "school": "montreal",
+      "url": "https://dms.umontreal.ca/fr/repertoire-departement/postdoctorants",
+      "label": "Mathématiques · postdoctorants",
+      "status": "reference",
+      "count": 10,
+      "checked_at": "2026-11-29",
+      "note": "10 位现行博士后。合并跨校 CRM 组身份时采用教职或人事目录。"
     },
     {
       "id": "montreal-phys-b109",
@@ -11112,6 +11212,26 @@
       "note": "32 张现任教授卡。引力、数学物理及量子相邻方向分别与研究组和论文核对。"
     },
     {
+      "id": "montreal-phys-sidebar-b110",
+      "school": "montreal",
+      "url": "https://phys.umontreal.ca/repertoire-departement/professeurs-chercheurs/professeurchercheur-associe-ou-invite/in/in30040/sg/Fay%C3%A7al%20Hammad/",
+      "label": "Physique · cross-index from named appointment page",
+      "status": "reference",
+      "count": 36,
+      "checked_at": "2026-11-29",
+      "note": "具名人事卡的 36 条物理侧栏包含正规与跨院人员，另与 32 位正规、24 位荣休和研究组分栏对照。"
+    },
+    {
+      "id": "montreal-physemer-b110",
+      "school": "montreal",
+      "url": "https://phys.umontreal.ca/english/departement-directory/emeritus-and-honorary-professors/",
+      "label": "Physique · emeritus and honorary",
+      "status": "reference",
+      "count": 24,
+      "checked_at": "2026-11-29",
+      "note": "24 位荣誉、荣休公开卡；不以历史科研组称谓认定现任。"
+    },
+    {
       "id": "montreal-qs-roster",
       "school": "montreal",
       "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs",
@@ -11120,6 +11240,16 @@
       "count": 0,
       "checked_at": "2026-11-23",
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
+    },
+    {
+      "id": "montreal-real-b110",
+      "school": "montreal",
+      "url": "https://recherche.umontreal.ca/unite-de-recherche/is/ur14218/",
+      "label": "DIRO · MonReal Robotics",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-29",
+      "note": "校级档确认两个负责人，与团队当前出版物和 DIRO 名册核对，区分数值导航、机器人学习与目标几何研究。"
     },
     {
       "id": "ms-differential31",
@@ -246644,6 +246774,550 @@
         "source_kind": "research",
         "source_url": "https://dms.umontreal.ca/en/research/research-interests/geometry-and-topology",
         "checked_at": "2026-11-23"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "alejandromurua",
+      "school": "montreal",
+      "record": {
+        "name": "Alejandro Murua",
+        "title": "Professeur titulaire",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/murua",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "alexanderfribergh",
+      "school": "montreal",
+      "record": {
+        "name": "Alexander Fribergh",
+        "title": "Professeur titulaire",
+        "research": "Probabilités",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/fribergh",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "andrewgranville",
+      "school": "montreal",
+      "record": {
+        "name": "Andrew Granville",
+        "title": "Professeur titulaire",
+        "research": "Théorie des nombres",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/andrew",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "claudiagagne",
+      "school": "montreal",
+      "record": {
+        "name": "Claudia Gagné",
+        "title": "Professeure de formation pratique titulaire",
+        "research": "Actuariat et mathématiques financières",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/gagne",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "davidmcleod",
+      "school": "montreal",
+      "record": {
+        "name": "David McLeod",
+        "title": "Professeur adjoint",
+        "research": "Biomathématiques",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/mcleodd",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "dimitrioskoukoulopoulos",
+      "school": "montreal",
+      "record": {
+        "name": "Dimitrios Koukoulopoulos",
+        "title": "Professeur titulaire",
+        "research": "Théorie des nombres",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/koukoulo",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "dirkdouwesschultz",
+      "school": "montreal",
+      "record": {
+        "name": "Dirk Douwes-Schultz",
+        "title": "Professeur adjoint",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/dirk",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "dmitryfaifman",
+      "school": "montreal",
+      "record": {
+        "name": "Dmitry Faifman",
+        "title": "Professeur adjoint",
+        "research": "Analyse géométrique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/faifmand",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "dylancant",
+      "school": "montreal",
+      "record": {
+        "name": "Dylan Cant",
+        "title": "Professeur adjoint",
+        "research": "Géométrie et topologie",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/cantd",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "egorshelukhin",
+      "school": "montreal",
+      "record": {
+        "name": "Egor Shelukhin",
+        "title": "Professeur titulaire",
+        "research": "Géométrie et topologie",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/shelukhin",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "florianmaire",
+      "school": "montreal",
+      "record": {
+        "name": "Florian Maire",
+        "title": "Professeur agrégé",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/maire",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "guillaumelajoie",
+      "school": "montreal",
+      "record": {
+        "name": "Guillaume Lajoie",
+        "title": "Professeur agrégé",
+        "research": "Mathématiques appliquées et neuroscience",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/lajoie",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "guywolf",
+      "school": "montreal",
+      "record": {
+        "name": "Guy Wolf",
+        "title": "Professeur titulaire",
+        "research": "Apprentissage automatique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/wolfg",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "iosifpolterovich",
+      "school": "montreal",
+      "record": {
+        "name": "Iosif Polterovich",
+        "title": "Professeur titulaire",
+        "research": "Analyse géométrique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/iossif",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "jakelevinson",
+      "school": "montreal",
+      "record": {
+        "name": "Jake Levinson",
+        "title": "Professeur agrégé",
+        "research": "Géométrie algébrique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/levinsonj",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "janiecoulombe",
+      "school": "montreal",
+      "record": {
+        "name": "Janie Coulombe",
+        "title": "Professeure adjointe",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/coulombej",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "juanmargalefbentabol",
+      "school": "montreal",
+      "record": {
+        "name": "Juan Margalef Bentabol",
+        "title": "Professeur adjoint",
+        "research": "Mathématiques appliquées",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/margalef",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "khalidbenabdallah",
+      "school": "montreal",
+      "record": {
+        "name": "Khalid Benabdallah",
+        "title": "Professeur titulaire",
+        "research": "Algèbre",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/benabdal",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "kirillneklyudov",
+      "school": "montreal",
+      "record": {
+        "name": "Kirill Neklyudov",
+        "title": "Professeur adjoint",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/neklyudov",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "leonidrybnikov",
+      "school": "montreal",
+      "record": {
+        "name": "Leonid Rybnikov",
+        "title": "Professeur agrégé",
+        "research": "Physique mathématique",
+        "profile": "",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "louisdoray",
+      "school": "montreal",
+      "record": {
+        "name": "Louis Doray",
+        "title": "Professeur titulaire",
+        "research": "Actuariat et mathématiques financières",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/doray",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "lucasbenigni",
+      "school": "montreal",
+      "record": {
+        "name": "Lucas Benigni",
+        "title": "Professeur adjoint",
+        "research": "Probabilités",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/benignil",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "maciejaugustyniak",
+      "school": "montreal",
+      "record": {
+        "name": "Maciej Augustyniak",
+        "title": "Professeur agrégé",
+        "research": "Actuariat et mathématiques financières",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/augusty",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "manuelmorales",
+      "school": "montreal",
+      "record": {
+        "name": "Manuel Morales",
+        "title": "Professeur agrégé",
+        "research": "Actuariat et mathématiques financières",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/morales",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "marlenefrigon",
+      "school": "montreal",
+      "record": {
+        "name": "Marlène Frigon",
+        "title": "Professeure titulaire",
+        "research": "Analyse non linéaire",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/frigon",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "martinbilodeau",
+      "school": "montreal",
+      "record": {
+        "name": "Martin Bilodeau",
+        "title": "Professeur titulaire",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/bilodeau",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "matildelalin",
+      "school": "montreal",
+      "record": {
+        "name": "Matilde Lalin",
+        "title": "Professeure titulaire",
+        "research": "Théorie des nombres",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/mlalin",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "maximefortierbourque",
+      "school": "montreal",
+      "record": {
+        "name": "Maxime Fortier Bourque",
+        "title": "Professeur agrégé",
+        "research": "Analyse complexe",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/fortierboum",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "morgancraig",
+      "school": "montreal",
+      "record": {
+        "name": "Morgan Craig",
+        "title": "Professeure agrégée",
+        "research": "Biomathématiques",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/craigm",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "mylenebedard",
+      "school": "montreal",
+      "record": {
+        "name": "Mylène Bédard",
+        "title": "Professeure titulaire",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/bedard",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "octaviancornea",
+      "school": "montreal",
+      "record": {
+        "name": "Octavian Cornea",
+        "title": "Professeur titulaire",
+        "research": "Géométrie et topologie",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/cornea",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "philippegagnon",
+      "school": "montreal",
+      "record": {
+        "name": "Philippe Gagnon",
+        "title": "Professeur agrégé",
+        "research": "Actuariat et statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/gagnonp",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "pierreduchesne",
+      "school": "montreal",
+      "record": {
+        "name": "Pierre Duchesne",
+        "title": "Professeur titulaire",
+        "research": "Statistique",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/duchesne",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "montreal-math-b109",
+      "person_key": "robertgwynowens",
+      "school": "montreal",
+      "record": {
+        "name": "Robert Gwyn Owens",
+        "title": "Professeur titulaire",
+        "research": "Mathématiques appliquées",
+        "profile": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/owens",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+        "checked_at": "2026-11-29"
       }
     },
     {

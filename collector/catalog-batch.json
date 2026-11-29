@@ -6942,8 +6942,8 @@
     },
     {
       "id": "montreal",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/10 个登记来源，0 条任职或方向待核。 已收录 15 位学者，个人主页 13、CV 7、指标 0。 已查院系教授名册和研究方向索引，以及 CRM／CIRGET 跨校人员。按个人任职与 CV 核对研究者归属。跨校小组参与身份和其他专长仍待核。 2026-11-29 核到数学与统计 34 位正规教授和 35 位退任及荣誉、物理 32 位和 DIRO 50 位现任，同时对照 CIRGET 全名册的四位本校常驻、CRM 中心、物理引力和数学物理分栏。新增当前教授涵盖辛几何、拟黎曼曲率、Teichmüller 空间、代数模空间、时空及曲面映射。对照荣誉、访问与博士后档，保留各角色出处。院系联聘、CRM 独立研究级职务、Courtois 和其他跨院理论及工程分组尚需核全。",
+      "coverage": "verified",
+      "coverageNote": "已解析 2/23 个登记来源，0 条任职或方向待核。 已逐条核对 Mathématiques et statistique · corps professoral régulier。 已收录 18 位学者，个人主页 16、CV 8、指标 2。 数学统计正规教职 34 名、退休荣誉 35 名、关联 11 名、合同讲师 19 名和博士后 10 名。核当期物理 32 名、侧栏 36 名及荣誉 24 名，DIRO 50 名正规、38 名关联访问和 15 位校内联属导师。交叉 CRM 数学分析、数学物理、CIRGET、Courtois、LIGUM、MonReal、LITQ、Mila 和物理引力及高能组。院系各角色列名为人事依据，校际合作和中心会员逐项按主聘证据归属。Dmitry Faifman 用一个学者 ID 保留两校有具名来源的任职。核清最新补录的黎曼测地线、Wasserstein 几何和曲面变分人员；理论几何论文与实验记录分别读取。个别简历和计量的可获取性保留至字段表。",
       "rosterLinks": [
         [
           "Centre interuniversitaire · CIRGET membres",
@@ -6954,12 +6954,40 @@
           "https://www.crmath.ca/a-propos/repertoire/"
         ],
         [
+          "DIRO · associés et invités",
+          "https://diro.umontreal.ca/repertoire-departement/professeurs-associes-et-invites/"
+        ],
+        [
+          "Mathématiques · professeurs associés",
+          "https://dms.umontreal.ca/fr/repertoire-departement/professeurs-associes/"
+        ],
+        [
           "CIRGET · regular members with Université de Montréal appointments",
           "https://cirget.uqam.ca/fr/membres.html"
         ],
         [
+          "Institut Courtois · team",
+          "https://recherche.umontreal.ca/unite-de-recherche/is/ur14535/"
+        ],
+        [
+          "CRM · Mathematical Analysis Laboratory",
+          "https://www.crmath.ca/en/laboratoires/mathematical-analysis-laboratory/mathematical-analysis-member/"
+        ],
+        [
+          "CRM · Mathematical Physics Laboratory",
+          "https://www.crmath.ca/en/mathematical-physics-laboratory/mathematical-physics-members/"
+        ],
+        [
           "DIRO · corps professoral régulier",
           "https://diro.umontreal.ca/repertoire-departement/professeurs/"
+        ],
+        [
+          "DIRO · cross-department graduate supervisors",
+          "https://diro.umontreal.ca/repertoire-departement/professeurs-affectes-esp/"
+        ],
+        [
+          "Mathématiques · chargés de cours",
+          "https://dms.umontreal.ca/fr/repertoire-departement/charges-de-cours"
         ],
         [
           "Mathématiques et statistique · professeurs émérites et retraités",
@@ -6974,19 +7002,43 @@
           "https://phys.umontreal.ca/english/research/research-interests/experts/ex/General%20relativity%20and%20gravitation/"
         ],
         [
+          "DIRO · Laboratoire d’informatique graphique",
+          "https://recherche.umontreal.ca/unite-de-recherche/is/ur14567/"
+        ],
+        [
+          "DIRO · Laboratoire d’informatique théorique et quantique",
+          "https://recherche.umontreal.ca/unite-de-recherche/is/ur14562/"
+        ],
+        [
           "Mathématiques et statistique · corps professoral régulier",
           "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/"
+        ],
+        [
+          "Mathématiques · postdoctorants",
+          "https://dms.umontreal.ca/fr/repertoire-departement/postdoctorants"
         ],
         [
           "Physique · corps professoral régulier",
           "https://phys.umontreal.ca/repertoire-departement/professeurs/"
         ],
         [
+          "Physique · cross-index from named appointment page",
+          "https://phys.umontreal.ca/repertoire-departement/professeurs-chercheurs/professeurchercheur-associe-ou-invite/in/in30040/sg/Fay%C3%A7al%20Hammad/"
+        ],
+        [
+          "Physique · emeritus and honorary",
+          "https://phys.umontreal.ca/english/departement-directory/emeritus-and-honorary-professors/"
+        ],
+        [
           "数学与统计系教授名录",
           "https://dms.umontreal.ca/fr/repertoire-departement/professeurs"
+        ],
+        [
+          "DIRO · MonReal Robotics",
+          "https://recherche.umontreal.ca/unite-de-recherche/is/ur14218/"
         ]
       ],
-      "checkedAt": "2026-11-23"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "cityuhk",
@@ -46451,6 +46503,61 @@
       "recordStatus": "directory"
     },
     {
+      "id": "guy-wolf",
+      "name": "Guy Wolf",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur titulaire",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/wolfg",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://guywolf.org/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://guywolf.org/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5005117825",
+          "url": "https://openalex.org/A5005117825",
+          "orcid": "https://orcid.org/0000-0002-6740-059X",
+          "authorApiUrl": "https://api.openalex.org/authors/A5005117825",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5005117825,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-29",
+          "articles": 49,
+          "works": 200,
+          "citations": 10686,
+          "hIndex": 36,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and diffusion geometry of data manifolds, intrinsic geodesic distances, heat kernels and time-varying manifold metrics",
+          "url": "https://arxiv.org/abs/2305.19043"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "iosif-polterovich",
       "name": "Iosif Polterovich",
       "aliases": [],
@@ -46500,13 +46607,15 @@
           "title": "Professeur agrégé",
           "url": "https://dms.umontreal.ca/~levinsonj/",
           "type": "primary",
-          "checkedAt": "2026-11-24"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
         "algebraic"
       ],
-      "tags": [],
+      "tags": [
+        "Géométrie algébrique"
+      ],
       "homepage": "https://dms.umontreal.ca/~levinsonj/",
       "homepageStatus": null,
       "cvUrl": "https://dms.umontreal.ca/~levinsonj/JakeLevinson_CV.pdf",
@@ -46521,11 +46630,15 @@
       "papers": [],
       "directoryEvidence": [
         {
+          "text": "Géométrie algébrique",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/"
+        },
+        {
           "text": "Algebraic geometry and combinatorics, moduli of stable curves, Schubert calculus and syzygies",
           "url": "https://dms.umontreal.ca/~levinsonj/"
         }
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -46605,6 +46718,47 @@
         {
           "text": "Differential geometry and geometric mechanics of classical field theories; covariant phase space, symplectic structures and Lorentzian metrics",
           "url": "https://arxiv.org/abs/2008.01842"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kirill-neklyudov",
+      "name": "Kirill Neklyudov",
+      "aliases": [
+        "Kyrylo Nekliudov"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur adjoint",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/neklyudov",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://necludov.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://necludov.github.io/cv_Neklyudov.pdf",
+      "cvType": "本人公开学术 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名聘任、本人 CV 及论文。公开显示姓名变体 Kyrylo Nekliudov，尚无可直接取用且身份和口径均已确认的作者计数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry in Wasserstein spaces, metric geometry and variational flows for optimal transport",
+          "url": "https://proceedings.mlr.press/v235/neklyudov24a.html"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -46892,6 +47046,61 @@
         {
           "text": "Differential geometry of symplectic manifolds, Lagrangian submanifolds and Floer homology",
           "url": "https://dms.umontreal.ca/~cornea/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "william-witczak-krempa",
+      "name": "William Witczak-Krempa",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de physique",
+          "title": "Professeur agrégé",
+          "url": "https://phys.umontreal.ca/repertoire-departement/professeurs/professeur/in/in23697/sg/William%20Witczak-Krempa/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.wklab.ca/equipe/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.wklab.ca/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5016488881",
+          "url": "https://openalex.org/A5016488881",
+          "orcid": "https://orcid.org/0000-0003-2350-2583",
+          "authorApiUrl": "https://api.openalex.org/authors/A5016488881",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5016488881,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-29",
+          "articles": 68,
+          "works": 102,
+          "citations": 4379,
+          "hIndex": 33,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of shape deformations and response of entangling surfaces, and geometric shape dependence of quantum fluctuations",
+          "url": "https://arxiv.org/abs/1810.07209"
         }
       ],
       "checkedAt": "2026-11-29",
