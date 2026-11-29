@@ -7335,7 +7335,7 @@
     {
       "id": "bristol",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，11 条任职或方向待核。 已收录 3 位学者，个人主页 2、CV 1、指标 2。 学术名册站点显示维护页。已从数学学院 Analysis and Geometry 与 Number Theory 研究页提取部分人员，并对照任职与成果门户。现任全名单及联合单位待核。",
+      "coverageNote": "已解析 1/6 个登记来源，1 条任职或方向待核。 已收录 14 位学者，个人主页 10、CV 5、指标 2。 校方人员搜索取得数学学院 157 条（155 学术档），对照几何、分析、算术、数学物理课题。旧数学研究站仍维护，科研门户全名单拒绝访问，使用大学正式人员搜索的院系结果。补录热带、算术、双曲与曲面几何；明确 Owen Patashnick 在 Bristol 与 KCL 双聘。Francisco Arana-Herrera 在 Rice 现任且 Bristol 仍列名，后者聘任待查；物理、计算机和联合团队继续核对。",
       "rosterLinks": [
         [
           "Academic Staff",
@@ -7344,6 +7344,10 @@
         [
           "Geometry & Topology – People",
           "https://www.bristolmathsresearch.org/pure-mathematics/geometry/"
+        ],
+        [
+          "School of Mathematics · 官方人员按院系查询",
+          "https://www.bristol.ac.uk/people/?search=Faculty+of+Science+and+Engineering%2FMathematics"
         ],
         [
           "School of Mathematics Research Areas",
@@ -17434,6 +17438,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alice-pozzi",
+      "name": "Alice Pozzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Alice-Pozzi-96f8b28f-3b70-4c02-9eb1-a09af5a5df85/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://alicepozzimath.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://alicepozzimath.com/images/CV%202021.pdf",
+      "cvType": "本人公开 PDF CV，任职栏较旧",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry, p-adic eigenvarieties and families of modular forms",
+          "url": "https://www.bristol.ac.uk/maths/news/2023/pure-mathematics-welcomes-dr-alice-pozzi.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "asma-hassannezhad",
       "name": "Asma Hassannezhad",
       "aliases": [],
@@ -17521,6 +17564,330 @@
       "recordStatus": "directory"
     },
     {
+      "id": "celine-maistret",
+      "name": "Celine Maistret",
+      "aliases": [
+        "Céline Maistret"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Royal Society Dorothy Hodgkin Fellow and Proleptic Senior Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Celine-Maistret-5181d021-fa02-4090-ae8d-5a2d039bb207/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/cmaistret/research",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/cmaistret/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of hyperelliptic and genus-two curves, reduction and Euler factors",
+          "url": "https://doi.org/10.1007/s40993-024-00605-7"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "edward-crane",
+      "name": "Edward Crane",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Heilbronn Associate Professor",
+          "url": "https://www.bristol.ac.uk/people/person/Edward-Crane-7163efdf-9f17-4875-ac76-e6885e3d7a05/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://people.maths.bris.ac.uk/~maetc/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of conformal and complex dynamics, rational maps and branched circle packings",
+          "url": "https://people.maths.bris.ac.uk/~maetc/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "farhad-babaee",
+      "name": "Farhad Babaee",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Farhad-Babaee-8bea3d9d-f55e-4e80-a21c-cc871a7e4038/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://people.maths.bris.ac.uk/~ki18754/index.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://people.maths.bris.ac.uk/~ki18754/Publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry, tropical and toric geometry, positive currents and dynamical tropicalization",
+          "url": "https://arxiv.org/abs/2506.09828"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "florian-bouyer",
+      "name": "Florian Bouyer",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Florian-Bouyer-6770bffe-8c81-43f1-a0b0-d63e336ca800/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/fjscbouyer/",
+      "homepageStatus": null,
+      "cvUrl": "https://warwick.ac.uk/fac/sci/maths/people/staff/fbouyer/cv_academic.pdf",
+      "cvType": "Warwick 托管的具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of K3 surfaces, Picard groups, moduli and arithmetic geometry",
+          "url": "https://sites.google.com/site/fjscbouyer/lecture-notes"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ivor-mcgillivray",
+      "name": "Ivor McGillivray",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Senior Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Ivor-McGillivray-99341470-f808-466d-8f50-54becc2678a6/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of weighted isoperimetry on hyperbolic planes, Fermi metrics and variational inequalities",
+          "url": "https://arxiv.org/abs/1712.07690"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "laura-monk",
+      "name": "Laura Monk",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Lecturer and Royal Society Dorothy Hodgkin Fellow",
+          "url": "https://www.bristol.ac.uk/people/person/Laura-Monk-c2a6be2b-fe32-4b66-b0dd-43b31d645ecb/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://lauramonk.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://lauramonk.github.io/cv.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of random hyperbolic surfaces, Weil–Petersson geometry, geodesics and Laplace spectra",
+          "url": "https://lauramonk.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "owen-patashnick",
+      "name": "Owen Patashnick",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Heilbronn Professor of Pure Mathematics",
+          "url": "https://www.bristol.ac.uk/people/person/Owen-Patashnick-32b6d6e0-4647-4c6e-9430-a7203e031a15/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "kcl",
+          "title": "Heilbronn Professor of Pure Mathematics",
+          "department": "Department of Mathematics",
+          "url": "https://www.kcl.ac.uk/people/owen-patashnick",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of algebraic cycles, motives, elliptic curves and mixed Tate geometry",
+          "url": "https://research-information.bris.ac.uk/en/publications/rational-mixed-tate-motivic-graphs/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roman-schubert",
+      "name": "Roman Schubert",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Senior Lecturer",
+          "url": "https://www.bristol.ac.uk/people/person/Roman-Schubert-9d1b7151-a60a-44fc-ae17-d13404c325b4/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry of symplectic and complexified phase spaces, semiclassical dynamics and coherent states",
+          "url": "https://arxiv.org/abs/1111.1877"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "tim-dokchitser",
       "name": "Tim Dokchitser",
       "aliases": [],
@@ -17594,6 +17961,84 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "valeriy-slastikov",
+      "name": "Valeriy Slastikov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Senior Lecturer in Applied Mathematics",
+          "url": "https://www.bristol.ac.uk/people/person/Valeriy-Slastikov-d7172a47-bafc-4a59-b989-d71a59f4139b/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.maths.bris.ac.uk/~mazvs/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved thin films, curvature of embedded surfaces and maps in geometric variational problems",
+          "url": "https://arxiv.org/abs/2212.07685"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "viveka-erlandsson",
+      "name": "Viveka Erlandsson",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bristol",
+          "department": "School of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.bristol.ac.uk/people/person/Viveka-Erlandsson-87e629e9-d014-4f85-a091-406a850e8f7c/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/vivekaerland/home",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/site/vivekaerland/cv",
+      "cvType": "本人公开 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/site/vivekaerland/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic surfaces and manifolds, geodesic currents and Teichmüller geometry",
+          "url": "https://sites.google.com/site/vivekaerland/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -38403,48 +38848,6 @@
         {
           "text": "Mathematics / Algebraic geometry / Research interests Mathematics",
           "url": "https://www.kcl.ac.uk/people/nicholas-shepherd-barron"
-        }
-      ],
-      "checkedAt": "2026-11-24",
-      "recordStatus": "directory"
-    },
-    {
-      "id": "owen-patashnick",
-      "name": "Owen Patashnick",
-      "aliases": [],
-      "affiliations": [
-        {
-          "schoolId": "kcl",
-          "department": "Department of Mathematics",
-          "title": "Heilbronn Professor of Pure Mathematics",
-          "url": "https://www.kcl.ac.uk/people/owen-patashnick",
-          "type": "primary",
-          "checkedAt": "2026-11-24"
-        }
-      ],
-      "fields": [
-        "algebraic"
-      ],
-      "tags": [
-        "Mathematics",
-        "Research interests Mathematics"
-      ],
-      "homepage": null,
-      "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": null,
-      "publicationCounts": [],
-      "opportunities": [],
-      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
-      "metrics": [],
-      "identityUrl": null,
-      "papers": [],
-      "directoryEvidence": [
-        {
-          "text": "Mathematics / Arithmetic Geometry Periods and values of L-functions Motives Algebraic cycles / Research interests Mathematics",
-          "url": "https://www.kcl.ac.uk/people/owen-patashnick"
         }
       ],
       "checkedAt": "2026-11-24",
