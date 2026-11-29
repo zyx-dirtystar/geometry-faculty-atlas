@@ -12163,7 +12163,7 @@
     {
       "id": "ukm",
       "coverage": "sample",
-      "coverageNote": "已解析 2/9 个登记来源，0 条任职或方向待核。 已收录 6 位学者，个人主页 1、CV 0、指标 0。 已阅数学科学系学术人员与数学项目的 15 张教师卡、校级科研档案入口及职称查询。复分析与复几何分别判断。跨单位及兼职人员待核。 2026-11-29 核对 14 名 DELTA 理论与应用数学组、45 位应用物理教师卡、18 位物理研究生专家、空间科学中心 10 人、机械与制造 41 人、机器人 7 位及数学教育 3 位。确认两位原待核者的工作主要为复分析和单叶函数。应用物理和数学中补入流形曲率、曲时空、全纯量子化等交叉研究。个人 UKM Sarjana 多个入口 HTTPS 无法读取，数学原收录者任职和方向已有院系交叉。视觉信息研究所附属页可读，Associate Fellows 页取超时，跨院研究者与应用物理三位的精确等级未齐，仍保留校级待核。",
+      "coverageNote": "已解析 2/12 个登记来源，0 条任职或方向待核。 已收录 8 位学者，个人主页 1、CV 0、指标 0。 已阅数学科学系学术人员与数学项目的 15 张教师卡、校级科研档案入口及职称查询。复分析与复几何分别判断。跨单位及兼职人员待核。 2026-11-29 核对 14 名 DELTA 理论与应用数学组、45 位应用物理教师卡、18 位物理研究生专家、空间科学中心 10 人、机械与制造 41 人、机器人 7 位及数学教育 3 位。确认两位原待核者的工作主要为复分析和单叶函数。应用物理和数学中补入流形曲率、曲时空、全纯量子化等交叉研究。个人 UKM Sarjana 多个入口 HTTPS 无法读取，数学原收录者任职和方向已有院系交叉。视觉信息研究所附属页可读，Associate Fellows 页取超时，跨院研究者与应用物理三位的精确等级未齐，仍保留校级待核。 取得视觉信息 21 位联属、15 位研究员及 17 张职位卡。校院分栏区分正式教职与外部合作。数学系 Ishak Hashim 和计算机系 Mohammad Khatim Hasan 的共同 G¹ 光滑三角曲面构造纳入。Ahmad Hazazi 的校方具名课程支持 Lecturer。计算机全目录已定位，静态完整读取及另外两位应用物理精确级别继续。",
       "rosterLinks": [
         [
           "DELTA · Theoretical and Applied Mathematics",
@@ -12172,6 +12172,18 @@
         [
           "Faculty of Education · Mathematics Education",
           "https://fpendidikan.ukm.my/team_designation/pendidikan-matematik/"
+        ],
+        [
+          "IVI · Associate Fellows",
+          "https://ivi.ukm.my/associate-fellows/"
+        ],
+        [
+          "IVI · staff and leadership",
+          "https://ivi.ukm.my/staff-directory/"
+        ],
+        [
+          "IVI · Research Fellows",
+          "https://ivi.ukm.my/research-fellow/"
         ],
         [
           "Department of Mathematical Sciences · Mathematics Programme",
@@ -104418,7 +104430,7 @@
         {
           "schoolId": "ukm",
           "department": "Department of Applied Physics",
-          "title": "Academic staff (Applied Physics)",
+          "title": "Lecturer (Applied Physics)",
           "url": "https://www.ukm.my/fst/akademik-jfg/",
           "type": "primary",
           "checkedAt": "2026-11-29"
@@ -104533,6 +104545,96 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ishak-hashim",
+      "name": "Ishak Hashim",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor",
+          "url": "https://www.ukm.my/jsmt/en/staff-directory/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "院系具名档直链 UKM Sarjana；校级个人研究档本轮响应失败。保留可定位具名作者入口。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "查到校方标注为 Google Scholar 与 Sarjana 的入口；公开 CV 原文暂未查到。",
+      "publicationsUrl": "https://scholar.google.com/citations?user=UPPZDy8AAAAJ&hl=en",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "校数学系具名 Google Scholar 档已保存。当前公开访问未显示可核引用标题栏，未填数值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "New Cubic Timmer Triangular Patches with C1 and G1 Continuity",
+          "year": 2019,
+          "url": "https://journals.utm.my/jurnalteknologi/article/view/13759"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of cubic triangular surfaces, G¹ geometric continuity, rational splines and shape-preserving modelling",
+          "url": "https://journals.utm.my/jurnalteknologi/article/view/13759"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mohammad-khatim-hasan",
+      "name": "Mohammad Khatim Hasan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "ukm",
+          "department": "Faculty of Information Science and Technology",
+          "title": "Associate Professor",
+          "url": "https://ftsm.ukm.my/v6/staff-academic-list",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "用作者官方单位、具名论文和校学院专长确认身份。未确认清晰且可直接取的作者计量。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "New Cubic Timmer Triangular Patches with C1 and G1 Continuity",
+          "year": 2019,
+          "url": "https://journals.utm.my/jurnalteknologi/article/view/13759"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of cubic triangular surfaces, G¹ geometric continuity, rational splines and shape-preserving modelling",
+          "url": "https://journals.utm.my/jurnalteknologi/article/view/13759"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
