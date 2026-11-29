@@ -3339,11 +3339,23 @@
     {
       "id": "sissa",
       "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，10 条任职或方向待核。 已收录 4 位学者，个人主页 1、CV 1、指标 0。",
+      "coverageNote": "已解析 1/4 个登记来源，0 条任职或方向待核。 已收录 17 位学者，个人主页 11、CV 9、指标 0。  核对数学 29、物理 44、神经科学 21 名具名教员，交叉数学几何与数学物理组、独立项目和访客名单。补入数学方面的导出及实代数几何、Frobenius、辛几何与 RCD 和次黎曼几何；另补两位直接研究时空几何的物理教授。识别 Pavlo Gavrylenko 目前在 Birmingham，旧 SISSA 专题页过时，区分 Ugo Bruzzo 和 Ludwik Dabrowski 的访客身份。理论物理、联合 IGAP 与 IFPU 的任职及研究仍需对照。",
       "rosterLinks": [
         [
           "Mathematics Area · Geometry and Mathematical Physics",
           "https://www.math.sissa.it/content/geometry-and-mathematical-physics/index.html"
+        ],
+        [
+          "Neuroscience Area · 现任师资全表",
+          "https://neuroscience.sissa.it/en/faculty-members-neuroscience"
+        ],
+        [
+          "Mathematics Area · 现任师资全表",
+          "https://mathematics.sissa.it/en/faculty-members-mathematics"
+        ],
+        [
+          "Physics Area · 现任师资全表",
+          "https://physics.sissa.it/en/faculty-members-physics"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -68101,6 +68113,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandro-tanzini",
+      "name": "Alessandro Tanzini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor",
+          "url": "https://www.math.sissa.it/users/alessandro-tanzini/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of instanton and sheaf moduli, enumerative geometry and compact toric manifolds",
+          "url": "https://arxiv.org/abs/1509.00267"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-ricolfi",
       "name": "Andrea Ricolfi",
       "aliases": [],
@@ -68144,6 +68195,46 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "antonio-lerario",
+      "name": "Antonio Lerario",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor",
+          "url": "https://math.sissa.it/users/antonio-lerario/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/lerario/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Real algebraic geometry, differential geometry, stochastic geometry of random real algebraic varieties",
+          "url": "https://arxiv.org/abs/2411.04705"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -68197,6 +68288,163 @@
       "recordStatus": "directory"
     },
     {
+      "id": "davide-guzzetti",
+      "name": "Davide Guzzetti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Associate Professor",
+          "url": "https://www.math.sissa.it/users/davide-guzzetti/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry of Frobenius manifolds, local moduli, flat structures and isomonodromy",
+          "url": "https://arxiv.org/abs/1712.08575"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-riccobelli",
+      "name": "Davide Riccobelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Tenure Track Assistant Professor",
+          "url": "https://people.sissa.it/~driccobe/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.sissa.it/~driccobe/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~driccobe/assets/pdf/CV_DR.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://people.sissa.it/~driccobe/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of incompatible elastic configurations, local reference metrics and geometric theory of soft solids",
+          "url": "https://arxiv.org/abs/1812.05579"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "enrico-barausse",
+      "name": "Enrico Barausse",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor",
+          "url": "https://www.people.sissa.it/~barausse/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.people.sissa.it/~barausse/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~barausse/cv.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian black-hole and compact-object spacetimes in general relativity and alternative gravity",
+          "url": "https://arxiv.org/abs/1307.3359"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gabriele-benedetti",
+      "name": "Gabriele Benedetti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Associate Professor",
+          "url": "https://mathematics.sissa.it/en/faculty-members-mathematics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/gabrielebenedetti",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/gabrielebenedetti/cv",
+      "cvType": "本人主页内嵌 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and symplectic geometry, Hamiltonian dynamics on manifolds, symplectic systolic inequalities",
+          "url": "https://www.sissa.it/it/bandi/selezione-pubblica-titoli-progetto-colloquio-conferimento-n-1-contratto-ricerca-area"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "jacopo-stoppa",
       "name": "Jacopo Stoppa",
       "aliases": [],
@@ -68243,6 +68491,163 @@
       "recordStatus": "directory"
     },
     {
+      "id": "luca-rizzi",
+      "name": "Luca Rizzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor",
+          "url": "https://sites.google.com/view/rizziluca/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/rizziluca/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of sub-Riemannian spaces, geodesics, curvature and spectral geometry",
+          "url": "https://www.sissa.it/sites/default/files/2026-05/Announcement_idr-fe-mate-08-2026_Rizzi_EN.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marcello-porta",
+      "name": "Marcello Porta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor",
+          "url": "https://www.math.sissa.it/users/marcello-porta/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/marcelloporta/home",
+      "homepageStatus": null,
+      "cvUrl": "https://drive.google.com/file/d/13_kNPAp9i9-AzCV2aBTXUiv6xuYaGvEA/view?usp=sharing",
+      "cvType": "本人主页链接的公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry, derived algebraic and complex analytic geometry, moduli of stacks",
+          "url": "https://sites.google.com/view/marcelloporta/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mikhail-bershtein",
+      "name": "Mikhail Bershtein",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Associate Professor",
+          "url": "https://www.math.sissa.it/users/mikhail-bershtein/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.people.sissa.it/~mbersht/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.people.sissa.it/~mbersht/cv_bershtein_en.pdf",
+      "cvType": "本人主页 PDF CV（2026 年九月）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of instanton moduli on compact toric surfaces, cluster varieties and representation theoretic invariants",
+          "url": "https://arxiv.org/abs/1509.00267"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "nicola-gigli",
+      "name": "Nicola Gigli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Full Professor",
+          "url": "https://mathematics.sissa.it/en/faculty-members-mathematics",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/nicola-gigli/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/nicola-gigli/cv",
+      "cvType": "本人主页 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis, synthetic Ricci curvature, Riemann curvature and calculus on RCD spaces",
+          "url": "https://cvgmt.sns.it/person/226/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "nicolo-sibilla",
       "name": "Nicolò Sibilla",
       "aliases": [],
@@ -68286,6 +68691,124 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "rafael-torres-ruiz",
+      "name": "Rafael Torres Ruiz",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Associate Professor",
+          "url": "https://www.math.sissa.it/users/rafael-torres/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.sissa.it/handle/20.500.11767/41/browse?authority=rp03119&etal=-1&offset=0&order=ASC&rpp=20&sort_by=2&starts_with=&type=author",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry of smooth four-manifolds, symplectic structures, and generalized complex structures on ruled surfaces",
+          "url": "https://doi.org/10.1112/blms.70016"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-liberati",
+      "name": "Stefano Liberati",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Physics Area",
+          "title": "Full Professor of Astroparticle and Gravitational Physics",
+          "url": "https://people.sissa.it/~liberati/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.sissa.it/~liberati/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~liberati/LiberatiPersonalWebSite/Welcome_files/CV-Liberati.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian spacetimes, geodesic completeness, curvature and regular black holes",
+          "url": "https://arxiv.org/abs/1911.11200"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tamara-grava",
+      "name": "Tamara Grava",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sissa",
+          "department": "Mathematics Area",
+          "title": "Associate Professor",
+          "url": "https://www.people.sissa.it/~grava/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.people.sissa.it/~grava/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.sissa.it/~grava/ECV_web.pdf",
+      "cvType": "本人主页简版 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://people.sissa.it/~grava/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of Riemann surfaces and branched spectral curves in integrable systems and Whitham theory",
+          "url": "https://arxiv.org/abs/1701.00069"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
