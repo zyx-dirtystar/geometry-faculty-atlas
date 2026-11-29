@@ -2067,7 +2067,7 @@
     {
       "id": "stony-brook",
       "coverage": "sample",
-      "coverageNote": "已解析 2/4 个登记来源，1 条任职或方向待核。 已收录 30 位学者，个人主页 25、CV 14、指标 6。  核对数学系当前 84 人条目、Faculty Areas of Interest 和代数几何组，保留原已核结论。比对 Simons 中心 11 位具名角色与 12 位博士后名册及招录说明。补入常任教授、现任中心主任与复几何和理论物理教师。确认 Donaldson、Lazarsfeld 荣休与 Fukaya 2024 转清华。陈秀雄是否仍保留石溪非公开联合任职、Lilya Lyubich 的岗位，以及其他跨院范围待补。",
+      "coverageNote": "已解析 2/9 个登记来源，1 条任职或方向待核。 已收录 40 位学者，个人主页 34、CV 21、指标 7。  核对数学系当前 84 人条目、Faculty Areas of Interest 和代数几何组，保留原已核结论。比对 Simons 中心 11 位具名角色与 12 位博士后名册及招录说明。补入常任教授、现任中心主任与复几何和理论物理教师。确认 Donaldson、Lazarsfeld 荣休与 Fukaya 2024 转清华。陈秀雄是否仍保留石溪非公开联合任职、Lilya Lyubich 的岗位，以及其他跨院范围待补。 补审物理及天文系 139 卡、计算机 132 卡、应用数学与统计 39 核心及 50 关联人员、机械工程 40 卡。复查杨振宁中心和成像相关研究，补收场空间 Kähler 度量、数值共形几何、曲率建模和数学系漏收者。物理官方荣休栏确认 Peter van Nieuwenhuizen；院所 Emeritus Director 与物理系现任教授区分。尚需补证陈秀雄的石溪任职是否延续，Lilya Lyubich 具名卡仍未列岗位。",
       "rosterLinks": [
         [
           "代数几何研究组",
@@ -2076,6 +2076,26 @@
         [
           "数学系 Faculty",
           "https://www.math.stonybrook.edu/faculty"
+        ],
+        [
+          "应用数学与统计系 · Core Faculty",
+          "https://www.stonybrook.edu/ams/faculty/"
+        ],
+        [
+          "应用数学与统计系 · 关联师资",
+          "https://www.stonybrook.edu/ams/faculty/affiliated-faculty/"
+        ],
+        [
+          "计算机学院 · 现任与附属教员名单",
+          "https://www.cs.stonybrook.edu/people/index.html"
+        ],
+        [
+          "机械工程系 · 具名教员目录",
+          "https://www.stonybrook.edu/mechanical-engineering/people/faculty.html"
+        ],
+        [
+          "物理与天文系 · 按职级具名教师全表",
+          "https://www.stonybrook.edu/physics/people/faculty.html"
         ],
         [
           "Simons Center · 现任和联聘具名名册",
@@ -70594,6 +70614,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "arie-e-kaufman",
+      "name": "Arie E. Kaufman",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Computer Science",
+          "title": "Distinguished Professor and CEWIT Chief Scientist",
+          "url": "https://bmi.stonybrookmedicine.edu/people/arie_kaufman",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www3.cs.stonybrook.edu/~ari/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of spherical parametrizations, conformal curvature and numerical Yamabe flow",
+          "url": "https://arxiv.org/abs/1810.09031"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "christian-schnell",
       "name": "Christian Schnell",
       "aliases": [],
@@ -70890,6 +70949,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "dzmitry-dudko",
+      "name": "Dzmitry Dudko",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.math.stonybrook.edu/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://math.stonybrook.edu/~ddudko/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.stonybrook.edu/~ddudko/DudkoCV",
+      "cvType": "本人主页具名公开 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.math.stonybrook.edu/~ddudko/Research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of analytic correspondences on Riemann surfaces and conformal geometry of Siegel domains",
+          "url": "https://arxiv.org/abs/2407.15548"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "h-blaine-lawson-jr",
       "name": "H. Blaine Lawson, Jr.",
       "aliases": [],
@@ -70938,6 +71036,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hong-qin",
+      "name": "Hong Qin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Computer Science",
+          "title": "Professor",
+          "url": "https://www.cs.stonybrook.edu/people/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www3.cs.stonybrook.edu/~qin/",
+      "homepageStatus": null,
+      "cvUrl": "https://www3.cs.stonybrook.edu/~qin/hong-qin-cv.pdf",
+      "cvType": "本人主页 PDF CV（旧版本）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of surfaces, Ricci flow for conformal parameterization and geometric modeling",
+          "url": "https://www3.cs.stonybrook.edu/~qin/research/2009-conformal-flow.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -71267,6 +71404,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "lisa-berger",
+      "name": "Lisa Berger",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://www.stonybrook.edu/commcms/dtale/faculty/lberger.php",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://math.stonybrook.edu/~lbrgr/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.stonybrook.edu/~lbrgr/LisaCV20B.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://math.stonybrook.edu/~lbrgr/Research.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of elliptic curves and Jacobians over function fields",
+          "url": "https://math.stonybrook.edu/~lbrgr/Research.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ljudmila-kamenova",
       "name": "Ljudmila Kamenova",
       "aliases": [],
@@ -71360,6 +71536,46 @@
       "tags": [],
       "homepage": null,
       "homepageStatus": null,
+      "cvUrl": "https://www.ae-info.org/ae/Member/Katzarkov_Ludmil/CV",
+      "cvType": "欧洲科学院公开 HTML CV（旧履历）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry of homological mirror symmetry, derived categories and birational geometry",
+          "url": "https://news.stonybrook.edu/university/internationally-renowned-algebraic-geometer-named-director-of-stony-brooks-simons-center-for-geometry-and-physics/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luis-alvarez-gaume",
+      "name": "Luis Álvarez-Gaumé",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Simons Center for Geometry and Physics",
+          "title": "Professor",
+          "url": "https://www.stonybrook.edu/physics/people/_profiles/alvarez-gaumel.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
       "cvStatus": "独立 CV 待核对。",
@@ -71372,8 +71588,8 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Algebraic geometry and complex geometry of homological mirror symmetry, derived categories and birational geometry",
-          "url": "https://news.stonybrook.edu/university/internationally-renowned-algebraic-geometer-named-director-of-stony-brooks-simons-center-for-geometry-and-physics/"
+          "text": "Complex geometry and differential geometry of Kähler and hyperkähler target manifolds and parallel complex structures",
+          "url": "https://researchconnect.stonybrook.edu/en/publications/geometrical-structure-and-ultraviolet-finiteness-in-the-supersymm/"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -71604,6 +71820,45 @@
         {
           "text": "Complex geometry of Riemann surfaces, Teichmüller spaces and conformal structures in holomorphic dynamics",
           "url": "https://researchconnect.stonybrook.edu/en/publications/teichm%C3%BCller-space-of-fibonacci-maps/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mikhail-movshev",
+      "name": "Mikhail Movshev",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://researchconnect.suny.edu/en/persons/mikhail-v-movshev/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.stonybrook.edu/~mmovshev/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of pure-spinor varieties, affine cones, singularities and Drinfeld quasimap spaces",
+          "url": "https://www.ictp-saifr.org/movshev-minicourse-on-computation-of-pure-spinor-correlation-functions/"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -71852,6 +72107,189 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "shikui-chen",
+      "name": "Shikui Chen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Mechanical Engineering",
+          "title": "Professor of Mechanical Engineering",
+          "url": "https://www.stonybrook.edu/mechanical-engineering/people/shikui_chen_profile.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.stonybrook.edu/cmado/people/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.stonybrook.edu/cmado/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of deformable surfaces, curvature prescription, Ricci flow and harmonic foliations",
+          "url": "https://www.stonybrook.edu/cmado/publications.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "xianfeng-david-gu",
+      "name": "Xianfeng David Gu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Computer Science",
+          "title": "SUNY Empire Innovation Professor",
+          "url": "https://ai.stonybrook.edu/index.php/people/faculty/XianfengGu-0",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www3.cs.stonybrook.edu/~gu/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://www3.cs.stonybrook.edu/~gu/CV.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www3.cs.stonybrook.edu/~gu/selected_publications/journals.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "校方科研档和个人页确认作者，Google Scholar 验证邮箱为 cs.stonybrook.edu、OpenAlex 同名档经 Stony Brook、ORCID 和具名论文 Convergence of discrete conformal geometry and computation of uniformization maps 核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5100607707",
+          "url": "https://openalex.org/A5100607707",
+          "orcid": "0000-0001-8226-5851",
+          "authorApiUrl": "https://api.openalex.org/authors/A5100607707",
+          "articleApiUrl": "https://api.openalex.org/works?filter=author.id%3AA5100607707%2Ctype%3Aarticle&per-page=1",
+          "checkedAt": "2026-11-29",
+          "articles": 229,
+          "works": 530,
+          "citations": 13182,
+          "hIndex": 60,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        },
+        {
+          "source": "Google Scholar",
+          "authorId": "Y063_CIAAAAJ",
+          "url": "https://scholar.google.com/citations?user=Y063_CIAAAAJ&hl=en",
+          "checkedAt": "2026-11-29",
+          "citations": 18707,
+          "hIndex": 67,
+          "citationScope": "Google Scholar 作者档案 All 栏"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry of surfaces, computational conformal geometry, discrete Ricci flow and uniformization",
+          "url": "https://www3.cs.stonybrook.edu/~gu/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "xiangmin-jiao",
+      "name": "Xiangmin Jiao",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Department of Applied Mathematics and Statistics",
+          "title": "Associate Professor",
+          "url": "https://www.stonybrook.edu/ams/faculty/faculty-profiles/xiangmin-jiao.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.ams.stonybrook.edu/~jiao/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.ams.stonybrook.edu/~jiao/vita_jiao.pdf",
+      "cvType": "本人主页 PDF CV（旧版本）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of surface curvature tensors, principal curvatures and numerical approximations on manifolds",
+          "url": "https://arxiv.org/abs/0803.2331"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "zohar-komargodski",
+      "name": "Zohar Komargodski",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stony-brook",
+          "department": "Simons Center for Geometry and Physics",
+          "title": "Professor",
+          "url": "https://www.stonybrook.edu/physics/people/_profiles/komargodskiz.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://zoharkomargodski.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://zoharkomargodski.com/zohar-komargodski-cv.pdf",
+      "cvType": "本人站 PDF CV（2024 版）",
+      "cvStatus": null,
+      "publicationsUrl": "https://scgp.stonybrook.edu/people/faculty/bios/zohar-komargodski",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "本人公开主页链接 Google Scholar，访问返回 429，身份可用校方与个人 CV 核对。未取得可直接采纳的累计引用或一致口径论文数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry of conformal manifolds, Kähler potentials and Zamolodchikov metric",
+          "url": "https://arxiv.org/abs/1405.7271"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
