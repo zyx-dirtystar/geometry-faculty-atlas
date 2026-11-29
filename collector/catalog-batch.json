@@ -5683,7 +5683,7 @@
     {
       "id": "snu",
       "coverage": "sample",
-      "coverageNote": "已解析 8/22 个登记来源，0 条任职或方向待核。 已收录 10 位学者，个人主页 9、CV 2、指标 7。 韩文数理科学部全段核录教师及协议联聘 37 条、荣休 22 条、其他任职 23 条。博士后韩英分栏分别 44 条和 32 条，按已核别名合并。补查 QSMS、BK21、RIM 与 DASOM。两语博士后名单更新不同，交叉单位任职仍按公开证据逐项核实。 数学教育系补核 7 位现任和 7 位荣休，DASOM 具名记录 7 位。基础科学研究院公布研究教员名单，其他研究身份使用院系博士后和个人来源。数学研究所 2026 年报仅给人数小计，独立名册和 QSMS 现任分栏当前未完整公开或无法稳定读取。",
+      "coverageNote": "已解析 8/26 个登记来源，0 条任职或方向待核。 已收录 14 位学者，个人主页 12、CV 4、指标 7。 韩文数理科学部全段核录教师及协议联聘 37 条、荣休 22 条、其他任职 23 条。博士后韩英分栏分别 44 条和 32 条，按已核别名合并。补查 QSMS、BK21、RIM 与 DASOM。两语博士后名单更新不同，交叉单位任职仍按公开证据逐项核实。 数学教育系补核 7 位现任和 7 位荣休，DASOM 具名记录 7 位。基础科学研究院公布研究教员名单，其他研究身份使用院系博士后和个人来源。数学研究所 2026 年报仅给人数小计，独立名册和 QSMS 现任分栏当前未完整公开或无法稳定读取。 2026-11-29 用公开索引恢复 QSMS 当前具名信息，逐个核对跨校和基础几何岗位。读取物理 40 位现任卡和粒子物理／宇宙论组，追加自由专业学院常任教授和机械工程具名微分几何岗位。确认 Cheol-Hyun Cho 于 2025-07 到 POSTECH，Sangmin Lee 现任 KIAS，Hobin Lee 为本校博士后。补入模曲线、双曲三流形、旋转时空度量和黎曼曲率研究。数学研究所全体具名来源、天文和其他跨院工程分栏尚需完整交叉。",
       "rosterLinks": [
         [
           "수리과학부 · 联聘、特聘、访问、合同与授课",
@@ -5722,8 +5722,16 @@
           "https://web.math.snu.ac.kr/board/index.php?mid=Main_Faculty"
         ],
         [
+          "Physics · nuclear, particle and cosmology research",
+          "https://physics.snu.ac.kr/en/research-faculty/research/nuclear-physics-particle-physics-and-cosmology"
+        ],
+        [
           "PARC · 研究人员与讲师历史交叉来源",
           "https://parc.math.snu.ac.kr/board/index.php?mid=Home_Lecturer"
+        ],
+        [
+          "Physics & Astronomy · Professors (English)",
+          "https://physics.snu.ac.kr/en/research-faculty/faculty/fulltime"
         ],
         [
           "Department of Mathematical Sciences · Postdocs",
@@ -5742,6 +5750,10 @@
           "https://qsms.math.snu.ac.kr/?mid=AboutUs"
         ],
         [
+          "QSMS · named team and research ranks",
+          "https://qsms.math.snu.ac.kr/AboutUs"
+        ],
+        [
           "Center for Quantum Structures in Modules and Spaces · Vision and Members",
           "https://qsms.math.snu.ac.kr/AboutUs"
         ],
@@ -5756,6 +5768,10 @@
         [
           "Research Institute of Mathematics",
           "https://rim.math.snu.ac.kr/"
+        ],
+        [
+          "Geometric robotics and mechanical engineering faculty",
+          "https://sites.google.com/robotics.snu.ac.kr/fcp/people/faculty"
         ],
         [
           "수리과학부 · 명예교수",
@@ -64678,6 +64694,91 @@
       "recordStatus": "directory"
     },
     {
+      "id": "dongmin-gang",
+      "name": "Dongmin Gang",
+      "aliases": [
+        "강동민",
+        "Gang, Dongmin"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Physics and Astronomy",
+          "title": "Associate Professor",
+          "url": "https://physics.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=45",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/arima275/",
+      "homepageStatus": null,
+      "cvUrl": "https://science.snu.ac.kr/en/about/organization/faculty?mode=download&profidx=636&type=cv",
+      "cvType": "学院官网下载 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic three-manifolds, holonomy and flat connections, and Chern–Simons invariants",
+          "url": "https://doi.org/10.1103/PhysRevD.96.061701"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "frank-chongwoo-park",
+      "name": "Frank Chongwoo Park",
+      "aliases": [
+        "박종우",
+        "Frank C. Park",
+        "Park, Frank Chongwoo"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Mechanical Engineering",
+          "title": "Professor",
+          "url": "https://sites.google.com/robotics.snu.ac.kr/fcp/people/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/robotics.snu.ac.kr/fcp/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/robotics.snu.ac.kr/fcp/publications/articles",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Riemannian manifolds and matrix Lie groups, intrinsic and extrinsic curvature, and geometric mechanics",
+          "url": "https://proceedings.mlr.press/v221/lee23a/lee23a.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "gye-seon-lee",
       "name": "Gye-Seon Lee",
       "aliases": [
@@ -64765,6 +64866,48 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hwajong-yoo",
+      "name": "Hwajong Yoo",
+      "aliases": [
+        "유화종",
+        "Yoo, Hwajong"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "College of Liberal Studies",
+          "title": "Associate Professor",
+          "url": "https://cls.snu.ac.kr/en/snu__professor/yoo-hwa-jong/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/hwajong",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/site/hwajong",
+      "cvType": "本人主页 Brief CV 分栏",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of modular curves, Jacobians, rational torsion and Galois representations",
+          "url": "https://cls.snu.ac.kr/en/snu__professor/yoo-hwa-jong/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -65274,6 +65417,48 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "seok-kim",
+      "name": "Seok Kim",
+      "aliases": [
+        "김석",
+        "Kim, Seok"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Physics and Astronomy",
+          "title": "Professor",
+          "url": "https://physics.snu.ac.kr/en/research-faculty/faculty/fulltime?mode=view&profidx=1",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://snu.elsevierpure.com/en/persons/seok-kim/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of asymptotically anti-de Sitter spacetimes, rotating black-hole solutions and superradiant instabilities",
+          "url": "https://arxiv.org/abs/2305.08922"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
