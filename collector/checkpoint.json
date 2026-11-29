@@ -16522,6 +16522,16 @@
       "note": "全部人员 177 条，其中 89 标为正式教学研究人员，88 为博士、研究奖助、合同研究或行政技职。核对 MUR 的拼写异体及新旧职级差异。"
     },
     {
+      "id": "sapienza-descriptive-geometry-b145",
+      "school": "sapienza",
+      "url": "https://dsdra.web.uniroma1.it/it/unita-di-ricerca-geometria-descrittiva",
+      "label": "DSDRA · Descriptive Geometry Research Unit (13 records)",
+      "status": "reference",
+      "count": 13,
+      "checked_at": "2026-11-29",
+      "note": "校方描述几何完整具名分组。按 MUR 与院系名册区分当前人事与纯组员；以曲面、度量或几何方法论文判定收录。"
+    },
+    {
       "id": "sapienza-docenti",
       "school": "sapienza",
       "url": "https://www.mat.uniroma1.it/it/elenco-docenti",
@@ -16530,6 +16540,16 @@
       "count": 1,
       "checked_at": "2026-11-23",
       "note": ""
+    },
+    {
+      "id": "sapienza-dsdra-current-b145",
+      "school": "sapienza",
+      "url": "https://dsdra.web.uniroma1.it/it/elenco-docenti",
+      "label": "DSDRA · Official faculty list (66 records)",
+      "status": "reference",
+      "count": 66,
+      "checked_at": "2026-11-29",
+      "note": "院系官方完整 66 条人员表与 MUR 64 条对照，重点核对 CEAR-10/A 26 人和图学、曲面研究组。"
     },
     {
       "id": "sapienza-math-ag-b143",
@@ -16562,6 +16582,76 @@
       "note": "官方专题组名单与完整数学系在任名册交叉。专题旧头衔有出入时以当前正式教职核对为准。"
     },
     {
+      "id": "sapienza-mur-cs-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Computer Science (48 current teaching and research staff)",
+      "status": "reference",
+      "count": 48,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
+      "id": "sapienza-mur-diag-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Computer, Control and Management Engineering (104 current teaching and research staff)",
+      "status": "reference",
+      "count": 104,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
+      "id": "sapienza-mur-diap-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Architecture and Design (54 current teaching and research staff)",
+      "status": "reference",
+      "count": 54,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
+      "id": "sapienza-mur-dicea-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Civil, Constructional and Environmental Engineering (67 current teaching and research staff)",
+      "status": "reference",
+      "count": 67,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
+      "id": "sapienza-mur-dima-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Mechanical and Aerospace Engineering (81 current teaching and research staff)",
+      "status": "reference",
+      "count": 81,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
+      "id": "sapienza-mur-disg-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Structural and Geotechnical Engineering (50 current teaching and research staff)",
+      "status": "reference",
+      "count": 50,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
+      "id": "sapienza-mur-dsdra-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of History, Representation and Restoration of Architecture (64 current teaching and research staff)",
+      "status": "reference",
+      "count": 64,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
       "id": "sapienza-mur-math-b143",
       "school": "sapienza",
       "url": "https://cercauniversita.mur.gov.it/",
@@ -16570,6 +16660,16 @@
       "count": 89,
       "checked_at": "2026-11-29",
       "note": "意大利教育部公开 Cerca Università → Docenti → Roma La Sapienza → situazione attuale。大学全学科 3430 返回记录，过滤 Matematica 得 89 正式教职；对照系人员表和 2026-09-01 系务会。"
+    },
+    {
+      "id": "sapienza-mur-pdta-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Planning, Design and Technology of Architecture (58 current teaching and research staff)",
+      "status": "reference",
+      "count": 58,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
     },
     {
       "id": "sapienza-mur-physics-b144",
@@ -16592,6 +16692,16 @@
       "note": "教育部 Docenti → Roma La Sapienza → situazione attuale，按部门字段完整提取。对照校方教学／研究材料和各候选的具名论文。"
     },
     {
+      "id": "sapienza-mur-stats-b145",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Statistical Sciences (60 current teaching and research staff)",
+      "status": "reference",
+      "count": 60,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale；完整按部门字段转录，与具名院系、实验室、研究论文交叉查几何任职。"
+    },
+    {
       "id": "sapienza-official-sbai-b144",
       "school": "sapienza",
       "url": "https://www.sbai.uniroma1.it/personale-docente",
@@ -16610,6 +16720,16 @@
       "count": 0,
       "checked_at": "2026-11-23",
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
+    },
+    {
+      "id": "sapienza-tessellate-b145",
+      "school": "sapienza",
+      "url": "https://www.uniroma1.it/sites/default/files/summer_school_-_tessellate_-_piano_formativo_eng.pdf",
+      "label": "Tessellate · Descriptive and computational geometry faculty",
+      "status": "reference",
+      "count": 3,
+      "checked_at": "2026-11-29",
+      "note": "校方 2026 具名教学科研简介，选录本校有关曲面几何教员，另有嘉宾、建筑史教师。"
     },
     {
       "id": "sbu-algebraic",

@@ -5039,7 +5039,7 @@
     {
       "id": "sapienza",
       "coverage": "sample",
-      "coverageNote": "已解析 2/12 个登记来源，2 条任职或方向待核。 已收录 39 位学者，个人主页 26、CV 31、指标 1。 数学系统一人员页 177 条含 89 教师，与 MUR 现任 89 条和 2026-09-01 系务会核对。再核对工程基础科学系（MUR 69、校方两份公开名册）和物理系（MUR 126，交叉理论组和重力组），补几何分析、非交换几何、有限域上的代数簇及黑洞时空度量。Viaggi 和 Gualtieri 为比萨现任，Provenzano 为卡利亚里现任，Arbarello 本人履历确认历史 Sapienza。Salvati Manni 和 Savo 为有不同发布日期的人事证据，列待核。记录 Tiozzo 多伦多在聘休假。计算机、建筑和工程几何、统计仍需对账。",
+      "coverageNote": "已解析 2/24 个登记来源，2 条任职或方向待核。 已收录 51 位学者，个人主页 31、CV 41、指标 1。 详细核对数学统一目录 177（89 教师）、MUR 数学 89、系务会、几何与变分组、工程基础科学 69、物理 126、计算机 48、DIAG 104、统计 60、三建筑系 64/54/58、结构工程 50、机械工程 81、土木工程 67。建筑图学组与 2026 Tessellate、计算机 GLADIA、机器人组、随机场几何及结构几何组按具名论文筛选。Viaggi、Gualtieri 和 Provenzano 转任，Arbarello 历史，Piccinni 改授课合同。Salvati Manni 与 Savo 的最近正式人事资料和校方人员／课程旧网页有差异，现任仍列待核。",
       "rosterLinks": [
         [
           "Dipartimento di Matematica · Research group in differential geometry",
@@ -5054,8 +5054,16 @@
           "https://www.mat.uniroma1.it/it/personale-dipartimento"
         ],
         [
+          "DSDRA · Descriptive Geometry Research Unit (13 records)",
+          "https://dsdra.web.uniroma1.it/it/unita-di-ricerca-geometria-descrittiva"
+        ],
+        [
           "Elenco docenti · Dipartimento di Matematica",
           "https://www.mat.uniroma1.it/it/elenco-docenti"
+        ],
+        [
+          "DSDRA · Official faculty list (66 records)",
+          "https://dsdra.web.uniroma1.it/it/elenco-docenti"
         ],
         [
           "Dipartimento di Matematica · Algebraic Geometry research group",
@@ -5070,7 +5078,39 @@
           "https://www.mat.uniroma1.it/index.php/it/research-group-differential-geometry-and-related-areas"
         ],
         [
+          "MUR · Department of Computer Science (48 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Computer, Control and Management Engineering (104 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Architecture and Design (54 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Civil, Constructional and Environmental Engineering (67 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Mechanical and Aerospace Engineering (81 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Structural and Geotechnical Engineering (50 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of History, Representation and Restoration of Architecture (64 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
           "MUR · Active Department of Mathematics Faculty (89 records)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Planning, Design and Technology of Architecture (58 current teaching and research staff)",
           "https://cercauniversita.mur.gov.it/"
         ],
         [
@@ -5082,12 +5122,20 @@
           "https://cercauniversita.mur.gov.it/"
         ],
         [
+          "MUR · Department of Statistical Sciences (60 current teaching and research staff)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
           "SBAI · Official Teaching Personnel (75 records)",
           "https://www.sbai.uniroma1.it/personale-docente"
         ],
         [
           "Dipartimento di Matematica Guido Castelnuovo · Persone",
           "https://www.mat.uniroma1.it/it/persone"
+        ],
+        [
+          "Tessellate · Descriptive and computational geometry faculty",
+          "https://www.uniroma1.it/sites/default/files/summer_school_-_tessellate_-_piano_formativo_eng.pdf"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -74460,6 +74508,89 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandro-de-luca",
+      "name": "Alessandro De Luca",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Computer, Control and Management Engineering",
+          "title": "Full Professor",
+          "url": "https://research.uniroma1.it/researcher/bc9d03aa2ae3b80808070f87ce16e6e667080ef87b5746107be0d97c",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dis.uniroma1.it/~deluca/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.diag.uniroma1.it/~deluca/pers/CV_ADL.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, differential geometric control and invariant manifolds of constrained mechanical systems",
+          "url": "https://iris.uniroma1.it/handle/11573/49199"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andrea-casale",
+      "name": "Andrea Casale",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of History, Representation and Restoration of Architecture",
+          "title": "Associate Professor",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/5f5daa6cd978804412d4995472d580ff5ad65996c5b6c77ed9a99756",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.corsidilaurea.uniroma1.it/it/lecturer/5f5daa6cd978804412d4995472d580ff5ad65996c5b6c77ed9a99756",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Surfaces. Concept, Design, Parametric Modeling and Prototyping",
+          "url": "https://doi.org/10.1007/s00004-013-0146-8"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometry of ruled surfaces, planar developability and parametric architectural geometry",
+          "url": "https://iris.uniroma1.it/handle/11573/505510"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-sambusetti",
       "name": "Andrea Sambusetti",
       "aliases": [],
@@ -74615,6 +74746,50 @@
         {
           "text": "Differential geometry, Finsler metrics, anisotropic distance functions and geometric variational problems",
           "url": "https://cvgmt.sns.it/person/77/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "antonino-favata",
+      "name": "Antonino Favata",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Structural and Geotechnical Engineering",
+          "title": "Associate Professor",
+          "url": "https://phd.uniroma1.it/web/ANTONINO-FAVATA_nC2997_IT.aspx",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/a/uniroma1.it/antoninofavata-eng/pubblication",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.uniroma1.it/cris/rp/rp52747",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Shaping Closed Elastic Rings Through a Jump in Natural Curvature",
+          "url": "https://iris.uniroma1.it/handle/11573/1777729"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, elastic shape morphing, natural curvature of rods and surfaces, and geometric shell theory",
+          "url": "https://research.uniroma1.it/researcher/4edca4e3d559b09c87a1e2d491328c6703a348c9678a12a23a36731a"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -74786,6 +74961,50 @@
         {
           "text": "Differential geometry, computational mean curvature motion and curve-shortening flows",
           "url": "https://doi.org/10.4171/IFB/240"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "emanuele-rodola",
+      "name": "Emanuele Rodolà",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Computer Science",
+          "title": "Full Professor",
+          "url": "https://research.uniroma1.it/researcher/39ac1000ee2d70ccee6238d30a628c9789f427784a6bc9fe600fe89a",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://gladia.di.uniroma1.it/authors/rodola/",
+      "homepageStatus": null,
+      "cvUrl": "https://drive.google.com/file/d/1tSqWbWJ9VmK1z692EdsBiYMEq9ZeRsAB/view",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://gladia.di.uniroma1.it/authors/rodola/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nonlinear Spectral Geometry Processing via the TV Transform",
+          "url": "https://doi.org/10.1145/3414685.3417849"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, spectral geometry of surfaces, intrinsic shape correspondences and geometric processing",
+          "url": "https://gladia.di.uniroma1.it/publication/10-1145-3414685-3417849/"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -75253,6 +75472,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "giuseppe-oriolo",
+      "name": "Giuseppe Oriolo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Computer, Control and Management Engineering",
+          "title": "Full Professor",
+          "url": "https://research.uniroma1.it/researcher/4561774d08c45e4be490c0c4aba210679e3b1c700115c906baeea72b",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.diag.uniroma1.it/~oriolo/",
+      "homepageStatus": null,
+      "cvUrl": "https://phd.uniroma1.it/dottorati/cartellaDocumentiWeb/36744b29-782c-40f4-9d10-fddc845542ae.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nonhomogeneous nilpotent approximations for nonholonomic systems with singularities",
+          "url": "https://iris.uniroma1.it/handle/11573/232980"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric control, nonholonomic distributions and nilpotent approximations",
+          "url": "https://iris.uniroma1.it/handle/11573/232980"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "graziano-crasta",
       "name": "Graziano Crasta",
       "aliases": [],
@@ -75286,6 +75549,50 @@
         {
           "text": "Differential geometry, anisotropic distance, curvature measures, reach and variational shape geometry",
           "url": "https://www.numdam.org/item/10.1051/cocv/2015022.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "graziano-mario-valenti",
+      "name": "Graziano Mario Valenti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of History, Representation and Restoration of Architecture",
+          "title": "Full Professor",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/48257cf4f8812b775f9ca41261b4e1289fb53eede60e759fc00ace61",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://dsdra.web.uniroma1.it/sites/default/files/docente_cv/valenti_cv.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Surfaces. Concept, Design, Parametric Modeling and Prototyping",
+          "url": "https://doi.org/10.1007/s00004-013-0146-8"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometry of ruled surfaces, planar developability and parametric architectural geometry",
+          "url": "https://iris.uniroma1.it/handle/11573/505510"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -75414,6 +75721,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "jessica-romor",
+      "name": "Jessica Romor",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of History, Representation and Restoration of Architecture",
+          "title": "Associate Professor",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/ed71d53b3dc5ed40b71a259712380615c6abcee133463bc8bc2f52d1",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.architettura.uniroma1.it/sites/sf01/files/CV_Romor.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Surfaces. Concept, Design, Parametric Modeling and Prototyping",
+          "url": "https://doi.org/10.1007/s00004-013-0146-8"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometry of ruled surfaces, planar developability and parametric architectural geometry",
+          "url": "https://iris.uniroma1.it/handle/11573/505510"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "kieran-o-grady",
       "name": "Kieran O'Grady",
       "aliases": [],
@@ -75448,6 +75799,50 @@
         {
           "text": "Algebraic geometry and Complex geometry, projective hyperkähler varieties, Chow rings, moduli and period maps",
           "url": "https://www.mat.uniroma1.it/it/research-group-algebraic-geometry-and-related-areas"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "leonardo-baglioni",
+      "name": "Leonardo Baglioni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of History, Representation and Restoration of Architecture",
+          "title": "Associate Professor",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/1a3488ef98a932252e73c7ce09ea79384d3d68a862e3b8e039b2a620",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nuove applicazioni della geometria descrittiva: le PQ mesh nell’architettura contemporanea",
+          "url": "https://disegnarecon.unibo.it/article/view/3176"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, discrete differential geometry, planar quadrilateral surface meshes and architectural tessellations",
+          "url": "https://iris.uniroma1.it/handle/11573/558997"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -75641,6 +76036,94 @@
       "recordStatus": "directory"
     },
     {
+      "id": "marilena-vendittelli",
+      "name": "Marilena Vendittelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Computer, Control and Management Engineering",
+          "title": "Full Professor",
+          "url": "https://oba.diag.uniroma1.it/en/users/marilena_vendittelli",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.diag.uniroma1.it/~venditt/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.diag.uniroma1.it/~venditt/CV_ShortEN.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nonhomogeneous nilpotent approximations for nonholonomic systems with singularities",
+          "url": "https://iris.uniroma1.it/handle/11573/232980"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric control, nonholonomic distributions and nilpotent approximations",
+          "url": "https://iris.uniroma1.it/handle/11573/232980"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marta-salvatore",
+      "name": "Marta Salvatore",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of History, Representation and Restoration of Architecture",
+          "title": "Associate Professor",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/319c1220f725232a046b8783336afbdbb9d4d317ed49493af1885ccb",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://dsdra.web.uniroma1.it/sites/default/files/cv/salvatore_cv.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.uniroma1.it/cris/rp/rp24958?type=all",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The ruled surfaces in stone architecture",
+          "url": "https://iris.uniroma1.it/handle/11573/491232"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, ruled and developable surfaces, geometric properties of curves, and surface design",
+          "url": "https://iris.uniroma1.it/handle/11573/491232"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "massimo-grossi",
       "name": "Massimo Grossi",
       "aliases": [],
@@ -75679,6 +76162,50 @@
         {
           "text": "Differential geometry, conformal metrics, prescribed Gaussian curvature and nonlinear geometric analysis",
           "url": "https://doi.org/10.1007/BF02392560"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michele-calvano",
+      "name": "Michele Calvano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of History, Representation and Restoration of Architecture",
+          "title": "Tenure-track Assistant Professor (RTT)",
+          "url": "https://corsidilaurea.uniroma1.it/it/lecturer/6fa7e4454d396380d01a20501d59850133632f046552d173ffd96dfb",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.corsidilaurea.uniroma1.it/en/lecturer/6fa7e4454d396380d01a20501d59850133632f046552d173ffd96dfb",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Surfaces. Concept, Design, Parametric Modeling and Prototyping",
+          "url": "https://doi.org/10.1007/s00004-013-0146-8"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometry of ruled surfaces, planar developability and parametric architectural geometry",
+          "url": "https://iris.uniroma1.it/handle/11573/505510"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -75971,6 +76498,50 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "valentina-cammarota",
+      "name": "Valentina Cammarota",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Statistical Sciences",
+          "title": "Associate Professor",
+          "url": "https://www.dss.uniroma1.it/it/dipartimento/persone/cammarota-valentina",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.corsidilaurea.uniroma1.it/sites/default/files/curriculum_vitae_cammarota_10.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Nodal area distribution for arithmetic random waves",
+          "url": "https://iris.uniroma1.it/handle/11573/1269582"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis of random eigenfunctions, nodal sets and curvature-related invariants",
+          "url": "https://research.uniroma1.it/geometry-random-fields"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
