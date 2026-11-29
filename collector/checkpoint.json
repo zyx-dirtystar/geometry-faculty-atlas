@@ -14742,6 +14742,36 @@
       "note": "Cerca Università → Docenti → Politecnico di Milano → situazione attuale；物理系 82 正式记录。比对院系官方教员资料与具名研究，核对几何交叉。"
     },
     {
+      "id": "polito-disma-full-b149",
+      "school": "polito",
+      "url": "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori",
+      "label": "DISMA · Complete departmental academic directory (87 records)",
+      "status": "reference",
+      "count": 87,
+      "checked_at": "2026-11-29",
+      "note": "数学系公开全 87 条分栏记录；其中 82 与教育部 MUR 当期正式教职完全匹配。余 5 人为明示荣休、博士后或合同研究。"
+    },
+    {
+      "id": "polito-math-dg-b149",
+      "school": "polito",
+      "url": "https://www.disma.polito.it/it/la_ricerca/gruppi/analisi_funzionale_e_geometria_differenziale",
+      "label": "DISMA · Functional Analysis and Differential Geometry",
+      "status": "reference",
+      "count": 11,
+      "checked_at": "2026-11-29",
+      "note": "校方完整具名研究组，按正式教师、已转任或历史、学术联属、在读博士及授课合同分别确认。"
+    },
+    {
+      "id": "polito-math-group-b149",
+      "school": "polito",
+      "url": "https://www.disma.polito.it/en/research/research_groups/algebraic_computational_and_differential_geometry",
+      "label": "DISMA · Algebraic and Computational Geometry",
+      "status": "reference",
+      "count": 13,
+      "checked_at": "2026-11-29",
+      "note": "校方完整具名研究组，按正式教师、已转任或历史、学术联属、在读博士及授课合同分别确认。"
+    },
+    {
       "id": "polito-math-source",
       "school": "polito",
       "url": "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori",
@@ -14750,6 +14780,16 @@
       "count": 87,
       "checked_at": "2026-11-23",
       "note": ""
+    },
+    {
+      "id": "polito-mur-math-b149",
+      "school": "polito",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Current DISMA full mathematics faculty (82 records)",
+      "status": "reference",
+      "count": 82,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Torino → situazione attuale。全校 1241 条中数学 82；每人与院系具名目录核对。"
     },
     {
       "id": "polyu-faculty",
@@ -562588,20 +562628,6 @@
       "checked_at": "2026-11-24"
     },
     {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/ada.boralevi",
-      "cache_id": "profile-4d5fe48c26466b59",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=ada.boralevi#pubblicazioni",
-        "orcid": "0000-0003-3239-238X",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
       "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/adriano.festa",
       "cache_id": "profile-ae1488b223818ca4",
       "status": "parsed",
@@ -562709,20 +562735,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=annachiara.colombi#pubblicazioni",
         "orcid": "0000-0001-6282-3326",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/antonio.discala",
-      "cache_id": "profile-4691f7e976557725",
-      "status": "parsed",
-      "record": {
-        "research": "Mathematical topics in cryptography Submanifolds in Differential Geometry",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=antonio.discala#pubblicazioni",
-        "orcid": "0000-0003-0758-7062",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -562840,20 +562852,6 @@
       "checked_at": "2026-11-23"
     },
     {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/debora.impera",
-      "cache_id": "profile-b70ef1a43c725e4b",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=debora.impera#pubblicazioni",
-        "orcid": "0000-0003-3616-1773",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
       "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/edoardo.fadda",
       "cache_id": "profile-a00706758ca2b42a",
       "status": "parsed",
@@ -562863,62 +562861,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=edoardo.fadda#pubblicazioni",
         "orcid": "0000-0002-5599-6349",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/elena.danesi",
-      "cache_id": "profile-2906788878474a41",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "orcid": "0009-0000-5007-0734",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/elvise.berchio",
-      "cache_id": "profile-243c01d0924741bb",
-      "status": "parsed",
-      "record": {
-        "research": "Optimal inequalities of Sobolev, Hardy, Rellich type on the euclidean space and on riemannian manifolds; Higher order partial differential equations: elliptic and parabolic, at critical growth, under nonstandard boundary conditions; Mathematical models for plates: PDEs and ODEs models of the fourth order",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=elvise.berchio#pubblicazioni",
-        "orcid": "0000-0002-1660-1260",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/emanuele.ventura",
-      "cache_id": "profile-982d92e4272d4550",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=emanuele.ventura#pubblicazioni",
-        "orcid": "0000-0002-6035-309X",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/emilio.musso",
-      "cache_id": "profile-b6a48e19fcf3ef87",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=emilio.musso#pubblicazioni",
-        "orcid": "0000-0002-0899-819X",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -562947,20 +562889,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=enrico.bibbona#pubblicazioni",
         "orcid": "0000-0002-9755-037X",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/enrico.carlini",
-      "cache_id": "profile-f53dc63bf4c87d91",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=enrico.carlini#pubblicazioni",
-        "orcid": "0000-0003-4091-2867",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -563036,20 +562964,6 @@
       "checked_at": "2026-11-23"
     },
     {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/filippo.salis",
-      "cache_id": "profile-7c089000af8a3e0e",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=filippo.salis#pubblicazioni",
-        "orcid": "0000-0002-9490-892X",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
       "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/francesca.ceragioli",
       "cache_id": "profile-8eabe8b6dd0af984",
       "status": "parsed",
@@ -563073,48 +562987,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=francesco.dellasanta#pubblicazioni",
         "orcid": "0000-0002-2202-9600",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/francesco.malaspina",
-      "cache_id": "profile-bdff0512a06337dc",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=francesco.malaspina#pubblicazioni",
-        "orcid": "0000-0002-6740-6051",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/francesco.pediconi",
-      "cache_id": "profile-e8ddb58d8b8567b9",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=francesco.pediconi#pubblicazioni",
-        "orcid": "0000-0003-3096-353X",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/francesco.vaccarino",
-      "cache_id": "profile-234016914d4a0f45",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=francesco.vaccarino#pubblicazioni",
-        "orcid": "0000-0002-0610-9168",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -563162,20 +563034,6 @@
       "checked_at": "2026-11-23"
     },
     {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/giovanni.manno",
-      "cache_id": "profile-53e5f2d7217c8f64",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=giovanni.manno#pubblicazioni",
-        "orcid": "0000-0002-3216-3563",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
       "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/giuseppe.donofrio",
       "cache_id": "profile-7bae60be94443201",
       "status": "parsed",
@@ -563185,20 +563043,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=giuseppe.donofrio#pubblicazioni",
         "orcid": "0000-0002-6155-3114",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/juan.ponsllopis",
-      "cache_id": "profile-6080396a884776ee",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=juan.ponsllopis#pubblicazioni",
-        "orcid": "0000-0001-5952-0279",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -563246,20 +563090,6 @@
       "checked_at": "2026-11-23"
     },
     {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/letterio.gatto",
-      "cache_id": "profile-6199e6d205b77279",
-      "status": "parsed",
-      "record": {
-        "research": "Cohomology rings of Grassmanninanes G (k, n) as Lie subalgebra representations of the Lie algebra of matrices. Representations of infinite dimensional Lie algebras on external algebras and relations with fermionic and bosonic representations. (still in progress. It has produced six articles signed by me and three by other authors) Still in progress. The Theory of Hasse-Schmidt Derivations on Exterior Algebras (or: HiDEAs=Higher Derivations on Exterior Algebras), with application to classical and quantum Schubert Calculis (Asian J. Math. 9 (2005), no. 3, 315‐321)",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=letterio.gatto#pubblicazioni",
-        "orcid": "0000-0002-3446-2663",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
       "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/lorenzo.tentarelli",
       "cache_id": "profile-0db4be0bba8de987",
       "status": "parsed",
@@ -563269,20 +563099,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=lorenzo.tentarelli#pubblicazioni",
         "orcid": "0000-0003-0986-9602",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/luca.lussardi",
-      "cache_id": "profile-3c74a29d84b5f27f",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=luca.lussardi#pubblicazioni",
-        "orcid": "0000-0001-9130-3573",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -563325,20 +563141,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=marcello.delitala#pubblicazioni",
         "orcid": "0000-0002-5347-5654",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/marco.morandotti",
-      "cache_id": "profile-4cfd05439b612c76",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=marco.morandotti#pubblicazioni",
-        "orcid": "0000-0003-3528-6152",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -563437,20 +563239,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=mauro.gasparini#pubblicazioni",
         "orcid": "0000-0001-8011-4005",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/michele.rimoldi",
-      "cache_id": "profile-0deebdc22e897968",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=michele.rimoldi#pubblicazioni",
-        "orcid": "0000-0003-4353-892X",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
@@ -563716,20 +563504,6 @@
         "cv": "",
         "publications": "https://www.polito.it/en/staff?p=valeria.chiadopiat#pubblicazioni",
         "orcid": "0000-0001-9378-4390",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/vincenzo.antonelli",
-      "cache_id": "profile-523ef61ab8c1aacf",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://www.polito.it/en/staff?p=vincenzo.antonelli#pubblicazioni",
-        "orcid": "0000-0003-0261-6880",
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"

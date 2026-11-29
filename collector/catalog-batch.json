@@ -8531,11 +8531,27 @@
     {
       "id": "polito",
       "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，67 条任职或方向待核。 已收录 2 位学者，个人主页 0、CV 0、指标 2。",
+      "coverageNote": "已解析 1/5 个登记来源，51 条任职或方向待核。 已收录 18 位学者，个人主页 12、CV 8、指标 2。 数学系官方人员表 87，MUR 当期正式数学教职 82，82 人逐一匹配。代数几何和微分几何组已与具名人事和成果交叉；两位原录入人员沿用并补证资料。旧代数几何名单识别退休／离任人员和博士、兼职教学者。其他数学研究专题、相邻模型和跨系教职继续逐人复核。",
       "rosterLinks": [
+        [
+          "DISMA · Complete departmental academic directory (87 records)",
+          "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori"
+        ],
+        [
+          "DISMA · Functional Analysis and Differential Geometry",
+          "https://www.disma.polito.it/it/la_ricerca/gruppi/analisi_funzionale_e_geometria_differenziale"
+        ],
+        [
+          "DISMA · Algebraic and Computational Geometry",
+          "https://www.disma.polito.it/en/research/research_groups/algebraic_computational_and_differential_geometry"
+        ],
         [
           "DISMA · 教授名单",
           "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori"
+        ],
+        [
+          "MUR · Current DISMA full mathematics faculty (82 records)",
+          "https://cercauniversita.mur.gov.it/"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -69817,29 +69833,70 @@
       "recordStatus": "directory"
     },
     {
-      "id": "berchio-elvise",
-      "name": "BERCHIO ELVISE",
+      "id": "ada-boralevi",
+      "name": "Ada Boralevi",
       "aliases": [],
       "affiliations": [
         {
           "schoolId": "polito",
-          "department": "数学系",
-          "title": "Full Professor (L. 240)",
-          "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/elvise.berchio",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=ada.boralevi",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://staff.polito.it/ada.boralevi/",
+      "homepageStatus": null,
+      "cvUrl": "https://staff.polito.it/ada.boralevi/cvenglish.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp40525",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, secant and Grassmann varieties, vector bundles and tensor rank",
+          "url": "https://iris.polito.it/handle/11583/2674267"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "berchio-elvise",
+      "name": "BERCHIO ELVISE",
+      "aliases": [
+        "Elvise Berchio"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=elvise.berchio",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
         "differential"
       ],
       "tags": [],
-      "homepage": null,
+      "homepage": "https://sites.google.com/site/berchioelvise/",
       "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
       "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": "https://www.polito.it/en/staff?p=elvise.berchio#pubblicazioni",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp17063",
       "publicationCounts": [],
       "opportunities": [],
       "identityNote": "已用机构公开 ORCID、作者姓名与数学论文抽样核对 OpenAlex 作者档案。",
@@ -69864,41 +69921,43 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Optimal inequalities of Sobolev, Hardy, Rellich type on the euclidean space and on riemannian manifolds; Higher order partial differential equations: elliptic and parabolic, at critical growth, under nonstandard boundary conditions; Mathematical models for plates: PDEs and ODEs models of the fourth order",
-          "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/elvise.berchio"
+          "text": "Differential geometry, geometric analysis on hyperbolic space and higher-order Hardy–Rellich inequalities",
+          "url": "https://iris.polito.it/retrieve/handle/11583/2972749/2f63cfd4-bdbd-45bc-a37a-53b157441550/Hardy%E2%80%93Rellich%20and%20second%20order%20Poincar%C3%A9%20identities%20on%20the%20hyperbolic%20space%20via%20Bessel%20pairs.pdf"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/elvise.berchio"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
       "id": "di-scala-antonio-jose",
       "name": "DI SCALA ANTONIO JOSE'",
-      "aliases": [],
+      "aliases": [
+        "Antonio José Di Scala"
+      ],
       "affiliations": [
         {
           "schoolId": "polito",
-          "department": "数学系",
-          "title": "Full Professor (L. 240)",
-          "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/antonio.discala",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=antonio.discala",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
         "differential"
       ],
       "tags": [],
-      "homepage": null,
+      "homepage": "https://antoniojdiscala.ddns.net/",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": "https://www.polito.it/en/staff?p=antonio.discala#pubblicazioni",
+      "cvUrl": "https://mypoli.polito.it/dotnet/wmhandler/DownloadFileStorage.ashx?type=cv&matricola=013461&lang=it",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp11464",
       "publicationCounts": [],
       "opportunities": [],
       "identityNote": "已用机构公开 ORCID、作者姓名与数学论文抽样核对 OpenAlex 作者档案。",
@@ -69934,15 +69993,617 @@
       ],
       "directoryEvidence": [
         {
-          "text": "Mathematical topics in cryptography Submanifolds in Differential Geometry",
-          "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/antonio.discala"
+          "text": "Differential geometry, Riemannian submanifolds and geometric structures on manifolds",
+          "url": "https://www.disma.polito.it/en/research/topics/differential_geometry"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/antonio.discala"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "debora-impera",
+      "name": "Debora Impera",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=debora.impera",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://staff.polito.it/debora.impera/",
+      "homepageStatus": null,
+      "cvUrl": "https://mypoli.polito.it/dotnet/wmhandler/DownloadFileStorage.ashx?type=cv&matricola=044226&lang=en",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp42414",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis, Ricci solitons and submanifold geometry",
+          "url": "https://www.disma.polito.it/en/research/topics/geometric_analysis_on_riemannian_manifolds"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "emanuele-ventura",
+      "name": "Emanuele Ventura",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=emanuele.ventura",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp154310",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, tensor decomposition, polynomial rank and secant varieties",
+          "url": "https://www.polito.it/en/research/scenario/research-database?progetto=1627%2F2024"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "emilio-musso",
+      "name": "Emilio Musso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=emilio.musso",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://disma-excellence.polito.it/people/Musso.html",
+      "homepageStatus": null,
+      "cvUrl": "https://mypoli.polito.it/dotnet/wmhandler/DownloadFileStorage.ashx?type=cv&matricola=022788&lang=en",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp04036",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry, Lorentzian conformal submanifolds, CR geometry and integrable curves",
+          "url": "https://www.disma.polito.it/en/research/topics/submanifolds_in_lorentzian_conformal_geometry_and_cr_geometry"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "enrico-carlini",
+      "name": "Enrico Carlini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=enrico.carlini",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://mypoli.polito.it/dotnet/wmhandler/DownloadFileStorage.ashx?type=cv&matricola=015027&lang=it",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp14216",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Waring decompositions, apolarity and secant varieties",
+          "url": "https://www.disma.polito.it/en/research/research_groups/algebraic_computational_and_differential_geometry"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "filippo-salis",
+      "name": "Filippo Salis",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://www.polito.it/en/staff?p=filippo.salis",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp50743",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Para-Kähler Immersions in Para-Kähler Space Forms",
+          "url": "https://iris.polito.it/retrieve/handle/11583/3004767/4f482ee0-056b-4440-b96c-df779a2778db/2026_Results_Math.pdf"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry, CR structures, Kähler and para-Kähler immersions",
+          "url": "https://iris.polito.it/retrieve/handle/11583/3004767/4f482ee0-056b-4440-b96c-df779a2778db/2026_Results_Math.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-malaspina",
+      "name": "Francesco Malaspina",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=francesco.malaspina",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://staff.polito.it/francesco.malaspina/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://staff.polito.it/francesco.malaspina/CVeng.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp08829",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, vector bundles on projective varieties and homological methods",
+          "url": "https://staff.polito.it/francesco.malaspina/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-pediconi",
+      "name": "Francesco Pediconi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Tenure-track Assistant Professor (RTD-B)",
+          "url": "https://www.polito.it/en/staff?p=francesco.pediconi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/francescopediconi",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp86377",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, homogeneous Riemannian manifolds, Ricci flow and geometric convergence",
+          "url": "https://sites.google.com/view/francescopediconi"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesco-vaccarino",
+      "name": "Francesco Vaccarino",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=francesco.vaccarino",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp16894",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, symmetric product varieties, invariant theory and topological data analysis",
+          "url": "https://iris.polito.it/handle/11583/2888233"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanni-manno",
+      "name": "Giovanni Manno",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=giovanni.manno",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp11633",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Projective differential geometry of geodesics, and integrable systems",
+          "url": "https://iris.polito.it/handle/11583/3017588"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, projective geometry of geodesics and geometric structures of PDEs",
+          "url": "https://iris.polito.it/handle/11583/3017588"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "juan-francisco-pons-llopis",
+      "name": "Juan Francisco Pons Llopis",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=juan.ponsllopis",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp61067",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, ACM and Ulrich bundles, projective varieties and moduli",
+          "url": "https://iris.polito.it/cris/rp/rp61067"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "letterio-gatto",
+      "name": "Letterio Gatto",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=letterio.gatto",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://staff.polito.it/letterio.gatto/",
+      "homepageStatus": null,
+      "cvUrl": "https://mypoli.polito.it/_library/cv_pub.asp?matricola=002027&lang=en",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp05346",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Grassmannians, Schubert calculus, Wronskians and algebraic curves",
+          "url": "https://staff.polito.it/letterio.gatto/public/lista_pubblicazioni.htm"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luca-lussardi",
+      "name": "Luca Lussardi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=luca.lussardi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/luca-lussardi/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp04010",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, curvature-dependent surface energies and variational geometric measure theory",
+          "url": "https://cvgmt.sns.it/media/doc/paper/2606/LuRo14.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-morandotti",
+      "name": "Marco Morandotti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=marco.morandotti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://marcomorandotti.weebly.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp59034",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Active filaments I: Curvature and torsion generation",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022509622001181"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, curvature and torsion of elastic filaments and mechanical shape change",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022509622001181"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michele-rimoldi",
+      "name": "Michele Rimoldi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=michele.rimoldi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://michelerimoldi.altervista.org/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp40571",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Ricci solitons, minimal hypersurfaces and geometric analysis",
+          "url": "https://michelerimoldi.altervista.org/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "vincenzo-antonelli",
+      "name": "Vincenzo Antonelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://www.polito.it/en/staff?p=vincenzo.antonelli",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/vincenzoantonelli/home-page",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unimi.it/it/media/44763/download",
+      "cvType": "迁任前版本公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp44313",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Ulrich bundles, vector bundles and projective varieties",
+          "url": "https://iris.polito.it/cris/rp/rp44313"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
