@@ -10311,7 +10311,7 @@
     {
       "id": "leiden",
       "coverage": "sample",
-      "coverageNote": "已解析 1/6 个登记来源，1 条任职或方向待核。 已收录 13 位学者，个人主页 13、CV 8、指标 1。  已复用 David Holmes、Robin de Jong 两条现任记录，核对当前代数几何、数论和非交换几何具名入口及理论物理组。已补公开任职、研究依据、主页和直接可访问的 CV。区分旧组离岗、学生及去世。数学研究所官方英语 Staff、荷兰语 Medewerkers 和学校人员搜索均无法访问，Analysis and Dynamical Systems 的分组页面保留过时职级。Martin Lübke 的任职阶段未从旧组和新名单核实，另需补审理论物理、计算机和可能的跨院课题组。",
+      "coverageNote": "已解析 1/8 个登记来源，1 条任职或方向待核。 已收录 24 位学者，个人主页 20、CV 9、指标 1。  已复用原两条现任记录。校方数学研究所英语现任名单和物理研究所总名册已恢复读取，核对 54 名数学师资和官方职级、访客、荣休。交叉代数与数论、非交换几何、动力系统、理论物理及大学医学中心研究。数学旧名册 Martin Lübke 已确认未列在当期师资或荣休表，但确切离岗资料仍未见。物理研究所总表已补，计算机、天文全院任职目录入口仍不提供完整可读名册，已读取计算机 Theory、Natural Computing 和 ADA 组。继续核对相关跨院候选。",
       "rosterLinks": [
         [
           "Mathematical Institute · 当前代数几何与数论教师具名证据",
@@ -10322,12 +10322,20 @@
           "https://websites.math.leidenuniv.nl/geom/geometry_pages/"
         ],
         [
+          "Leiden Institute of Physics · 现任和荣休具名教员",
+          "https://www.universiteitleiden.nl/en/science/physics/people"
+        ],
+        [
           "Instituut-Lorentz · Current Scientific Staff",
           "https://lorentz.leidenuniv.nl/people_current.html"
         ],
         [
           "数学研究所个人主页（仅单人线索）",
           "https://pub.math.leidenuniv.nl/~vonkjb/"
+        ],
+        [
+          "Mathematical Institute · 现任师资总名册",
+          "https://www.universiteitleiden.nl/en/science/mathematics/staff"
         ],
         [
           "Mathematical Institute · Staff",
@@ -40924,6 +40932,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandra-silvestri",
+      "name": "Alessandra Silvestri",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Instituut-Lorentz for Theoretical Physics",
+          "title": "Professor of Theoretical Physics",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/alessandra-silvestri",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://homes.lorentz.leidenuniv.nl/~silvestri/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian metrics, spherical spacetime and modified gravity",
+          "url": "https://arxiv.org/abs/1103.4013"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ana-achucarro",
       "name": "Ana Achúcarro",
       "aliases": [],
@@ -40957,6 +41004,84 @@
         {
           "text": "Differential geometry of curved field spaces, field-space metrics and angular isometries in multifield inflation",
           "url": "https://arxiv.org/abs/1907.02020"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "bart-de-smit",
+      "name": "Bart de Smit",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Professor and Vice Dean",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/bart-de-smit",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~smitbde/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~smitbde/res/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of isospectral Riemannian manifolds and covering spectra, algebra and number theory",
+          "url": "https://arxiv.org/abs/0905.0380"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "bram-mesland",
+      "name": "Bram Mesland",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/bram-mesland",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~meslandb2/",
+      "homepageStatus": null,
+      "cvUrl": "https://pub.math.leidenuniv.nl/~meslandb2/files/cvjan2020.pdf",
+      "cvType": "本人主页 PDF CV（2020 版）",
+      "cvStatus": null,
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~meslandb2/research.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Riemannian submersions, spin geometry and curvature, and noncommutative connections",
+          "url": "https://arxiv.org/abs/1911.05008"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -41080,6 +41205,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "federica-pasquotto",
+      "name": "Federica Pasquotto",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/federica-pasquotto",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~pasquottof3/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and symplectic and contact geometry, Hamiltonian and Reeb dynamics, orbifolds and algebraic singularities",
+          "url": "https://pub.math.leidenuniv.nl/~pasquottof3/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "francesca-arici",
       "name": "Francesca Arici",
       "aliases": [],
@@ -41114,6 +41278,45 @@
         {
           "text": "Complex geometry and algebraic geometry of complex analytic varieties and Veronese embeddings, noncommutative geometry",
           "url": "https://arxiv.org/abs/2610.09836"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hans-dierckx",
+      "name": "Hans Dierckx",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Leiden University Medical Center",
+          "title": "Associate Professor, Leiden University Medical Center",
+          "url": "https://www.lumc.nl/en/patient-care/specialistische-centra/hart-long-centrum/voor-professionals/dr.-ir.-h.j.f.-dierckx",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://hansdierckx.gitlab.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of anisotropic propagation, curvature of wavefronts, and Riemannian models of cardiac tissue",
+          "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.107.108101"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -41159,6 +41362,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "koenraad-schalm",
+      "name": "Koenraad Schalm",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Instituut-Lorentz for Theoretical Physics",
+          "title": "Professor of Theoretical Physics",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/koenraad-schalm",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian metrics, horizon geometry and geodesics in holographic spacetime",
+          "url": "https://arxiv.org/abs/1804.08899"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "luca-giomi",
       "name": "Luca Giomi",
       "aliases": [],
@@ -41166,8 +41408,8 @@
         {
           "schoolId": "leiden",
           "department": "Instituut-Lorentz for Theoretical Physics",
-          "title": "Associate Professor",
-          "url": "https://homes.lorentz.leidenuniv.nl/~giomi/people.htm",
+          "title": "Professor of Theoretical Physics",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/luca-giomi",
           "type": "primary",
           "checkedAt": "2026-11-29"
         }
@@ -41237,6 +41479,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "martin-bright",
+      "name": "Martin Bright",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Associate Professor and Director of Education",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/martin-bright",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of rational points, Brauer–Manin obstructions and K3 surfaces",
+          "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/blms.12374"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "marton-hablicsek",
       "name": "Márton Hablicsek",
       "aliases": [],
@@ -41276,6 +41557,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "olga-lukina",
+      "name": "Olga Lukina",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/olga-lukina",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/olgalukina/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/olgalukina/Research-math",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and dynamics of flat translation surfaces, foliations, and geometry of torus bundles",
+          "url": "https://sites.google.com/view/olgalukina/Research-math"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "peter-bruin",
       "name": "Peter Bruin",
       "aliases": [],
@@ -41309,6 +41629,45 @@
         {
           "text": "Algebraic geometry and arithmetic geometry of elliptic curves, modular curves and finite group schemes",
           "url": "https://pub.math.leidenuniv.nl/~bruinpj/moduli.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "peter-stevenhagen",
+      "name": "Peter Stevenhagen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/peter-stevenhagen",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~stevenhagenp/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~stevenhagenp/reprints.shtml",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of elliptic curves and abelian varieties, explicit arithmetic",
+          "url": "https://arxiv.org/abs/0712.2022"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -41407,6 +41766,84 @@
         {
           "text": "Algebraic geometry and arithmetic geometry of K3 surfaces, del Pezzo surfaces and rational points",
           "url": "https://pub.math.leidenuniv.nl/~luijkrmvan/papers.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "silke-henkes",
+      "name": "Silke Henkes",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Instituut-Lorentz for Theoretical Physics",
+          "title": "Associate Professor",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/silke-henkes",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved surfaces and the effects of intrinsic curvature on collective active motion",
+          "url": "https://arxiv.org/abs/1407.8516"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "subodh-patil",
+      "name": "Subodh Patil",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Instituut-Lorentz for Theoretical Physics",
+          "title": "Assistant Professor",
+          "url": "https://www.universiteitleiden.nl/en/staffmembers/subodh-patil",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved field-space trajectories, metrics and connections in cosmology",
+          "url": "https://arxiv.org/abs/1005.3848"
         }
       ],
       "checkedAt": "2026-11-29",
