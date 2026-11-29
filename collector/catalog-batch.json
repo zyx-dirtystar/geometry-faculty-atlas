@@ -10151,7 +10151,7 @@
     {
       "id": "birmingham",
       "coverage": "sample",
-      "coverageNote": "已解析 2/4 个登记来源，9 条任职或方向待核。 已收录 4 位学者，个人主页 0、CV 0、指标 0。 已查 Geometry and Mathematical Physics 小组及最新科研门户。旧院系简介的职务与当前科研门户不同，荣誉和研究岗单列。 2026-11-29 具名任职核实 Constantin 的 Birmingham 物理数学副教授，Oxford 留学院现任。",
+      "coverageNote": "已解析 2/7 个登记来源，0 条任职或方向待核。 已收录 11 位学者，个人主页 1、CV 0、指标 0。 获取可访问的数学系 81 人、物理天文 79 人、计算机 94 人完整公开学术名册。数学全表与几何及数学物理、代数小组对照，补 Calabi–Yau、孤立磁单极子、稳定性条件、辛几何及曲率流等。Sfondrini 已从 Padova 休假并任 Birmingham 正教授。2026-11-29 具名资料确认 Constantin 在 Birmingham 与 Oxford 同时任职。物理、计算机及相关工程名册已取得，待逐项复核具体研究和任职。",
       "rosterLinks": [
         [
           "Geometry and Mathematical Physics",
@@ -10162,12 +10162,24 @@
           "https://www.birmingham.ac.uk/research/centres-institutes/research-in-mathematics/geometry-and-mathematical-physics-research-group/staff"
         ],
         [
+          "School of Computer Science · Academic staff",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/computer-science/people/academic"
+        ],
+        [
           "Our staff and students - University of Birmingham",
           "https://www.birmingham.ac.uk/research/centres-institutes/research-in-mathematics/algebra/members"
         ],
         [
+          "School of Mathematics · Academic staff",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/mathematics/people/academic"
+        ],
+        [
           "数学系或所属学院人员入口",
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/mathematics/people/academic"
+        ],
+        [
+          "School of Physics and Astronomy · Academic staff",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/physics-and-astronomy/staff/academic-staff"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -16336,6 +16348,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandro-sfondrini",
+      "name": "Alessandro Sfondrini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Professor of Mathematical Physics",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/sfondrini-alessandro",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://research.birmingham.ac.uk/en/persons/4152efa7-7145-4673-9f61-42fcf50a96e6/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of anti-de Sitter and curved string backgrounds, and integrable deformations of geometric sigma models",
+          "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.98.021902"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrei-constantin",
       "name": "Andrei Constantin",
       "aliases": [],
@@ -16370,6 +16421,45 @@
         {
           "text": "Algebraic geometry and complex geometry of Calabi–Yau manifolds, birational geometry, effective cones and line bundle cohomology",
           "url": "https://research.birmingham.ac.uk/en/publications/cohomology-chambers-on-complex-surfaces-and-elliptically-fibered-/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "christian-offen",
+      "name": "Christian Offen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/offen-christian",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic and Poisson geometry, Lagrangian intersections and geometry-preserving integration",
+          "url": "https://arxiv.org/abs/1811.10165"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -16412,6 +16502,85 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fabrizio-del-monte",
+      "name": "Fabrizio Del Monte",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/del-monte-fabrizio",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/fdelmonte/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://research.birmingham.ac.uk/en/persons/bbdca9fa-4c12-4544-951e-2ebecba94e82/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and differential geometry of Bridgeland stability, Donaldson–Thomas invariants, elliptic curves and symplectic structures on monodromy spaces",
+          "url": "https://doi.org/10.1088/1751-8121/acdc6c"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lakshya-bhardwaj",
+      "name": "Lakshya Bhardwaj",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/bhardwaj-lakshya",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://research.birmingham.ac.uk/en/persons/caa3f199-6f5a-498d-b96d-73144e4ef6e2/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Calabi–Yau threefolds, flop transitions and crepant geometry for supersymmetric field theories",
+          "url": "https://arxiv.org/abs/1811.10616"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -16490,6 +16659,125 @@
         {
           "text": "Complex geometry and differential geometry of isomonodromic deformations on tori, monodromy and symplectic structures",
           "url": "https://research.birmingham.ac.uk/en/publications/monodromy-dependence-and-symplectic-geometry-of-isomonodromic-tau/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "simon-goodwin",
+      "name": "Simon Goodwin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Professor of Pure Mathematics",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/goodwin-simon",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of commuting varieties, nilpotent orbits and algebraic group actions",
+          "url": "https://arxiv.org/abs/1606.02262"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "susana-gutierrez",
+      "name": "Susana Gutierrez",
+      "aliases": [
+        "Susana Gutiérrez"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Senior Lecturer",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/gutierrez-susana",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of curvature-driven and Schrödinger flows, sphere-valued maps and geometric PDEs",
+          "url": "https://arxiv.org/abs/1409.2340"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "t-daniel-brennan",
+      "name": "T Daniel Brennan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor of Mathematics",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/maths/dr-daniel-brennan",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gauge-theoretic monopole moduli spaces, singular monopoles and Dirac zero modes",
+          "url": "https://arxiv.org/abs/1806.00024"
         }
       ],
       "checkedAt": "2026-11-29",
