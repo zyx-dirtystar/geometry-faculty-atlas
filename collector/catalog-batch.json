@@ -7267,7 +7267,7 @@
     {
       "id": "cityuhk",
       "coverage": "sample",
-      "coverageNote": "已解析 1/9 个登记来源，29 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 0。 已查数学系、刘璧如数学科学中心、CityUHK Scholars 和 Personal Staff Profile。已确认旧微分几何档案为 Former；现任及联合名单仍需复核。",
+      "coverageNote": "已解析 1/10 个登记来源，0 条任职或方向待核。 已收录 5 位学者，个人主页 4、CV 5、指标 0。 数学系现任 36 人（研究教职 30、教学 2、荣休 3、名誉 1）逐人核清，结合 2027 博导手册与具名学者档案核对。刘璧如数学科学中心正式成员页 20 人对现任名册复核。现已确认微分几何、黎曼谱逆问题及运算代数几何方向。物理、计算机、数据科学及工程相关院系和 HKIAS 现任与交叉聘任待清。",
       "rosterLinks": [
         [
           "CityUHK Scholars · Cristinel Mardare（历史任职）",
@@ -7290,6 +7290,10 @@
           "https://www.cityu.edu.hk/rcms/research.htm"
         ],
         [
+          "Liu Bie Ju Centre for Mathematical Sciences · Members",
+          "https://www.cityu.edu.hk/rcms/member.htm"
+        ],
+        [
           "Faculty Members",
           "https://www.cityu.edu.hk/ma/about-us/ma-academic-faculty"
         ],
@@ -7306,7 +7310,7 @@
           "https://www.cityu.edu.hk/en/ma/about-us/ma-academic-faculty"
         ]
       ],
-      "checkedAt": "2026-11-24"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "auckland",
@@ -22034,7 +22038,7 @@
           "title": "Assistant Professor",
           "url": "https://scholars.cityu.edu.hk/en/persons/fusjiang/",
           "type": "primary",
-          "checkedAt": "2026-11-25"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
@@ -22074,10 +22078,216 @@
       "directoryEvidence": [
         {
           "text": "Computational algebraic geometry of semialgebraic sets, Whitney extension theory, convex geometry and optimal transport",
+          "url": "https://www.cityu.edu.hk/ma/about-us/ma-academic-faculty"
+        },
+        {
+          "text": "Computational algebraic geometry of semialgebraic sets, Whitney extension theory, convex geometry and optimal transport",
           "url": "https://scholars.cityu.edu.hk/en/persons/fusjiang/"
         }
       ],
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hongyu-liu",
+      "name": "Hongyu Liu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cityuhk",
+          "department": "Department of Mathematics",
+          "title": "Chair Professor",
+          "url": "https://scholars.cityu.edu.hk/en/persons/hongyliu/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.cityu.edu.hk/hongyliu/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.cityu.edu.hk/stfprofile/hyliu_FIL_13_4zs7w4n7.PDF",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://personal.cityu.edu.hk/hongyliu/Publication.html",
+      "publicationCounts": [
+        {
+          "value": 234,
+          "scope": "CityUHK Scholars 明示 RGC 21 同行评议期刊文章数量，含校方已列为录用的条目",
+          "url": "https://scholars.cityu.edu.hk/en/persons/hongyliu/",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Determining Schrodinger Potentials on Riemannian Manifolds",
+          "url": "https://arxiv.org/abs/2609.18711"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, spectral geometry and geometric inverse problems on Riemannian manifolds",
+          "url": "https://scholars.cityu.edu.hk/en/persons/hongyliu/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "moritz-andreas-reintjes",
+      "name": "Moritz Andreas Reintjes",
+      "aliases": [
+        "Moritz Reintjes"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "cityuhk",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://scholars.cityu.edu.hk/en/persons/areintje/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/cv/41b4e3a8-a318-408b-815e-a48ca52a6422?locale=en_GB",
+      "cvType": "公开履历（CityUHK Scholars）",
+      "cvStatus": null,
+      "publicationsUrl": "https://scholars.cityu.edu.hk/en/persons/areintje/publications/",
+      "publicationCounts": [
+        {
+          "value": 25,
+          "scope": "CityUHK Scholars 明示 RGC 21 同行评议期刊文章数量，含校方已列为录用的条目",
+          "url": "https://scholars.cityu.edu.hk/en/persons/areintje/",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the Optimal Regularity Implied by the Assumptions of Geometry I: Connections on Tangent Bundles",
+          "url": "https://arxiv.org/abs/1912.12997"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, singular affine and Lorentzian connections, optimal regularity and Uhlenbeck compactness",
+          "url": "https://www.cityu.edu.hk/stfprofile/areintje.htm"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yuchen-he",
+      "name": "Yuchen He",
+      "aliases": [
+        "Roy Yuchen He",
+        "Roy Y. C. He"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "cityuhk",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.cityu.edu.hk/stfprofile/royhe.htm",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://roy-yuchenhe.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://roy-yuchenhe.github.io/cv/",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://roy-yuchenhe.github.io/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Curvature Regularized Surface Reconstruction from Point Clouds",
+          "url": "https://doi.org/10.1137/20M1314525"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, variational analysis of surface curvature, geometry processing and shape reconstruction",
+          "url": "https://doi.org/10.1137/20M1314525"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "zongyuan-li",
+      "name": "Zongyuan Li",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cityuhk",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.cityu.edu.hk/stfprofile/zongyuanli.htm",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://zongyuan-li.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://zongyuan-li.github.io/assets/CV.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://zongyuan-li.github.io/PApapers/",
+      "publicationCounts": [
+        {
+          "value": 14,
+          "scope": "CityUHK Scholars 明示 RGC 21 同行评议期刊文章数量，含校方已列为录用的条目",
+          "url": "https://scholars.cityu.edu.hk/en/persons/zongyuli/",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the fully nonlinear Yamabe problem with constant boundary mean curvature. I",
+          "url": "https://arxiv.org/abs/2410.09683"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, conformal geometry, scalar and boundary mean curvature, and fully nonlinear Yamabe equations",
+          "url": "https://scholars.cityu.edu.hk/en/projects/on-fully-nonlinear-yamabe-problems-existence-compactness-and-sing/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
