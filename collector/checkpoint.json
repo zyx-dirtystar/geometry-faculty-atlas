@@ -3602,6 +3602,16 @@
       "note": "从官网 Academic Staff 在页面显示的公开目录取 134 个姓名及所属主题。页面使用 https://www.uwp.is.ed.ac.uk/edweb2-proxies/maths-staff/get_staff_list.php?cat=4 显示。名单混有短期研究和教学人员，职级采用校方具名科研档或具名聘任公告。"
     },
     {
+      "id": "edinburgh-analysis-b91",
+      "school": "edinburgh",
+      "url": "https://blogs.ed.ac.uk/analysis/people/",
+      "label": "School of Mathematics · Analysis Group People",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "与完整 Academic Staff 的主题和数学物理组交叉；逐名核对几何分析、时空几何、调和分析及相关教职。"
+    },
+    {
       "id": "edinburgh-faculty",
       "school": "edinburgh",
       "url": "https://maths.ed.ac.uk/people/academic-staff",
@@ -3610,6 +3620,16 @@
       "count": 0,
       "checked_at": "2026-11-23",
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
+    },
+    {
+      "id": "edinburgh-flora-b91",
+      "school": "edinburgh",
+      "url": "https://maths.ed.ac.uk/about-us/flora-philip-fellowship",
+      "label": "School of Mathematics · Flora Philip Fellowship",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "从校方计划和具名当期名单确认该项目为四年博士后。"
     },
     {
       "id": "edinburgh-higgs-b89",
@@ -3650,6 +3670,16 @@
       "count": 0,
       "checked_at": "2026-11-29",
       "note": "Maths 研究人员的 Maxwell 联聘优先确认校方所属。新版人员分页通过公开索引可按条核查，直接读取 1 至 6 页返回 404，旧具名页如 Pieter Blue 可用，需继续与 Heriot-Watt 任职分别核对。"
+    },
+    {
+      "id": "edinburgh-maxwell-uoe-b91",
+      "school": "edinburgh",
+      "url": "https://www.maxwell.ac.uk/all-people/uoe-staff/",
+      "label": "Maxwell Institute · University of Edinburgh Academic Staff",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "公开索引核对 Maxwell 该分校页面与院校别人员标签，并用两校具名聘任页区分 Edinburgh 教职与 Heriot-Watt 成员。"
     },
     {
       "id": "edinburgh-pure-b88",
@@ -21962,6 +21992,16 @@
       "note": "校属可读页为应用代数组。核对组长、3 位高级组员和 6 位博士生，另有行政和 Alumni 分栏。"
     },
     {
+      "id": "uzh-appointments-b91",
+      "school": "zurich",
+      "url": "https://mnf.uzh.ch/de/fakultaet/news/neu-an-der-fakultaet.html",
+      "label": "Faculty of Science · New appointments",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "2026 校方现任公告确认 Christoph Kehle 的 außerordentlicher Professor，联合数学培养名册未完全覆盖新聘。"
+    },
+    {
       "id": "uzh-burrin-current26",
       "school": "zurich",
       "url": "https://user.math.uzh.ch/burrin/",
@@ -21970,6 +22010,16 @@
       "count": 1,
       "checked_at": "2026-11-25",
       "note": "校属个人主页与组页可读。本人列 UZH 现任 Assistant Professor，研究为数论与动力的几何交叉。"
+    },
+    {
+      "id": "uzh-dm3l-b91",
+      "school": "zurich",
+      "url": "https://dm3l.uzh.ch/about-us/members",
+      "label": "UZH · Department of Mathematical Modeling and Machine Learning",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "校方将 DM3L 和数学所正式并列为两个部门，校属具名结果仍需对照 Professors 和 Affiliated 栏。"
     },
     {
       "id": "uzh-guests-current31",
@@ -22030,6 +22080,16 @@
       "count": 1,
       "checked_at": "2026-11-25",
       "note": "交叉核对 NCCR SwissMAP 任职、单位及几何方向。全网络包含不同机构，归属看具名校职。"
+    },
+    {
+      "id": "uzh-zgsm-b91",
+      "school": "zurich",
+      "url": "https://www.zgsm.ch/faculty",
+      "label": "Zurich Graduate School in Mathematics · UZH Faculty subset",
+      "status": "reference",
+      "count": 17,
+      "checked_at": "2026-11-29",
+      "note": "已按联合培养 Graduate Faculty 表的 UZH 标签提取 17 人，区分 ETHZ 与 UZH。对新聘和未列的独立研究岗位还需核学院公告及具名任职。"
     },
     {
       "id": "vienna-academic-staff-b47",
