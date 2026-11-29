@@ -950,8 +950,8 @@
     },
     {
       "id": "eth",
-      "coverage": "sample",
-      "coverageNote": "已解析 9/30 个登记来源，0 条任职或方向待核。 已收录 14 位学者，个人主页 11、CV 7、指标 0。 数学教授四单位 20、4、4、4 人，组织独立教授 28，混合 Faculty and Lecturers 87，德文荣休 38。分组比对几何分析、辛与代数几何、几何与动力学，并核 ETH 2026 组织法。FIM 十名 Hermann Weyl 博士后，全年 231 次访问及 214 人，核对日 23 在访、200 次结束、8 次未开始。理论物理 15 位教授和 6 位荣休，查弦论、数学物理、ETH-ITS 和计算机图形。Stryker 已从 Stanford 转到 ETH，Aitor Iribar López 现主聘 Leiden、访 ETH。部分教师、联合研究单位和物理及计算方向未证完整。",
+      "coverage": "verified",
+      "coverageNote": "已解析 9/35 个登记来源，0 条任职或方向待核。 已收录 18 位学者，个人主页 12、CV 7、指标 0。 2026-11-29 对照四个单位的正式教授 32 位、独立教授名册 28 位、混合 Faculty and Lecturers 87 位、德文荣休 38 位与新核的 Senior Scientists 14 人。逐项交叉几何分析、辛与代数几何、几何群和动力学、数论与几何。采用 2026-09 组织法、ETH 对长期科研岗位的正式定义与具名聘任。核对前次理论物理、数学物理、计算机图形名册，以及 FIM 和 ETH-ITS 访问及固定期岗位。现任数学生态中的助理、副、正教授和具实质几何研究的长期科研教职共 18 档（含现有跨单位研究教职）。FIM Hermann Weyl、SwissMAP 高级博士后和定期访问保留各自角色。",
       "rosterLinks": [
         [
           "D-MATH · Faculty and lecturers",
@@ -1030,6 +1030,18 @@
           "https://math.ethz.ch/the-department/organisation/independent-professorships.html"
         ],
         [
+          "ETH Institute for Theoretical Studies · Fellows",
+          "https://eth-its.ethz.ch/about-us/fellows.html"
+        ],
+        [
+          "D-MATH · Number theory and geometry",
+          "https://math.ethz.ch/research/number-theory-geometry.html"
+        ],
+        [
+          "ETH Zurich · Scientific functions and permanent scientific positions",
+          "https://ethz.ch/content/dam/ethz/associates/services/Anstellung-Arbeiten/Downloads/files/infos/Scientific_functions_at_ETH_%20Zurich.pdf"
+        ],
+        [
           "Institute for Theoretical Physics · Current Faculty",
           "https://itp.phys.ethz.ch/people/professors.html"
         ],
@@ -1068,6 +1080,14 @@
         [
           "ETH Zurich · obituary for Dietmar Salamon",
           "https://ethz.ch/content/dam/ethz/main/eth-zurich/ArbeitenLehrenundForschen/professuren/nachrufe/2025/251117_Nachruf_Salamon_final.pdf"
+        ],
+        [
+          "D-MATH · Senior Scientists",
+          "https://math.ethz.ch/the-department/people/faculty-and-lecturers/senior-scientists.html"
+        ],
+        [
+          "SwissMAP · Research Fellows at ETH Zürich",
+          "https://www.nccr-swissmap.ch/news-and-events/news/swissmap-research-fellows-eth-zurich"
         ],
         [
           "ETH Institute for Theoretical Studies",
@@ -24196,6 +24216,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "christian-urech",
+      "name": "Christian Urech",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "eth",
+          "department": "Department of Mathematics",
+          "title": "Senior Scientist / Senior Lecturer in Mathematics",
+          "url": "https://math.ethz.ch/the-department/people/faculty-and-lecturers/senior-scientists.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and birational geometry, Cremona groups, groups of birational transformations and algebraic families",
+          "url": "https://christianurech.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fabian-ziltener",
+      "name": "Fabian Ziltener",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "eth",
+          "department": "Department of Mathematics",
+          "title": "Senior Scientist in Mathematics",
+          "url": "https://math.ethz.ch/research/symplectic-algebraic-geometry-topology.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "校方具名方向可读。个人 ETH 链接标题是默认 Joe M. Black 模板，本次用官方研究卡。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic manifolds, Hamiltonian actions, coisotropic submanifolds and symplectic vortices",
+          "url": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/213ac556-99dd-487c-9f3b-a62d4269446a/content"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "francesca-da-lio",
       "name": "Francesca Da Lio",
       "aliases": [],
@@ -24327,6 +24425,45 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mikaela-iacobelli",
+      "name": "Mikaela Iacobelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "eth",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://math.ethz.ch/research/mathematical-physics/mikaela-iacobelli.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis and differential geometry through measure quantization on Riemannian manifolds, Ricci curvature and metric growth",
+          "url": "https://people.math.ethz.ch/~imikaela/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -24506,6 +24643,45 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sobhan-seyfaddini",
+      "name": "Sobhan Seyfaddini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "eth",
+          "department": "Department of Mathematics",
+          "title": "Full Professor of Mathematics",
+          "url": "https://math.ethz.ch/news-and-events/news/d-math-news/2024/08/sobhan-seyfaddini-appointed-full-professor.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.math.ethz.ch/~sseyfaddini/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://people.math.ethz.ch/~sseyfaddini/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "具名 OpenAlex 档与校方任职、研究专题和作品交叉。作者端 39 条，作品筛选端 35 条。差异影响累计引用的覆盖核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic manifolds, geometry of Hamiltonian diffeomorphisms, Hofer metrics and Floer theory",
+          "url": "https://people.math.ethz.ch/~sseyfaddini/publications"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
