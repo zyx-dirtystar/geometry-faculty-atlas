@@ -9887,7 +9887,7 @@
     {
       "id": "heriot-watt",
       "coverage": "sample",
-      "coverageNote": "已解析 1/8 个登记来源，13 条任职或方向待核。 已收录 4 位学者，个人主页 3、CV 1、指标 3。 已核录科研门户数学可读索引的部分人员与职级，交叉检查数学物理组、Tait Institute 和个人档案。联合 Maxwell Institute 与其他分页待综合对账。",
+      "coverageNote": "已解析 2/10 个登记来源，18 条任职或方向待核。 已收录 8 位学者，个人主页 4、CV 1、指标 3。 沿用已有科研门户数学索引，再核 Structure and Symmetry 17 卡、Analysis and Probability 15 卡、Applied and Computational Mathematics 14 卡，以及 AGT、Mathematical Physics、AGQ 联合导师与博士生和 Tait 旧名册。以当期任职档区别联合组、导师与教授，校际正式联聘保留单一学者 ID。校方科研门户数学直连和前三个分页均返回 403，英国 staff 动态入口只返回页壳，还须核对可见索引缺页、荣休与访问名单、Dubai 和 Malaysia 人员及校际研究中心的完整当期覆盖。",
       "rosterLinks": [
         [
           "Edinburgh Mathematical Physics Group · Staff",
@@ -9910,6 +9910,14 @@
           "https://www.tait.ac.uk/Members.html"
         ],
         [
+          "Analysis and Probability · Current group members",
+          "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/analysis-pdes"
+        ],
+        [
+          "Applied and Computational Mathematics · Current group members",
+          "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/applied-and-computational-mathematics"
+        ],
+        [
           "Mathematics",
           "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/departments/mathematics"
         ],
@@ -9922,7 +9930,7 @@
           "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry"
         ]
       ],
-      "checkedAt": "2026-11-24"
+      "checkedAt": "2026-11-29"
     },
     {
       "id": "isi",
@@ -23884,6 +23892,14 @@
           "url": "https://www.research.ed.ac.uk/en/persons/minhyong-kim/",
           "type": "primary",
           "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "heriot-watt",
+          "title": "Professor of Mathematics",
+          "department": "Department of Mathematics",
+          "url": "https://researchportal.hw.ac.uk/en/persons/minhyong-kim/",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
         }
       ],
       "fields": [
@@ -31792,6 +31808,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandro-sisto",
+      "name": "Alessandro Sisto",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "heriot-watt",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/alessandro-sisto",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic three-manifolds, negatively curved metrics and geodesic length, and geometric group theory",
+          "url": "https://doi.org/10.1112/S0010437X24007565"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "christian-saemann",
       "name": "Christian Saemann",
       "aliases": [
@@ -31804,7 +31859,7 @@
           "title": "Professor",
           "url": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/christian-saemann",
           "type": "primary",
-          "checkedAt": "2026-11-24"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
@@ -31887,7 +31942,7 @@
           "url": "https://researchportal.hw.ac.uk/en/persons/christian-saemann/"
         }
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -31901,7 +31956,7 @@
           "title": "Professor",
           "url": "https://researchportal.hw.ac.uk/en/persons/lotte-hollands/",
           "type": "primary",
-          "checkedAt": "2026-11-24"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
@@ -31975,7 +32030,89 @@
           "url": "https://researchportal.hw.ac.uk/en/persons/lotte-hollands/"
         }
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lyonell-boulton",
+      "name": "Lyonell Boulton",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "heriot-watt",
+          "department": "Department of Mathematics",
+          "title": "Professor of Mathematics",
+          "url": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/lyonell-boulton",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential and spectral geometry of Riemannian manifolds, gravitational instantons, metric deformations and Laplace operators",
+          "url": "https://doi.org/10.1088/1751-8121/ac6996"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "richard-szabo",
+      "name": "Richard Szabo",
+      "aliases": [
+        "Richard J. Szabo",
+        "Richard Joseph Szabo"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "heriot-watt",
+          "department": "Department of Mathematics",
+          "title": "Professor of Mathematics and Associate Executive Dean (Research and Impact)",
+          "url": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/richard-joseph-szabo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and enumerative geometry of toric Calabi–Yau four-orbifolds, Donaldson–Thomas theory, framed sheaf moduli and differential geometry of gauge fields",
+          "url": "https://arxiv.org/abs/2301.13069"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {

@@ -6512,6 +6512,26 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "heriot-watt-analysis-b97",
+      "school": "heriot-watt",
+      "url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/analysis-pdes",
+      "label": "Analysis and Probability · Current group members",
+      "status": "reference",
+      "count": 15,
+      "checked_at": "2026-11-29",
+      "note": "读取网站具名研究卡，含谱几何、分析和优化方向；与具名任职档交叉。"
+    },
+    {
+      "id": "heriot-watt-applied-b97",
+      "school": "heriot-watt",
+      "url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/applied-and-computational-mathematics",
+      "label": "Applied and Computational Mathematics · Current group members",
+      "status": "reference",
+      "count": 14,
+      "checked_at": "2026-11-29",
+      "note": "读取网站当前具名研究卡，包括计算数学、应用分析和数学建模。"
+    },
+    {
       "id": "heriot-watt-full-audit-source",
       "school": "heriot-watt",
       "url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/departments/mathematics",
@@ -6536,10 +6556,10 @@
       "school": "heriot-watt",
       "url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
       "label": "Structure and symmetry research group",
-      "status": "needs_adapter",
-      "count": 0,
-      "checked_at": "2026-11-24",
-      "note": "已保存网页，目录为动态列表或结构尚未对账。"
+      "status": "parsed",
+      "count": 17,
+      "checked_at": "2026-11-29",
+      "note": "读取学校公开网页带出的整个具名卡片集合，并同该页所链 AGT 和 Mathematical Physics 两个子组核对。"
     },
     {
       "id": "hit-associate",
@@ -157031,6 +157051,278 @@
         "source_kind": "department",
         "source_url": "https://researchportal.hw.ac.uk/en/organisations/mathematics/persons/",
         "checked_at": "2026-11-24"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "alessandrosisto",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Alessandro Sisto",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/alessandro-sisto",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "alexandremartin",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Alexandre Martin",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/alexandre-martin",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "anastasiadoikou",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Anastasia Doikou",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/anastasia-doikou",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "anatolykonechny",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Anatoly Konechny",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/anatoly-konechny",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "christiansaemann",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Christian Saemann",
+        "title": "Associate Executive Dean - Education & Student Life",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/christian-saemann",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "desmondjohnston",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Desmond Johnston",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/desmond-alexander-johnston",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "lauraciobanuradomirovic",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Laura Ciobanu Radomirovic",
+        "title": "Co-Director of the Maxwell Institute for Mathematical Sciences",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/laura-ciobanu-radomirovic",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "lottehollands",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Lotte Hollands",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/lotte-hollands",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "marklawson",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Mark Lawson",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/mark-lawson",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "matthewcordes",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Matthew Cordes",
+        "title": "Assistant Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/matthew-cordes",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "matthewwalters",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Matthew Walters",
+        "title": "Research Fellow",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/matthew-walters",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "muradalim",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Murad Alim",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/murad-alim",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "panagiotamariaadamopoulou",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Panagiota-Maria Adamopoulou",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/panagiota-maria-adamopoulou",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "richarddavison",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Richard Davison",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/richard-davison",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "richardszabo",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Richard Szabo",
+        "title": "Associate Executive Dean - Research and Impact",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/richard-joseph-szabo",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "robertweston",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Robert Weston",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/robert-andrew-weston",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heriot-watt-structure-symmetry",
+      "person_key": "saralombardo",
+      "school": "heriot-watt",
+      "record": {
+        "name": "Sara Lombardo",
+        "title": "Executive Dean of the School of Mathematical & Computer Sciences",
+        "research": "",
+        "profile": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/sara-lombardo",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.hw.ac.uk/about/our-schools/mathematical-and-computer-sciences/research/mathematical-sciences/structure-and-symmetry",
+        "checked_at": "2026-11-29"
       }
     },
     {
