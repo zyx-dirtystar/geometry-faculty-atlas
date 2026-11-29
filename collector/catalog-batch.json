@@ -2719,7 +2719,7 @@
     {
       "id": "weizmann",
       "coverage": "sample",
-      "coverageNote": "已解析 1/10 个登记来源，1 条任职或方向待核。 已收录 13 位学者，个人主页 12、CV 5、指标 0。 2026-11-29 核对数学与计算机学院 65 张教师卡、3 位科研职员、27 位博士后、5 位访问学者及具名研究兴趣表；粒子与天体物理 31 位 Faculty、9 位科研职员和 25 位博士后逐组登记。补入辛几何、Gromov–Witten 不变量、实代数几何、Ricci 几何、时空度量研究者，核对物理荣休目录确认 Doron Gepner 的 Calabi–Yau 研究为历史任职，澄清粗几何与 Banach 空间等相邻词。Boaz Klartag 两校目前公开任职合并为同一个学者 ID。Tsachik Gelander 校内目录与 2022 年起 Northwestern 主聘的职位范围待确认。物理学院其他理论组及科研职级、部分资深人员的独立荣休标记仍需核查，保留校级待核。",
+      "coverageNote": "已解析 1/14 个登记来源，1 条任职或方向待核。 已收录 17 位学者，个人主页 16、CV 5、指标 0。 2026-11-29 核对数学与计算机学院 65 张教师卡、3 位科研职员、27 位博士后、5 位访问学者及具名研究兴趣表；粒子与天体物理 31 位 Faculty、9 位科研职员和 25 位博士后逐组登记。补入辛几何、Gromov–Witten 不变量、实代数几何、Ricci 几何、时空度量研究者，核对物理荣休目录确认 Doron Gepner 的 Calabi–Yau 研究为历史任职，澄清粗几何与 Banach 空间等相邻词。Boaz Klartag 两校目前公开任职合并为同一个学者 ID。Tsachik Gelander 校内目录与 2022 年起 Northwestern 主聘的职位范围待确认。物理学院其他理论组及科研职级、部分资深人员的独立荣休标记仍需核查，保留校级待核。 补核学院 50 张现任、25 荣休、28 Staff Scientist 分栏和复杂系统、凝聚态与 MQI 的具名研究。补入曲率材料、形状度量、共形光学和量子几何。确认 Tamar Flash 荣休及 Binghai Yan 2025 起转宾州州立大学，移任任职属地按两校写入。Tsachik Gelander 在本校当前一般 Faculty 列名的具体现聘状态仍与另一校现职的时间线待核。",
       "rosterLinks": [
         [
           "Mathematics and Computer Science · faculty",
@@ -2746,8 +2746,24 @@
           "https://www.weizmann.ac.il/particle/people"
         ],
         [
+          "Physics · faculty emeriti",
+          "https://www.weizmann.ac.il/physics/people/faculty/emeriti"
+        ],
+        [
+          "Physics · faculty",
+          "https://www.weizmann.ac.il/physics/people"
+        ],
+        [
+          "Physics · staff scientists",
+          "https://www.weizmann.ac.il/physics/people/staff-scientists"
+        ],
+        [
           "Mathematics and Computer Science · postdoctoral fellows",
           "https://www.weizmann.ac.il/math/people"
+        ],
+        [
+          "Quantum Institute · departments and theory leads",
+          "https://www.weizmann.ac.il/mqi/people"
         ],
         [
           "Faculty of Mathematics and Computer Science · Mathematics research",
@@ -3343,7 +3359,7 @@
     {
       "id": "penn-state",
       "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，26 条任职或方向待核。 已收录 6 位学者，个人主页 1、CV 0、指标 1。",
+      "coverageNote": "已解析 1/2 个登记来源，26 条任职或方向待核。 已收录 7 位学者，个人主页 1、CV 1、指标 1。  2026-11-29 在核对教员跨校转任时从物理具名表补入 Binghai Yan，2025 起现任正教授，数学及其他跨院名册仍待核全。",
       "rosterLinks": [
         [
           "University Park 数学系",
@@ -57210,6 +57226,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "binghai-yan",
+      "name": "Binghai Yan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Physics",
+          "title": "Professor of Physics",
+          "url": "https://science.psu.edu/physics/people/bxy5132",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.weizmann.ac.il/condmat/Yan/sites/condmat.Yan/files/myCV_0.pdf",
+      "cvType": "本人旧校学术站公开 PDF CV（旧版本）",
+      "cvStatus": null,
+      "publicationsUrl": "https://pure.psu.edu/en/persons/binghai-yan/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对本校具名教研人员目录和本人研究／论文。可见来源暂无可直接采用且身份与口径已验证的作者总数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Bloch states and Berry curvature, quantum metric and geometric transport in quantum materials",
+          "url": "https://doi.org/10.1103/PhysRevLett.132.026301"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "jack-huizenga",
       "name": "Jack Huizenga",
       "aliases": [],
@@ -94257,6 +94312,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "efi-efrati",
+      "name": "Efi Efrati",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Physics of Complex Systems",
+          "title": "Professor",
+          "url": "https://www.weizmann.ac.il/pages/people/48678",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.weizmann.ac.il/complex/efrati/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.weizmann.ac.il/complex/efrati/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对本校具名教研人员目录和本人研究／论文。可见来源暂无可直接采用且身份与口径已验证的作者总数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of metrics, geodesics, and Gaussian curvature in incompatible materials and growing surfaces",
+          "url": "https://arxiv.org/abs/0810.2411"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "gal-binyamini",
       "name": "Gal Binyamini",
       "aliases": [],
@@ -94290,6 +94384,84 @@
         {
           "text": "Arithmetic algebraic geometry of algebraic foliations, Diophantine point-counting and differential equations on algebraic varieties",
           "url": "https://weizmann.elsevierpure.com/ws/portalfiles/portal/125095426/gb_ForumMathPi_PointCountingforFoliations_PV2022.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gal-shavit",
+      "name": "Gal Shavit",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Condensed Matter Physics",
+          "title": "Academic Faculty",
+          "url": "https://weizmann.elsevierpure.com/en/persons/gal-shavit/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.weizmann.ac.il/condmat/shavit/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对本校具名教研人员目录和本人研究／论文。可见来源暂无可直接采用且身份与口径已验证的作者总数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Bloch wavefunctions, Berry curvature and the quantum metric in many-body effects",
+          "url": "https://arxiv.org/abs/2411.05071"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hillel-aharoni",
+      "name": "Hillel Aharoni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Physics of Complex Systems",
+          "title": "Academic Faculty",
+          "url": "https://www.weizmann.ac.il/physics/dr-hillel-aharoni",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.weizmann.ac.il/complex/Aharoni/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.weizmann.ac.il/complex/Aharoni/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对本校具名教研人员目录和本人研究／论文。可见来源暂无可直接采用且身份与口径已验证的作者总数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of intrinsic metrics and Gaussian curvature of surfaces, inverse geometric design and non-Euclidean elasticity",
+          "url": "https://www.weizmann.ac.il/complex/Aharoni/research-activities"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -94526,6 +94698,46 @@
         {
           "text": "Differential geometry of symplectic and contact manifolds, Floer theory, Lagrangians and spectral invariants",
           "url": "https://arxiv.org/abs/2005.11096"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ulf-leonhardt",
+      "name": "Ulf Leonhardt",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Physics of Complex Systems",
+          "title": "Professor",
+          "url": "https://www.weizmann.ac.il/pages/people/45687",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ulfleonhardt.weizmann.ac.il/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对本校具名教研人员目录和本人研究／论文。可见来源暂无可直接采用且身份与口径已验证的作者总数。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and complex geometry of conformal maps, effective spacetime metrics and transformation optics",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16728596/"
         }
       ],
       "checkedAt": "2026-11-29",
