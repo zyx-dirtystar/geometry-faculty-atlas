@@ -4139,7 +4139,7 @@
     {
       "id": "turin",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，20 条任职或方向待核。 已收录 14 位学者，个人主页 8、CV 6、指标 0。 2026-11-30 接续原代数几何方向和个人记录。获意大利 MUR (ateneo 31) 现任 2341 位，其中数学 77，与本校 UNIFIND 121 条中的正式岗位逐一吻合。本批核对几何正式分类及 Hilbert 概形，沿用 Novelli 和 Radeschi 的既有 ID。旧 AG 人员及几何分析／数学物理拟收仍逐人解决，其他院系未完成。Campusnet 主名册在部分入口超时，已采用可读校级名册和具名人员档。只附可快速见到且标明范围的指标。",
+      "coverageNote": "已解析 1/5 个登记来源，11 条任职或方向待核。 已收录 25 位学者，个人主页 13、CV 7、指标 0。 2026-11-30 接续原代数几何方向和个人记录。获意大利 MUR (ateneo 31) 现任 2341 位，其中数学 77，与本校 UNIFIND 121 条中的正式岗位逐一吻合。本批核对几何正式分类及 Hilbert 概形，沿用 Novelli 和 Radeschi 的既有 ID。旧 AG 人员及几何分析／数学物理拟收仍逐人解决，其他院系未完成。Campusnet 主名册在部分入口超时，已采用可读校级名册和具名人员档。只附可快速见到且标明范围的指标。 追加几何分析、数学物理和算术几何的曲率、纤维丛、极小图、Poisson、Sasaki–Einstein、Shimura 曲线和环面子簇研究。和帕多瓦、米兰比可卡、都灵理工、UPO 的具名岗位交叉校验旧组历史成员。剩余旧组和全校其他相关系继续核查。",
       "rosterLinks": [
         [
           "Dipartimento di Matematica Giuseppe Peano · Docenti",
@@ -94039,6 +94039,58 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrea-mori",
+      "name": "Andrea Mori",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Ricercatore",
+          "url": "https://unifind.unito.it/resource/person/3246?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp20039",
+      "publicationCounts": [
+        {
+          "value": 48,
+          "url": "https://unifind.unito.it/resource/person/3246?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A p-adic Maass–Shimura operator on Mumford curves",
+          "year": 2022,
+          "url": "https://link.springer.com/article/10.1007/s40316-022-00193-x"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Shimura and Mumford curves, p-adic arithmetic geometry, modular forms and interpolation",
+          "url": "https://link.springer.com/article/10.1007/s40316-022-00193-x"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-seppi",
       "name": "Andrea Seppi",
       "aliases": [],
@@ -94300,6 +94352,58 @@
       "recordStatus": "directory"
     },
     {
+      "id": "dario-martelli",
+      "name": "Dario Martelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/363892?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.mathphysturin.unito.it/people/martelli",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [
+        {
+          "value": 76,
+          "url": "https://unifind.unito.it/resource/person/363892?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Sasaki-Einstein Manifolds and Volume Minimisation",
+          "url": "https://arxiv.org/abs/hep-th/0603021"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Sasaki–Einstein manifolds and complex geometry of Ricci-flat Kähler cones, toric constructions and volume minimisation",
+          "url": "https://www.mathphysturin.unito.it/people/martelli"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "elena-martinengo",
       "name": "Elena Martinengo",
       "aliases": [],
@@ -94397,6 +94501,152 @@
       "recordStatus": "directory"
     },
     {
+      "id": "francesco-amoroso",
+      "name": "Francesco Amoroso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/3063?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.dipmatematica.unito.it/persone/francesco.amoroso",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Small points on rational subvarieties of tori",
+          "url": "https://doi.org/10.4171/CMH/256"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of algebraic tori and their subvarieties, arithmetic heights and small points",
+          "url": "https://doi.org/10.4171/CMH/256"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giorgio-tortone",
+      "name": "Giorgio Tortone",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Ricercatore a tempo determinato (RTD-B)",
+          "url": "https://unifind.unito.it/resource/person/124472?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/giorgiotortone/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/giorgiotortone/short-cv",
+      "cvType": "本人公开 HTML Short CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://cvgmt.sns.it/person/2680/",
+      "publicationCounts": [
+        {
+          "value": 15,
+          "url": "https://unifind.unito.it/resource/person/124472?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The boundary Harnack principle on optimal domains",
+          "url": "https://arxiv.org/abs/2112.01217"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric measure theory of free boundaries, minimal and optimal domains, and Hausdorff dimension of singular strata",
+          "url": "https://arxiv.org/abs/2112.01217"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "guido-magnano",
+      "name": "Guido Magnano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/3039?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://unifind.unito.it/resource/person/3039",
+      "publicationCounts": [
+        {
+          "value": 46,
+          "url": "https://unifind.unito.it/resource/person/3039?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Poisson-Nijenhuis structures and Sato hierarchy",
+          "url": "https://iris.unito.it/handle/2318/25888"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Poisson and Poisson–Nijenhuis structures, integrable systems and metric geometry in mathematical physics",
+          "url": "https://unifind.unito.it/resource/item/47022?language=en_US"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "karl-christ",
       "name": "Karl Christ",
       "aliases": [],
@@ -94437,6 +94687,45 @@
         {
           "text": "Algebraic geometry, tropical geometry, Brill–Noether theory and degenerations of algebraic curves",
           "url": "https://sites.google.com/view/karlchrist/home"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lorenzo-fatibene",
+      "name": "Lorenzo Fatibene",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/1974?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "本人站证书校验失败，保留校方人物及发表入口。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp15229",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gauge-natural bundles, connections, jets and geometric variational theory of classical fields",
+          "url": "https://link.springer.com/book/10.1007/978-94-017-2384-8"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -94489,6 +94778,57 @@
         {
           "text": "Complex geometry of Hermitian and pluriclosed metrics and differential geometry of symplectic manifolds, Lie groups and geometric flows",
           "url": "https://sites.google.com/site/luigivezzoni"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marcella-palese",
+      "name": "Marcella Palese",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/2531?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/handle/2318/1500068/browse?authority=rp18803&filter_type=authority&filter_value=rp18803&filter_value_display=PALESE%2C+Marcella&order=&rpp=20&sort_by=ASC&type=author",
+      "publicationCounts": [
+        {
+          "value": 87,
+          "url": "https://unifind.unito.it/resource/person/2531?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Geometric integration by parts and Lepage equivalents",
+          "url": "https://iris.unito.it/handle/2318/1761012"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of jet bundles, variational sequences, gauge-natural bundles and geometric variational calculus",
+          "url": "https://iris.unito.it/handle/2318/1761012"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -94592,6 +94932,160 @@
       "recordStatus": "directory"
     },
     {
+      "id": "matteo-luca-ruggiero",
+      "name": "Matteo Luca Ruggiero",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/115069?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.mathphysturin.unito.it/people/ruggiero",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [
+        {
+          "value": 113,
+          "url": "https://unifind.unito.it/resource/person/115069?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Galactic dark matter effects from purely geometrical aspects of general relativity",
+          "year": 2022,
+          "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.106.044061"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian metrics, geometric general relativity and rotating spacetimes",
+          "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.106.044061"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-caldiroli",
+      "name": "Paolo Caldiroli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/2985?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://unifind.unito.it/resource/person/2985",
+      "publicationCounts": [
+        {
+          "value": 57,
+          "url": "https://unifind.unito.it/resource/person/2985?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Planar closed curves with prescribed curvature",
+          "url": "https://www.aimsciences.org/article/doi/10.3934/dcds.2024056?viewType=HTML"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of parametric surfaces and curves with prescribed mean curvature and curvature, and geometric variational analysis",
+          "url": "https://iris.unito.it/handle/2318/27511"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-cermelli",
+      "name": "Paolo Cermelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/2069?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp16284",
+      "publicationCounts": [
+        {
+          "value": 73,
+          "url": "https://unifind.unito.it/resource/person/2069?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Transport relations for surface integrals arising in the formulation of balance laws or evolving fluid interfaces",
+          "url": "https://iris.unito.it/handle/2318/3950"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of evolving curves and surfaces, curvature flows and geometric equations for continuum interfaces",
+          "url": "https://iris.unito.it/handle/2318/3946"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "reto-buzano",
       "name": "Reto Buzano",
       "aliases": [],
@@ -94632,6 +95126,57 @@
         {
           "text": "Differential geometry and geometric analysis, Ricci flow, Ricci solitons and mean curvature flow",
           "url": "https://www.retobuzano.com/research"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "riccardo-tione",
+      "name": "Riccardo Tione",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/159100?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/riccardotioneswebpage",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [
+        {
+          "value": 22,
+          "url": "https://unifind.unito.it/resource/person/159100?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "可读的现任人事和本人或机构发表入口已查；只引用具名且范围明确的现成成果统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Minimal graphs and differential inclusions",
+          "url": "https://arxiv.org/abs/2002.02157"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of minimal graphs and surfaces, anisotropic energies and rectifiability",
+          "url": "https://arxiv.org/abs/2002.02157"
         }
       ],
       "checkedAt": "2026-11-30",
