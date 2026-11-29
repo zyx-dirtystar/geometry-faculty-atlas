@@ -16512,6 +16512,16 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "sapienza-complete-math-directory-b143",
+      "school": "sapienza",
+      "url": "https://www.mat.uniroma1.it/it/personale-dipartimento",
+      "label": "Dipartimento di Matematica · Unified Directory (177 records)",
+      "status": "reference",
+      "count": 177,
+      "checked_at": "2026-11-29",
+      "note": "全部人员 177 条，其中 89 标为正式教学研究人员，88 为博士、研究奖助、合同研究或行政技职。核对 MUR 的拼写异体及新旧职级差异。"
+    },
+    {
       "id": "sapienza-docenti",
       "school": "sapienza",
       "url": "https://www.mat.uniroma1.it/it/elenco-docenti",
@@ -16520,6 +16530,46 @@
       "count": 1,
       "checked_at": "2026-11-23",
       "note": ""
+    },
+    {
+      "id": "sapienza-math-ag-b143",
+      "school": "sapienza",
+      "url": "https://www.mat.uniroma1.it/it/research-group-algebraic-geometry-and-related-areas",
+      "label": "Dipartimento di Matematica · Algebraic Geometry research group",
+      "status": "reference",
+      "count": 9,
+      "checked_at": "2026-11-29",
+      "note": "官方专题组名单与完整数学系在任名册交叉。专题旧头衔有出入时以当前正式教职核对为准。"
+    },
+    {
+      "id": "sapienza-math-calc-b143",
+      "school": "sapienza",
+      "url": "https://www.mat.uniroma1.it/it/research-group-calculus-variations",
+      "label": "Dipartimento di Matematica · Calculus of Variations research group",
+      "status": "reference",
+      "count": 9,
+      "checked_at": "2026-11-29",
+      "note": "官方专题组名单与完整数学系在任名册交叉。专题旧头衔有出入时以当前正式教职核对为准。"
+    },
+    {
+      "id": "sapienza-math-dg-b143",
+      "school": "sapienza",
+      "url": "https://www.mat.uniroma1.it/index.php/it/research-group-differential-geometry-and-related-areas",
+      "label": "Dipartimento di Matematica · Differential Geometry research group",
+      "status": "reference",
+      "count": 7,
+      "checked_at": "2026-11-29",
+      "note": "官方专题组名单与完整数学系在任名册交叉。专题旧头衔有出入时以当前正式教职核对为准。"
+    },
+    {
+      "id": "sapienza-mur-math-b143",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Active Department of Mathematics Faculty (89 records)",
+      "status": "reference",
+      "count": 89,
+      "checked_at": "2026-11-29",
+      "note": "意大利教育部公开 Cerca Università → Docenti → Roma La Sapienza → situazione attuale。大学全学科 3430 返回记录，过滤 Matematica 得 89 正式教职；对照系人员表和 2026-09-01 系务会。"
     },
     {
       "id": "sapienza-people",
@@ -572079,58 +572129,6 @@
     {
       "url": "https://www.mat.ucm.es/arrondo/?lang=es",
       "cache_id": "profile-1280c5456535d50f",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.mat.uniroma1.it/it/elenco-docenti?fnome=Bei&femail=&frole=&pcurrentpage",
-      "cache_id": "profile-cd670c9e2a26917c",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.mat.uniroma1.it/it/elenco-docenti?fnome=Piazza&femail=&frole=&pcurrentpage",
-      "cache_id": "profile-9d9ff47b93b45859",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.mat.uniroma1.it/it/elenco-docenti?fnome=Sambusetti&femail=&frole=&pcurrentpage",
-      "cache_id": "profile-ee06a273a262cfbe",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.mat.uniroma1.it/it/elenco-docenti?fnome=Viaggi&femail=&frole=&pcurrentpage",
-      "cache_id": "profile-199cdfaa54d8fc24",
       "status": "parsed",
       "record": {
         "research": "",

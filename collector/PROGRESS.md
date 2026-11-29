@@ -1,9 +1,9 @@
 # 几何学者库进度
 
 更新日期 2026-11-29。QS 2026 数学 200 所，软科 GRAS 2026 数学 100 所，两榜合并去重 222 所。已登记来源 222 所，至少有一个已解析来源 222 所。
-目录去重后共 22396 条学者与学校记录，来源外的任职或研究交叉需要继续复核。
-网页收录 1875 位，覆盖 220 所。有个人主页 1154 位、公开 CV 629 位、发表列表 835 位、代表作 597 位、机构或作者计数 255 位、OpenAlex 指标 429 位、Google Scholar 指标 33 位。
-有 6682 个个人页面的可读访问记录。校级全名单对账完成 43 所。
+目录去重后共 22424 条学者与学校记录，来源外的任职或研究交叉需要继续复核。
+网页收录 1900 位，覆盖 220 所。有个人主页 1171 位、公开 CV 648 位、发表列表 843 位、代表作 602 位、机构或作者计数 255 位、OpenAlex 指标 429 位、Google Scholar 指标 33 位。
+有 6678 个个人页面的可读访问记录。校级全名单对账完成 43 所。
 
 ## 公开 CV 链接复核
 
@@ -116,7 +116,7 @@
 | 鲁汶大学 | 76 | 76-100 | 工作名单 | [Section of Algebra · Members](https://wis.kuleuven.be/algebra/members) · [Section of Geometry · Members](https://wis.kuleuven.be/meetkunde/Members) | 2 | 1 / 0 / 2 | 11 |
 | 米兰理工大学 | 38 | 76-100 | 工作名单 | [Department of Mathematics · Research groups](https://www.mate.polimi.it/gruppi-di-ricerca/?id=1&lg=en) · [Geometry, Algebra and their applications](https://www.geometry-algebra.polimi.it/en/) · [Dipartimento di Matematica · Professori ordinari](https://www.mate.polimi.it/pagina-personale?id_qualifica=1&lg=en) | 1 | 0 / 1 / 0 | 52 |
 | 萨塔姆·本·阿卜杜勒阿齐兹王子大学 | — | 76-100 | 工作名单 | [Mathematics · Research Portal](https://psau.sa.elsevierpure.com/en/organisations/mathematics-5/) · [数学系研究档案](https://psau.sa.elsevierpure.com/en/organisations/mathematics-5/persons/) · [Faculty Members · Al Kharj 数学系](https://faculty.psau.edu.sa/en/psau/facultymembers/1?college=3898&dept=3937&name=) · [Department of Mathematics · 2025 Handbook · 男生部](https://www.psau.edu.sa/csh/sitesuploads/csh/2025-11/Department%20Hanbook-2025.pdf#page=116) · [Department of Mathematics · 2025 Handbook · 女生部](https://www.psau.edu.sa/csh/sitesuploads/csh/2025-11/Department%20Hanbook-2025.pdf#page=117) · [Sciences in Sulail · 有关人员](https://psau.sa.elsevierpure.com/en/organisations/sciences-in-sulail/persons/) | 1 | 0 / 0 / 0 | 42 |
-| 罗马第一大学 | 67 | 76-100 | 工作名单 | [Dipartimento di Matematica · Research group in differential geometry](https://www.mat.uniroma1.it/index.php/it/research-group-differential-geometry-and-related-areas) · [Research group in algebraic geometry and related areas](https://www.mat.uniroma1.it/it/research-group-algebraic-geometry-and-related-areas) · [Elenco docenti · Dipartimento di Matematica](https://www.mat.uniroma1.it/it/elenco-docenti) · [Dipartimento di Matematica Guido Castelnuovo · Persone](https://www.mat.uniroma1.it/it/persone) | 3 | 3 / 2 / 1 | 5 |
+| 罗马第一大学 | 67 | 76-100 | 工作名单 | [Dipartimento di Matematica · Research group in differential geometry](https://www.mat.uniroma1.it/index.php/it/research-group-differential-geometry-and-related-areas) · [Research group in algebraic geometry and related areas](https://www.mat.uniroma1.it/it/research-group-algebraic-geometry-and-related-areas) · [Dipartimento di Matematica · Unified Directory (177 records)](https://www.mat.uniroma1.it/it/personale-dipartimento) · [Elenco docenti · Dipartimento di Matematica](https://www.mat.uniroma1.it/it/elenco-docenti) · [Dipartimento di Matematica · Algebraic Geometry research group](https://www.mat.uniroma1.it/it/research-group-algebraic-geometry-and-related-areas) · [Dipartimento di Matematica · Calculus of Variations research group](https://www.mat.uniroma1.it/it/research-group-calculus-variations) · [Dipartimento di Matematica · Differential Geometry research group](https://www.mat.uniroma1.it/index.php/it/research-group-differential-geometry-and-related-areas) · [MUR · Active Department of Mathematics Faculty (89 records)](https://cercauniversita.mur.gov.it/) · [Dipartimento di Matematica Guido Castelnuovo · Persone](https://www.mat.uniroma1.it/it/persone) | 28 | 20 / 21 / 1 | 2 |
 | 上海大学 | — | 76-100 | 工作名单 | [理学院数学系师资力量](https://math.shu.edu.cn/bxgk/szll.htm) · [数学系 · 副教授](https://math.shu.edu.cn/szdw/fjs.htm) · [数学系 · 讲师](https://math.shu.edu.cn/szdw/js1.htm) · [数学系 · 教授](https://math.shu.edu.cn/szdw/js.htm) · [理学院教师队伍](https://scicol.shu.edu.cn/szdw/jsdw.htm) | 3 | 3 / 0 / 0 | 89 |
 | 四川大学 | 151-200 | 76-100 | 工作名单 | [数学学院教师列表](https://faculty.scu.edu.cn/xyjs.jsp?id=1028&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1012) | 1 | 1 / 0 / 0 | 6 |
 | 以色列理工学院 | =139 | 76-100 | 工作名单 | [Faculty of Mathematics · Faculty Members](https://math.technion.ac.il/en/member_type/faculty-members/) | 2 | 2 / 0 / 0 | 8 |
@@ -317,7 +317,7 @@
 - 哈立德国王大学。对照 2024 阿文及英文系名册与 2026 出版社署名，确认 Akram Ali 的校系与方向。两位讲师仅有历史职级；校区全员及之后的职位变化待核。
 - 米兰理工大学。已提取校方 Algebra and Geometry 组的 18 张具名卡片和职级，并核对具名个人论文资料。组广义覆盖多类研究，精确个人方向仍待逐人确认。
 - 萨塔姆·本·阿卜杜勒阿齐兹王子大学。已核录 Al Kharj 数学系 2025 手册的男生部 33 条、女生部 34 条名册，从现行科研门户和出版社论文确认 Al-Sulail 的一位微分几何学者。手册未列细分方向的人员及其他校区待逐项核。
-- 罗马第一大学。已查数学系及其微分几何方向、校级现任科研个人档案和个人发表页。几何组全员与联合单位仍待核。
+- 罗马第一大学。数学系统一人员页 177 条含 89 教师；与 MUR 现任 89 条和 2026-09-01 系务会名录交叉。代数几何、微分几何、变分与曲率团队已核出申请范围内教员，沿用既有 3 位。Viaggi 由比萨大学现行人事及 MUR 确认为历史 Sapienza。Salvati Manni 和 Arbarello 的旧研究组人事待补证。工程基础科学、物理及其他交叉院系仍在复核。
 - 上海大学。已核录数学系教授、副教授和讲师三栏的公开姓名。分栏重复和缺少个人方向的记录仍待核。
 - 四川大学。教师门户公开入口只返回 7 个个人档案。学院全名单及方向待核。
 - 以色列理工学院。已解析现任 Faculty Members 的具名卡、公开职级和研究标签。访问及荣休另栏、方向缺失者和关联科研中心待对账。
