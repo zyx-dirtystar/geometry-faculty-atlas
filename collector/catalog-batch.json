@@ -2631,11 +2631,19 @@
     {
       "id": "edinburgh",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，5 条任职或方向待核。 已收录 15 位学者，个人主页 12、CV 3、指标 3。 2026-11-29 比对 School of Mathematics 现任学术表、Hodge Institute Faculty、Mathematical Physics 与 Research Explorer 教职。增列代数、几何分析、辛几何及数学物理中有直接几何成果的现任人员，补到 15 人。Ben Davison 的爱丁堡讲席和伯克利教授职汇入同一学者条目。还需核当期科研门户其余页、Maxwell 联聘及其余会影响主名单的职级和方向。",
+      "coverageNote": "已解析 1/7 个登记来源，0 条任职或方向待核。 已收录 27 位学者，个人主页 16、CV 3、指标 3。 2026-11-29 已读取数学学院当前 Academic Staff 显示的 134 位及分组，交叉 Hodge 23 位 Faculty，数学物理组 9 位学术名单、7 位博士后、10 位学生，和 Higgs 数学物理 14 位。补核现任讲席、Reader、独立皇家学会 Fellowship；同时标注荣休、量子计算岗位、现转因果统计的岗位。Maxwell 新版分页直读报 404，旧具名页仍可读，独立联聘和其他分析等主题的人选收尾。",
       "rosterLinks": [
+        [
+          "School of Mathematics · Academic Staff rendered roster",
+          "https://maths.ed.ac.uk/people/academic-staff"
+        ],
         [
           "School of Mathematics Academic Staff",
           "https://maths.ed.ac.uk/people/academic-staff"
+        ],
+        [
+          "Higgs Centre · Mathematical Physics researchers",
+          "https://higgs.ph.ed.ac.uk/research/mathematical-physics/"
         ],
         [
           "Edinburgh Hodge Institute · People",
@@ -2644,6 +2652,10 @@
         [
           "School of Mathematics · Mathematical Physics People",
           "https://maths.ed.ac.uk/research/structure-symmetry/mathematical-physics/people"
+        ],
+        [
+          "Maxwell Institute · All People",
+          "https://www.maxwell.ac.uk/all-people/"
         ],
         [
           "School of Mathematics · Research Explorer Profiles",
@@ -22651,6 +22663,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alexander-shapiro",
+      "name": "Alexander Shapiro",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader and Royal Society University Research Fellow",
+          "url": "https://www.research.ed.ac.uk/en/persons/alexander-shapiro/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/ashapiro",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Poisson geometry and algebraic geometry of character varieties, cluster algebraic structures and quantization",
+          "url": "https://sites.google.com/view/ashapiro"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ana-rita-pires",
       "name": "Ana Rita Pires",
       "aliases": [],
@@ -22879,6 +22930,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "bernd-schroers",
+      "name": "Bernd Schroers",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor of Matter and Motion",
+          "url": "https://principals-office.ed.ac.uk/senior-leadership-team/professor-bernd-schroers",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gravitational instantons, spectral geometry, geometry of magnetic monopoles and vortices",
+          "url": "https://www.research.ed.ac.uk/en/persons/bernd-schroers/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "david-jordan",
       "name": "David Jordan",
       "aliases": [],
@@ -22912,6 +23002,84 @@
         {
           "text": "Noncommutative algebraic geometry, character varieties, quantum moduli spaces, geometric representation theory",
           "url": "https://webhomes.maths.ed.ac.uk/~djordan/research.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "dimitra-kosta",
+      "name": "Dimitra Kosta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Royal Society Dorothy Hodgkin Research Fellow",
+          "url": "https://www.research.ed.ac.uk/en/persons/dimitra-kosta/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/dkosta",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Applied algebraic geometry, toric ideals of graphs, monomial curves and phylogenetic algebraic geometry",
+          "url": "https://sites.google.com/view/dkosta/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "iain-grant-gordon",
+      "name": "Iain Grant Gordon",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor of Mathematics",
+          "url": "https://maths.ed.ac.uk/about-us/academic-interview-series/structure-symmetry/iain-gordon",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~igordon/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of symplectic resolutions and Hilbert schemes, symplectic reflection algebras, and geometric representation theory",
+          "url": "https://webhomes.maths.ed.ac.uk/~igordon/pubs/newsra44.pdf"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -23008,6 +23176,164 @@
       "recordStatus": "directory"
     },
     {
+      "id": "james-lucietti",
+      "name": "James Lucietti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor and Personal Chair of Mathematical Physics",
+          "url": "https://www.research.ed.ac.uk/en/persons/james-lucietti/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry, classification and rigidity of near-horizon geometries, and black hole uniqueness",
+          "url": "https://physik.univie.ac.at/en/events/events-detail/news/james-lucietti-edinburgh-rigidity-of-extremal-horizons-and-black-hole-uniqueness/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jan-sbierski",
+      "name": "Jan Sbierski",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Royal Society University Research Fellow",
+          "url": "https://www.research.ed.ac.uk/en/persons/jan-sbierski/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry, low-regularity extensions of Lorentzian manifolds and black hole spacetimes",
+          "url": "https://www.research.ed.ac.uk/en/publications/uniqueness-and-non-uniqueness-results-for-spacetime-extensions/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jelle-hartong",
+      "name": "Jelle Hartong",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader and Royal Society University Research Fellow",
+          "url": "https://www.research.ed.ac.uk/en/persons/jelle-hartong/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Newton–Cartan and Carroll manifolds, Cartan geometry and conformal structures at null infinity",
+          "url": "https://www.maths.ox.ac.uk/node/79914"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "joan-simon",
+      "name": "Joan Simón",
+      "aliases": [
+        "Joan Simon"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor of Mathematical Physics",
+          "url": "https://maths.ed.ac.uk/research/structure-symmetry/mathematical-physics/people",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry and near-horizon limits, black hole geometries and their symmetry",
+          "url": "https://www.research.ed.ac.uk/files/8676902/Near_horizon_limits_of_massless_BTZ_and_their_CFT_duals.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "johan-martens",
       "name": "Johan Martens",
       "aliases": [],
@@ -23081,6 +23407,48 @@
         {
           "text": "Derived algebraic geometry and derived differential geometry, Poisson structures, smooth and algebraic stacks and deformation quantization",
           "url": "https://doi.org/10.1016/j.difgeo.2026.102420"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jose-figueroa-ofarrill",
+      "name": "José Figueroa-O’Farrill",
+      "aliases": [
+        "Jose Figueroa-O'Farrill",
+        "José Figueroa O’Farrill"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor of Geometric Physics",
+          "url": "https://www.research.ed.ac.uk/en/persons/jose-figueroa-ofarrill/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian and non-Lorentzian differential geometry, homogeneous space-times and invariant geometric structures",
+          "url": "https://www.research.ed.ac.uk/files/79804262/Figueroa_OFarrill_Prohazka2019_Article_SpatiallyIsotropicHomogeneousS.pdf"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -23285,6 +23653,125 @@
         {
           "text": "Derived algebraic geometry, shifted Poisson structures, geometric quantization",
           "url": "https://sites.google.com/site/psafronov/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pieter-blue",
+      "name": "Pieter Blue",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader and Head of Theme in Analysis & Probability",
+          "url": "https://www.research.ed.ac.uk/en/persons/pieter-blue/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis and Lorentzian differential geometry, spin and Killing geometry of Kerr spacetimes, black hole stability",
+          "url": "https://intlpress.com/site/pub/files/_fulltext/journals/sdg/2015/0020/0001/SDG-2015-0020-0001-a008.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sayantani-bhattacharyya",
+      "name": "Sayantani Bhattacharyya",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Reader in Mathematical Physics",
+          "url": "https://www.research.ed.ac.uk/en/persons/sayantani-bhattacharyya/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry of dynamical horizons, null hypersurfaces, geometric invariance of horizon quantities",
+          "url": "https://doi.org/10.1103/PhysRevD.108.104032"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sue-sierra",
+      "name": "Sue Sierra",
+      "aliases": [
+        "Susan J. Sierra"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "edinburgh",
+          "department": "School of Mathematics",
+          "title": "Professor and Personal Chair of Noncommutative Algebra",
+          "url": "https://www.research.ed.ac.uk/en/persons/sue-sierra/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://www.maths.ed.ac.uk/~ssierra/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Noncommutative algebraic geometry, birational classification of noncommutative surfaces, and quantum surface singularities",
+          "url": "https://webhomes.maths.ed.ac.uk/~ssierra/"
         }
       ],
       "checkedAt": "2026-11-29",
