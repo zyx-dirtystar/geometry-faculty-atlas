@@ -722,8 +722,8 @@
     },
     {
       "id": "stanford",
-      "coverage": "sample",
-      "coverageNote": "已解析 8/50 个登记来源，0 条任职或方向待核。 已收录 11 位学者，个人主页 8、CV 3、指标 0。 数学现行全表 66 人及 8 名博士后／访客，逐开具名卡；校级 Stanford Profiles 数学 Faculty 59 与博士后 10。比对十个研究领域、当期代数几何活动、MRC 和 Stanford Science Fellows。Warren Li 已在帝国理工具名任职，Jun Li 为 Stanford 荣休、复旦上海数学中心主任，Richard Schoen 的 Stanford 荣休及 UCI 档分别记录。Physics 现行教师 51 人、荣休 17、科研名录 50 条；Leinweber 教师、博士后、访客、学生与 SLAC 分栏为 25、16、4、12、9。核对 ICME 联属两页 75 人与联合聘任四人，CS 三页 94 人，计算几何与图形组。Szegő 固定期、访问、荣休与普通教授分开核对。校方两个博士后名册及部分跨院人员仍有当期研究或起止日期未解。CV、学术首页及同名误归在字段表保留具体访问结论。",
+      "coverage": "verified",
+      "coverageNote": "已解析 8/51 个登记来源，0 条任职或方向待核。 已收录 13 位学者，个人主页 8、CV 3、指标 0。 2026-11-29 复读 Faculty & Lecturers 全页 66 张具名卡，与上一轮逐条名单一致。与校级数学 Faculty 59 档、几何组、辛与拓扑组、2026–27 代数几何当期名单、数论组及任命公告交叉。已有几何教授沿用具名证据，新增规范理论与算术几何两个实质方向。区分 Szegő 固定期、访问、兼职、普通教职与荣休。Schoen、Jun Li、Kerckhoff、Simon 与 White 的 Stanford 荣休和 Hoffman 的 Adjunct 各有系级证据。沿用已核数学研究中心、ICME 联合聘任、计算机三页 94 人与物理名录，名册中的 Kachru 自 2023 为 Stanford 荣休。名册交付 13 名现任学者，博士后与访问来源的个人字段留原分类。",
       "rosterLinks": [
         [
           "Mathematics · Analysis and PDE",
@@ -732,6 +732,10 @@
         [
           "Applied Physics · Faculty",
           "https://appliedphysics.stanford.edu/people/faculty"
+        ],
+        [
+          "Stanford Report · 2026 Academic Council 任命",
+          "https://news.stanford.edu/stories/2026/10/report-president-academic-council-professoriate-appointments"
         ],
         [
           "Stanford Profiles · Mathematics faculty",
@@ -1527,7 +1531,7 @@
     {
       "id": "harvard",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，0 条任职或方向待核。 已收录 18 位学者，个人主页 7、CV 4、指标 2。 已核录数学系 2026–27 研究方向表的具名人员，对照资深导师表。中心联聘和新增任职另待核。 2026-11-29 对照院系 2026–27 正式方向表、现任 Faculty 公共索引、资深教师方向、官方研究发表、SEAS 应用数学名单及 CMSA 公共索引。现任名册及 CMSA 直连 403，采用可读官网索引与具名资料交叉。本批补四条任职或方向待核及 Williams、Seigal、Weber。正式中心跨聘和数学物理相关研究教师仍待核到单位级。",
+      "coverageNote": "已解析 1/7 个登记来源，0 条任职或方向待核。 已收录 20 位学者，个人主页 7、CV 4、指标 2。 已核录数学系 2026–27 研究方向表的具名人员，对照资深导师表。中心联聘和新增任职另待核。 2026-11-29 对照院系 2026–27 正式方向表、现任 Faculty 公共索引、资深教师方向、官方研究发表、SEAS 应用数学名单及 CMSA 公共索引。现任名册及 CMSA 直连 403，采用可读官网索引与具名资料交叉。本批补四条任职或方向待核及 Williams、Seigal、Weber。正式中心跨聘和数学物理相关研究教师仍待核到单位级。 对照物理系教师公开索引、Center for the Fundamental Laws of Nature 和 Black Hole Initiative，补两位有实质几何成果的物理系正式教授并记录跨学科主聘。仍需逐项核对 CMSA 具名研究岗位与相关联聘覆盖。",
       "rosterLinks": [
         [
           "数学系 2026–27 Faculty Research Areas（PDF）",
@@ -1542,8 +1546,16 @@
           "https://cmsa.fas.harvard.edu/people/"
         ],
         [
+          "Center for the Fundamental Laws of Nature · Faculty",
+          "https://hetg.physics.harvard.edu/faculty"
+        ],
+        [
           "数学系 Faculty",
           "https://www.math.harvard.edu/peoples-categories/faculty/"
+        ],
+        [
+          "Harvard Physics · Faculty",
+          "https://www.physics.harvard.edu/people/faculty"
         ],
         [
           "数学系 Senior Faculty Research Interests",
@@ -28519,6 +28531,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrew-strominger",
+      "name": "Andrew Strominger",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Physics",
+          "title": "Gwill E. York Professor of Physics",
+          "url": "https://www.physics.harvard.edu/people/facpages/strominger",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of non-Kähler manifolds, Strominger system, mirror symmetry and algebraic geometry of Calabi–Yau moduli",
+          "url": "https://bhi.fas.harvard.edu/people/?people_group=principal-investigators"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "anna-seigal",
       "name": "Anna Seigal",
       "aliases": [],
@@ -28642,6 +28694,46 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "cumrun-vafa",
+      "name": "Cumrun Vafa",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "harvard",
+          "department": "Department of Physics",
+          "title": "Timken University Professor and Professor of Physics",
+          "url": "https://www.physics.harvard.edu/people/facpages/vafa",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry at the interface with mathematical physics, Calabi–Yau geometry, mirror symmetry and F-theory",
+          "url": "https://hetg.physics.harvard.edu/news/cumrun-vafa-2016-dannie-heineman-prize-mathematical-physics-recipient"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -61704,6 +61796,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "ciprian-manolescu",
+      "name": "Ciprian Manolescu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stanford",
+          "department": "Department of Mathematics",
+          "title": "Professor of Mathematics",
+          "url": "https://mathematics.stanford.edu/people/ciprian-manolescu",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and mathematical gauge theory at the interface with low-dimensional topology, Seiberg–Witten equations, and symplectic geometry",
+          "url": "https://web.stanford.edu/~cm5/overview.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "eleny-ionel",
       "name": "Eleny Ionel",
       "aliases": [
@@ -61952,6 +62083,45 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "richard-taylor",
+      "name": "Richard Taylor",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "stanford",
+          "department": "Department of Mathematics",
+          "title": "Barbara Kimball Browning Professor in Humanities & Sciences and Professor of Mathematics",
+          "url": "https://mathematics.stanford.edu/people/richard-taylor",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry and number theory, geometry and cohomology of Shimura varieties, Galois representations",
+          "url": "https://virtualmath1.stanford.edu/~rltaylor/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
