@@ -4987,7 +4987,7 @@
     {
       "id": "polimi",
       "coverage": "sample",
-      "coverageNote": "已解析 2/3 个登记来源，52 条任职或方向待核。 已收录 1 位学者，个人主页 0、CV 1、指标 0。 已提取校方 Algebra and Geometry 组的 18 张具名卡片和职级，并核对具名个人论文资料。组广义覆盖多类研究，精确个人方向仍待逐人确认。",
+      "coverageNote": "已解析 2/12 个登记来源，31 条任职或方向待核。 已收录 23 位学者，个人主页 16、CV 11、指标 0。 数学 121 人的 MUR 名册与院系 37 位正教授、64 位副教授、20 位助理教授/研究员三表完整对照，同步核对几何代数 18、数学分析 41、应用数学物理 8、现代数学物理 9 和正式荣休栏。Borrelli 与 Riccobelli 已转任项目内其他学校且已有条目，Torelli 本人确认现为 Milano-Bicocca RTT。后续核对数学系几何边界和建筑、计算机、工程、物理、其他校区。",
       "rosterLinks": [
         [
           "Department of Mathematics · Research groups",
@@ -5000,6 +5000,42 @@
         [
           "Dipartimento di Matematica · Professori ordinari",
           "https://www.mate.polimi.it/pagina-personale?id_qualifica=1&lg=en"
+        ],
+        [
+          "Geometry, Algebra and Applications · Complete group directory (18 names)",
+          "https://www.geometry-algebra.polimi.it/en/members/"
+        ],
+        [
+          "Department of Mathematics · Mathematical Analysis (41 names)",
+          "https://www.mate.polimi.it/gruppi-di-ricerca/?id=17&lg=en"
+        ],
+        [
+          "Department of Mathematics · Assistant Professors (20 names)",
+          "https://www.mate.polimi.it/pagina-personale/?id_qualifica=28&lg=en"
+        ],
+        [
+          "Department of Mathematics · Associate Professors (64 names)",
+          "https://www.mate.polimi.it/pagina-personale/?id_qualifica=5&lg=en"
+        ],
+        [
+          "Department of Mathematics · Emeritus Professors (2 names)",
+          "https://www.mate.polimi.it/pagina-personale/?id_qualifica=27&lg=en"
+        ],
+        [
+          "Department of Mathematics · Full Professors (37 names)",
+          "https://www.mate.polimi.it/pagina-personale/?id_qualifica=1&lg=en"
+        ],
+        [
+          "Department of Mathematics · Mathematical Physics for Engineering (8 names)",
+          "https://www.mate.polimi.it/gruppi-di-ricerca/?id=7&lg=en"
+        ],
+        [
+          "Department of Mathematics · Modern Mathematical Physics (9 names)",
+          "https://www.mate.polimi.it/gruppi-di-ricerca/?id=16&lg=en"
+        ],
+        [
+          "MUR · Current Mathematics Faculty (121 names)",
+          "https://cercauniversita.mur.gov.it/"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -68241,6 +68277,372 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alberto-roncoroni",
+      "name": "Alberto Roncoroni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Tenure-track Assistant Professor (RTT)",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=759&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/albertoroncoroni/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp91491",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A note on Serrin’s type problem on Riemannian manifolds",
+          "url": "https://re.public.polimi.it/retrieve/8adcdc3c-0c5b-4a41-821d-67278adc56a6/11311-1265499_Roncoroni.pdf"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis, rigidity and overdetermined problems on Riemannian manifolds",
+          "url": "https://re.public.polimi.it/retrieve/8adcdc3c-0c5b-4a41-821d-67278adc56a6/11311-1265499_Roncoroni.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alessio-dali",
+      "name": "Alessio D’Alì",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=100002&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://alessiodali.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=29874531&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://re.public.polimi.it/browse?type=author&authority=rp192789",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, toric ideals, syzygies, and combinatorial algebraic geometry",
+          "url": "https://alessiodali.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alessio-sammartano",
+      "name": "Alessio Sammartano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=680&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "http://sites.google.com/site/alessiosammartano",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/browse?type=author&authority=rp126701",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, commutative algebra, algebraic singularities and arc spaces",
+          "url": "https://www.geometry-algebra.polimi.it/en/skills/algebraic-geometry-commutative-algebra/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alexandru-constantinescu",
+      "name": "Alexandru Constantinescu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=100129&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://alexconstantinescu.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=31165397&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Hilbert functions, schemes and projective algebraic varieties",
+          "url": "https://www.geometry-algebra.polimi.it/en/members/costantinescu/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andreas-hochenegger",
+      "name": "Andreas Hochenegger",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=681&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.geometry-algebra.polimi.it/hochenegger/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp127285",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, derived categories, exceptional objects and algebraic surfaces",
+          "url": "https://www.geometry-algebra.polimi.it/en/members/hochenegger/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-frapporti",
+      "name": "Davide Frapporti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=100039&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://davidefrapporti.github.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/browse?type=author&authority=rp231523",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, surfaces isogenous to a product, classification of algebraic surfaces and their moduli",
+          "url": "https://davidefrapporti.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "enrico-schlesinger",
+      "name": "Enrico Schlesinger",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=84&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/enricoschlesinger/home",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=502993&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp20944",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, projective curves, surfaces and Hilbert schemes",
+          "url": "https://sites.google.com/view/enricoschlesinger/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fabio-punzo",
+      "name": "Fabio Punzo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=565&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.mate.polimi.it/servizi/webspace/pp/565/CV_F._Punzo13_1_24.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The porous medium equation with large data on Cartan–Hadamard manifolds under general curvature bounds",
+          "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis on Cartan–Hadamard manifolds, nonlinear diffusion and curvature-dependent estimates",
+          "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gabriele-grillo",
+      "name": "Gabriele Grillo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=280&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/gabrielegrillo-home",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=1223050&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The porous medium equation with large data on Cartan–Hadamard manifolds under general curvature bounds",
+          "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis on Cartan–Hadamard manifolds, nonlinear diffusion and curvature-dependent estimates",
+          "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giovanni-catino",
       "name": "Giovanni Catino",
       "aliases": [],
@@ -68260,7 +68662,7 @@
       "tags": [
         "Differential geometry, Riemannian geometry and Ricci solitons"
       ],
-      "homepage": null,
+      "homepage": "https://www.geometry-algebra.polimi.it/en/members/catino/",
       "homepageStatus": null,
       "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=619413&jaf_currentWFID=main",
       "cvType": null,
@@ -68279,6 +68681,544 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ilaria-fragala",
+      "name": "Ilaria Fragalà",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=33&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.mate.polimi.it/servizi/webspace/pp/33/CV_IF.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://cvgmt.sns.it/person/213/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric inequalities, shape optimization and curvature of convex sets",
+          "url": "https://cvgmt.sns.it/person/213/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-bramanti",
+      "name": "Marco Bramanti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=129&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://bramanti.faculty.polimi.it",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Global estimates for the fundamental solution of homogeneous Hörmander operators",
+          "url": "https://cris.unibo.it/handle/11585/864506"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian geometry, homogeneous Carnot-group liftings and geometric differential operators",
+          "url": "https://cris.unibo.it/handle/11585/864506"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-pozzetta",
+      "name": "Marco Pozzetta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=100100&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/marco-pozzetta-homepage/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/browse?type=author&authority=rp249023",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, minimal surfaces, Willmore energy, curvature and geometric measure theory",
+          "url": "https://www.mate.polimi.it/chi_siamo/incontriamo-marco-pozzetta/?lg=en"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matteo-muratori",
+      "name": "Matteo Muratori",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=566&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/matteomuratori/home",
+      "homepageStatus": null,
+      "cvUrl": "https://www.mate.polimi.it/servizi/webspace/pp/566/cv.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The porous medium equation with large data on Cartan–Hadamard manifolds under general curvature bounds",
+          "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis on Cartan–Hadamard manifolds, nonlinear diffusion and curvature-dependent estimates",
+          "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michele-graffeo",
+      "name": "Michele Graffeo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=100028&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://graffeomichele.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://graffeomichele.github.io/CV%20Michele%20Graffeo.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Hilbert schemes of points, local algebra and singularities",
+          "url": "https://graffeomichele.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "nicolo-de-ponti",
+      "name": "Nicolò De Ponti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Tenure-track Assistant Professor (RTT)",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=100093&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/nicolodeponti",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://cvgmt.sns.it/person/2450/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, synthetic Ricci curvature, metric-measure spaces, and geometric inequalities",
+          "url": "https://www.mate.polimi.it/chi_siamo/incontriamo-nicolo-de-ponti/?lg=en"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-lella",
+      "name": "Paolo Lella",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=600&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.geometry-algebra.polimi.it/lella/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.mate.polimi.it/servizi/webspace/pp/600/CV_Gennaio_2021_Lella_Paolo.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp26373",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Hilbert schemes, moduli spaces and computational algebraic geometry",
+          "url": "https://www.geometry-algebra.polimi.it/en/projects/gnsaga2026b/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-piovano",
+      "name": "Paolo Piovano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=713&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.cmu.edu/~ppiovano/PaoloPiovano.html",
+      "homepageStatus": null,
+      "cvUrl": "https://www.mat.univie.ac.at/~piovano/Paolo_Piovano_files/Piovano_Curriculum_Vitae_20200212.pdf",
+      "cvType": "迁任前版本公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric measure theory, anisotropic interfaces and variational surface geometry",
+          "url": "https://www.math.cmu.edu/~ppiovano/PaoloPiovano.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "pavel-gumenyuk",
+      "name": "Pavel Gumenyuk",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=671&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp120282",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the squeezing function for finitely connected planar domains",
+          "url": "https://www.geometry-algebra.polimi.it/en/publications/gumenyuk5-gr21/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, conformal geometry, squeezing functions of planar domains and Loewner theory",
+          "url": "https://www.geometry-algebra.polimi.it/en/publications/gumenyuk5-gr21/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-notari",
+      "name": "Roberto Notari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=237&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp08536",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, projective curves, Hilbert schemes and algebraic computations",
+          "url": "https://www.geometry-algebra.polimi.it/en/skills/algebraic-geometry-commutative-algebra/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-biagi",
+      "name": "Stefano Biagi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=670&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Global estimates for the fundamental solution of homogeneous Hörmander operators",
+          "url": "https://cris.unibo.it/handle/11585/864506"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian geometry, homogeneous Carnot-group liftings and geometric differential operators",
+          "url": "https://cris.unibo.it/handle/11585/864506"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-pinton",
+      "name": "Stefano Pinton",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=675&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp123688",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Compactness Estimates for □b on a CR Manifold",
+          "url": "https://re.public.polimi.it/handle/11311/1196983"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Differential geometry, Cauchy–Riemann geometry, CR manifolds and geometric PDE estimates",
+          "url": "https://re.public.polimi.it/handle/11311/1196983"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-turzi",
+      "name": "Stefano Turzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.mate.polimi.it/pagina-personale/?id=319&lg=en#ann",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/browse?type=author&authority=rp00253",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Shaping Closed Elastic Rings Through a Jump in Natural Curvature",
+          "url": "https://iris.uniroma1.it/handle/11573/1777729"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric elasticity, curvature of closed curves and variational shape problems",
+          "url": "https://iris.uniroma1.it/handle/11573/1777729"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
