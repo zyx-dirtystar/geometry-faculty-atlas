@@ -6219,7 +6219,7 @@
     {
       "id": "snu",
       "coverage": "sample",
-      "coverageNote": "已解析 8/30 个登记来源，0 条任职或方向待核。 已收录 17 位学者，个人主页 15、CV 7、指标 7。 韩文数理科学部全段核录教师及协议联聘 37 条、荣休 22 条、其他任职 23 条。博士后韩英分栏分别 44 条和 32 条，按已核别名合并。补查 QSMS、BK21、RIM 与 DASOM。两语博士后名单更新不同，交叉单位任职仍按公开证据逐项核实。 数学教育系补核 7 位现任和 7 位荣休，DASOM 具名记录 7 位。基础科学研究院公布研究教员名单，其他研究身份使用院系博士后和个人来源。数学研究所 2026 年报仅给人数小计，独立名册和 QSMS 现任分栏当前未完整公开或无法稳定读取。 2026-11-29 用公开索引恢复 QSMS 当前具名信息，逐个核对跨校和基础几何岗位。读取物理 40 位现任卡和粒子物理／宇宙论组，追加自由专业学院常任教授和机械工程具名微分几何岗位。确认 Cheol-Hyun Cho 于 2025-07 到 POSTECH，Sangmin Lee 现任 KIAS，Hobin Lee 为本校博士后。补入模曲线、双曲三流形、旋转时空度量和黎曼曲率研究。数学研究所全体具名来源、天文和其他跨院工程分栏尚需完整交叉。 2026-11-30 新核应用物理研究所 43 位参与教师，天文 11 位现任及 15 位科研人员、造船海洋 14 位正式及 6 位访问。加 Yang、Kim、Oh 在量子度量和光滑曲面的现任，沿用 Hoseob Seo 研究职级边界并补公开履历。RIM 2026 报告只给 36 在编联合、5 访问和 33 专职研究员总数；新增核实 SSEN 当前校方招聘为博士后。人员名单仍缺全体具名来源，工程和计算机其他全名册仍需补齐。",
+      "coverageNote": "已解析 8/33 个登记来源，0 条任职或方向待核。 已收录 21 位学者，个人主页 18、CV 9、指标 7。 韩文数理科学部全段核录教师及协议联聘 37 条、荣休 22 条、其他任职 23 条。博士后韩英分栏分别 44 条和 32 条，按已核别名合并。补查 QSMS、BK21、RIM 与 DASOM。两语博士后名单更新不同，交叉单位任职仍按公开证据逐项核实。 数学教育系补核 7 位现任和 7 位荣休，DASOM 具名记录 7 位。基础科学研究院公布研究教员名单，其他研究身份使用院系博士后和个人来源。数学研究所 2026 年报仅给人数小计，独立名册和 QSMS 现任分栏当前未完整公开或无法稳定读取。 2026-11-29 用公开索引恢复 QSMS 当前具名信息，逐个核对跨校和基础几何岗位。读取物理 40 位现任卡和粒子物理／宇宙论组，追加自由专业学院常任教授和机械工程具名微分几何岗位。确认 Cheol-Hyun Cho 于 2025-07 到 POSTECH，Sangmin Lee 现任 KIAS，Hobin Lee 为本校博士后。补入模曲线、双曲三流形、旋转时空度量和黎曼曲率研究。数学研究所全体具名来源、天文和其他跨院工程分栏尚需完整交叉。 2026-11-30 新核应用物理研究所 43 位参与教师，天文 11 位现任及 15 位科研人员、造船海洋 14 位正式及 6 位访问。加 Yang、Kim、Oh 在量子度量和光滑曲面的现任，沿用 Hoseob Seo 研究职级边界并补公开履历。RIM 2026 报告只给 36 在编联合、5 访问和 33 专职研究员总数；新增核实 SSEN 当前校方招聘为博士后。人员名单仍缺全体具名来源，工程和计算机其他全名册仍需补齐。 继续补核机械正式 34、计算机人员 48、电机 70，按具名论文核构型、样条曲率、折叠几何和旋转插值。核实 Jinkyu Yang 主职首尔、Princeton 为访问，Young-Gil Shin 正式荣休。数学研究所全体具名及剩余建筑、土木、材料、跨院备选人员继续核对；暂无新增主要名单待核条目。",
       "rosterLinks": [
         [
           "수리과학부 · 联聘、特聘、访问、合同与授课",
@@ -6238,8 +6238,16 @@
           "https://taoffice.math.snu.ac.kr/board/index.php?mid=bk21_main"
         ],
         [
+          "Computer Science and Engineering · faculty and adjunct or invited",
+          "https://cse.snu.ac.kr/en/people/faculty"
+        ],
+        [
           "DASOM · Dynamics and Arithmetic Structures on Manifolds",
           "https://www.math.snu.ac.kr/~lim/DASOM.html"
+        ],
+        [
+          "Electrical and Computer Engineering · professors",
+          "https://ece.snu.ac.kr/en/research-faculty/faculty/fulltime"
         ],
         [
           "수학교육과 · 数学教育系荣休",
@@ -6268,6 +6276,10 @@
         [
           "Institute of Applied Physics · Faculty",
           "https://iap.snu.ac.kr/en/about/people/faculty"
+        ],
+        [
+          "Mechanical Engineering · complete full-time faculty",
+          "https://me.snu.ac.kr/en/faculty/"
         ],
         [
           "Naval Architecture and Ocean Engineering · faculty",
@@ -83257,6 +83269,61 @@
       "recordStatus": "directory"
     },
     {
+      "id": "dongjun-lee",
+      "name": "Dongjun Lee",
+      "aliases": [
+        "이동준",
+        "Lee, Dongjun"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Mechanical Engineering",
+          "title": "Full Professor",
+          "url": "https://www.inrol.snu.ac.kr/dongjun-lee",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.inrol.snu.ac.kr/dongjun-lee",
+      "homepageStatus": null,
+      "cvUrl": "https://www.inrol.snu.ac.kr/dongjun-lee",
+      "cvType": "本人具名网页教育及任职履历",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [
+        {
+          "value": 246,
+          "scope": "SNU Pure · 全部类型 Research outputs",
+          "checkedAt": "2026-11-30",
+          "url": "https://snu.elsevierpure.com/en/persons/dongjun-lee/"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "SNU Pure 机构具名档给出全类型 Research outputs；该数与正式期刊类型及累计引用分开。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Passive decomposition and control of nonholonomic mechanical systems",
+          "year": 2010,
+          "url": "https://doi.org/10.1109/TRO.2010.2082430"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of configuration manifolds, nonholonomic distributions, and geometric decomposition in mechanical control",
+          "url": "https://snu.elsevierpure.com/en/publications/passive-decomposition-and-control-of-nonholonomic-mechanical-syst/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "dongmin-gang",
       "name": "Dongmin Gang",
       "aliases": [
@@ -83474,6 +83541,54 @@
       "recordStatus": "directory"
     },
     {
+      "id": "jehee-lee",
+      "name": "Jehee Lee",
+      "aliases": [
+        "이제희",
+        "Lee, Jehee"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Computer Science and Engineering",
+          "title": "Professor and Department Head",
+          "url": "https://cse.snu.ac.kr/en/people/faculty/52",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://mrl.snu.ac.kr/~jehee/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://mrl.snu.ac.kr/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已核具名正教授档和署名论文。当前入口未有直接可采用的作者论文总数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A hierarchical approach to interactive motion editing for human-like figures",
+          "year": 1999,
+          "url": "https://doi.org/10.1145/311535.311539"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of rotations and orientations, smooth quaternion interpolation, and geometric representations of motion",
+          "url": "https://mrl.snu.ac.kr/Papers/sig99.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "jeongseok-oh",
       "name": "Jeongseok Oh",
       "aliases": [
@@ -83561,6 +83676,62 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jinkyu-yang",
+      "name": "Jinkyu Yang",
+      "aliases": [
+        "양진규",
+        "Yang, Jinkyu",
+        "Jinkyu JK Yang"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Mechanical Engineering",
+          "title": "Professor",
+          "url": "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub1_1",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://starlab.snu.ac.kr/",
+      "homepageStatus": null,
+      "cvUrl": "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub1_1",
+      "cvType": "本人具名网页教育及任职履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://starlab.snu.ac.kr/bbs/board.php?bo_table=sub3_1",
+      "publicationCounts": [
+        {
+          "value": 168,
+          "scope": "SNU Pure · 全部类型 Research outputs",
+          "checkedAt": "2026-11-30",
+          "url": "https://snu.elsevierpure.com/en/persons/jinkyu-yang/"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "SNU Pure 机构具名档给出全类型 Research outputs；该数与正式期刊类型及累计引用分开。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A unified framework for kinematic simulation of rigid-foldable structures",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/jcde/qwag053"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of rigid-foldable surfaces and mechanisms, screw-based kinematic constraints and the geometry of folding",
+          "url": "https://snu.elsevierpure.com/en/publications/a-unified-framework-for-kinematic-simulation-of-rigid-foldable-st/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -84072,6 +84243,56 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "seon-ho-cho",
+      "name": "Seon Ho Cho",
+      "aliases": [
+        "조선호",
+        "Cho, Seon Ho",
+        "Seonho Cho",
+        "Seon-Ho Cho"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "snu",
+          "department": "Department of Naval Architecture and Ocean Engineering",
+          "title": "Professor",
+          "url": "https://naoe.snu.ac.kr/about/people/faculty",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "造船系给出的本人研究组链接存在，本批读取返回 502。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已核具名正教授档和署名论文。当前入口未有直接可采用的作者论文总数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Isogeometric shape design optimization: Exact geometry and enhanced sensitivity",
+          "year": 2009,
+          "url": "https://doi.org/10.1007/s00158-008-0266-z"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of continuous spline surfaces, shape sensitivity, surface normals and curvature in isogeometric design",
+          "url": "https://snu.elsevierpure.com/en/publications/isogeometric-shape-design-optimization-exact-geometry-and-enhance/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
