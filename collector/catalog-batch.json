@@ -7266,8 +7266,8 @@
     },
     {
       "id": "cityuhk",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/16 个登记来源，0 条任职或方向待核。 已收录 7 位学者，个人主页 5、CV 5、指标 0。 数学系现任 36 人（研究教职 30、教学 2、荣休 3、名誉 1）逐人核清，结合 2027 博导手册与具名学者档案核对。刘璧如数学科学中心正式成员页 20 人对现任名册复核。现已确认微分几何、黎曼谱逆问题及运算代数几何方向。已补查计算机现任 52、数据科学 32、物理 37、电子工程 47、机械工程 50 和 HKIAS 高级研究员 46 条，核出几何建模与曲面曲率的两项独立教职。现继续核对建筑土木、系统工程和创意媒体相关任职与研究单位。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/25 个登记来源，0 条任职或方向待核。 已收录 7 位学者，个人主页 5、CV 5、指标 0。 现任与交叉教职已对账。数学系现任名册 36 条，博导手册及数学科学中心 20 人。对照物理 37、计算机 52、数据科学 32、电子工程 47、机械工程 50、建筑土木 55、系统工程 31、创意媒体 58 条学术人员记录，以及 HKIAS 高级研究员 46、访问 9 条、计算机图形与视觉研究组及相关中心。以校级现任和具名职位为准；确认图形组两位历史成员的现职状态，东莞独立院校按其官方定义独立核身份。",
       "rosterLinks": [
         [
           "CityUHK Scholars · Cristinel Mardare（历史任职）",
@@ -7290,8 +7290,28 @@
           "https://www.cityu.edu.hk/rcms/research.htm"
         ],
         [
+          "Department of Architecture and Civil Engineering · Academic Staff",
+          "https://www.cityu.edu.hk/ace/people/academic-staff"
+        ],
+        [
+          "Centre for Applied Computing and Interactive Media · People",
+          "https://www.acim.cityu.edu.hk/en/people"
+        ],
+        [
+          "Architecture and Civil Engineering Research Centre · Researchers",
+          "https://scholars.cityu.edu.hk/en/organisations/architecture-and-civil-engineering-research-centre/persons/"
+        ],
+        [
+          "Department of Computer Science · Computer Graphics",
+          "https://www.cs.cityu.edu.hk/en/research/research-areas/computer-graphics"
+        ],
+        [
           "Liu Bie Ju Centre for Mathematical Sciences · Members",
           "https://www.cityu.edu.hk/rcms/member.htm"
+        ],
+        [
+          "Centre for Nature-Inspired Engineering · Staff",
+          "https://www.cityu.edu.hk/cnie/stafflist.htm"
         ],
         [
           "Department of Computer Science · Academic Staff",
@@ -7314,6 +7334,10 @@
           "https://www.hkias.cityu.edu.hk/en/our-people/senior-fellows"
         ],
         [
+          "Hong Kong Institute for Advanced Study · Visiting Fellows",
+          "https://www.hkias.cityu.edu.hk/en/our-people/hkias-visiting-fellows"
+        ],
+        [
           "Department of Mechanical Engineering · Academic Staff",
           "https://www.cityu.edu.hk/en/mne/people/academic-staff"
         ],
@@ -7332,6 +7356,18 @@
         [
           "Department of Mathematics · Faculty Members (English)",
           "https://www.cityu.edu.hk/en/ma/about-us/ma-academic-faculty"
+        ],
+        [
+          "School of Creative Media · Faculty",
+          "https://www.scm.cityu.edu.hk/people/faculty"
+        ],
+        [
+          "Department of Systems Engineering · Academic Staff",
+          "https://www.cityu.edu.hk/sye/stafflist.htm"
+        ],
+        [
+          "Department of Computer Science · Computer Vision",
+          "https://www.cs.cityu.edu.hk/en/research/research-areas/computer-vision"
         ]
       ],
       "checkedAt": "2026-11-29"
@@ -22206,6 +22242,10 @@
         {
           "title": "From Extrinsic to Intrinsic: Geodesic-Guided Representation Learning for 3D Geometric Data",
           "url": "https://proceedings.mlr.press/v306/zhao26p.html"
+        },
+        {
+          "title": "PUGeo-Net: A Geometry-centric Network for 3D Point Cloud Upsampling",
+          "url": "https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123640732.pdf"
         }
       ],
       "directoryEvidence": [
