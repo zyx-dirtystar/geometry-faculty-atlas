@@ -10151,7 +10151,7 @@
     {
       "id": "birmingham",
       "coverage": "sample",
-      "coverageNote": "已解析 2/7 个登记来源，0 条任职或方向待核。 已收录 11 位学者，个人主页 1、CV 0、指标 0。 获取可访问的数学系 81 人、物理天文 79 人、计算机 94 人完整公开学术名册。数学全表与几何及数学物理、代数小组对照，补 Calabi–Yau、孤立磁单极子、稳定性条件、辛几何及曲率流等。Sfondrini 已从 Padova 休假并任 Birmingham 正教授。2026-11-29 具名资料确认 Constantin 在 Birmingham 与 Oxford 同时任职。物理、计算机及相关工程名册已取得，待逐项复核具体研究和任职。",
+      "coverageNote": "已解析 2/10 个登记来源，0 条任职或方向待核。 已收录 19 位学者，个人主页 6、CV 3、指标 0。 数学 81、物理天文 79、计算机 94 现任名册已全分页对照，代数、几何与数学物理、理论物理、引力及计算机方向均开展复核。补入时空几何、量子曲率、曲率曲面重建和机械工程离散微分几何。电子工程读完 6 页。机械和土木当前官网只显示若干职级、管理及荣休记录，科研门户拒绝全名单；持续查各相关研究团队，暂保留校级部分对账。",
       "rosterLinks": [
         [
           "Geometry and Mathematical Physics",
@@ -10162,8 +10162,16 @@
           "https://www.birmingham.ac.uk/research/centres-institutes/research-in-mathematics/geometry-and-mathematical-physics-research-group/staff"
         ],
         [
+          "Civil Engineering · 部门公开人员入口",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/civil-engineering/staff"
+        ],
+        [
           "School of Computer Science · Academic staff",
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/computer-science/people/academic"
+        ],
+        [
+          "Electronic, Electrical and Systems Engineering · Department listing",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/electronic-electrical-systems-engineering/people"
         ],
         [
           "Our staff and students - University of Birmingham",
@@ -10176,6 +10184,10 @@
         [
           "数学系或所属学院人员入口",
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/mathematics/people/academic"
+        ],
+        [
+          "Mechanical Engineering · 部门公开人员入口",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/mechanical-engineering/staff"
         ],
         [
           "School of Physics and Astronomy · Academic staff",
@@ -16505,6 +16517,49 @@
       "recordStatus": "directory"
     },
     {
+      "id": "f-nur-unal",
+      "name": "F. Nur Ünal",
+      "aliases": [
+        "F Nur Unal",
+        "Nur Ünal",
+        "Nur Unal"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Assistant Professor and Royal Society University Research Fellow",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/physics/unal-nur",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.tcm.phy.cam.ac.uk/~fnu20/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.tcm.phy.cam.ac.uk/~fnu20/index_cv.html",
+      "cvType": "本人公开 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of non-Abelian Berry curvature and quantum metrics of vector bundles in multi-gap lattices",
+          "url": "https://arxiv.org/abs/2511.03894"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "fabrizio-del-monte",
       "name": "Fabrizio Del Monte",
       "aliases": [],
@@ -16539,6 +16594,164 @@
         {
           "text": "Algebraic geometry and differential geometry of Bridgeland stability, Donaldson–Thomas invariants, elliptic curves and symplectic structures on monodromy spaces",
           "url": "https://doi.org/10.1088/1751-8121/acdc6c"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "geraint-pratten",
+      "name": "Geraint Pratten",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Assistant Professor and Royal Society University Research Fellow",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/physics/pratten-geraint",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of rotating and binary black-hole spacetimes and post-Newtonian spin dynamics",
+          "url": "https://arxiv.org/abs/2606.24432"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gregorio-carullo",
+      "name": "Gregorio Carullo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Assistant Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/physics/carullo-gregorio",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Kerr–Newman spacetimes, metric perturbations and black-hole ringdown",
+          "url": "https://arxiv.org/abs/2109.13961"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hannah-price",
+      "name": "Hannah Price",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Professor of Theoretical Physics",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/physics/price-hannah",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "topological structures in synthetic quantum lattices"
+      ],
+      "homepage": "https://hannahmprice.com/research/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://hannahmprice.com/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Berry curvature, Berry connections and geometric/topological structures in synthetic quantum lattices",
+          "url": "https://arxiv.org/abs/1112.5616"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jinming-duan",
+      "name": "Jinming Duan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Computer Science",
+          "title": "Lecturer in Artificial Intelligence in Medicine",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/computer-science/academic-staff/duan-jinming",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://j-duan.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://j-duan.github.io/uploads/DuanCV.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curvature-dependent variational surface reconstruction and level-set shape models",
+          "url": "https://j-duan.github.io/publication/point-cloud/PointCloud.pdf"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -16584,6 +16797,48 @@
       "recordStatus": "directory"
     },
     {
+      "id": "mark-dennis",
+      "name": "Mark Dennis",
+      "aliases": [
+        "Mark R. Dennis",
+        "Mark R Dennis"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Professor of Theoretical Physics",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/physics/dennis-mark",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://markrdennis.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://markrdennis.com/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of wave fields and geometric phases, polarization geometry and knotted optical nodal curves",
+          "url": "https://markrdennis.com/publications/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "michel-van-garrel",
       "name": "Michel van Garrel",
       "aliases": [],
@@ -16622,6 +16877,89 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mingchao-liu",
+      "name": "Mingchao Liu",
+      "aliases": [
+        "刘明超"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "Department of Mechanical Engineering",
+          "title": "Assistant Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/mechanical/liu-mingchao",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://mingchaoliu.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://mingchaoliu.com/cv/",
+      "cvType": "本人公开 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and discrete differential geometry of elastic filaments, flexible structures, curvature and shape morphing",
+          "url": "https://doi.org/10.1115/1.4069025"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "patricia-schmidt",
+      "name": "Patricia Schmidt",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Associate Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/physics/schmidt-patricia",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "Differential geometry and mathematical relativity of precessing",
+        "spinning binary black holes and spacetime scattering dynamics"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and mathematical relativity of precessing/spinning binary black holes and spacetime scattering dynamics",
+          "url": "https://arxiv.org/abs/2606.24432"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
