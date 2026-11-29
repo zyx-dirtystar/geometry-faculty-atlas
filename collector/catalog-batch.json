@@ -11415,7 +11415,7 @@
     {
       "id": "waseda",
       "coverage": "sample",
-      "coverageNote": "已解析 9/11 个登记来源，9 条任职或方向待核。 已收录 9 位学者，个人主页 6、CV 1、指标 0。 核对数学系日文页，补录数学应用数理研究科 60 条、数学教育系 14 条、应用数理 13 条及数物科学拠点现任与荣休 19 条。教授组名与个人专长分开。联合研究点的访问、研究员工和各个交叉人员专长继续核对。 数物科学拠点余下分栏补核 1 位研究员、6 位有结束时间的联合任职、12 位历史访问与 19 位历史成员。 跨校核对独立早稻田高等研究所 2026-09 人事档，补 Alexander Henry Stokes 的有理曲面、吹起和差分方程几何成果。",
+      "coverageNote": "已解析 9/11 个登记来源，0 条任职或方向待核。 已收录 16 位学者，个人主页 11、CV 1、指标 0。 核对数学系日文页，补录数学应用数理研究科 60 条、数学教育系 14 条、应用数理 13 条及数物科学拠点现任与荣休 19 条。教授组名与个人专长分开。联合研究点的访问、研究员工和各个交叉人员专长继续核对。 数物科学拠点余下分栏补核 1 位研究员、6 位有结束时间的联合任职、12 位历史访问与 19 位历史成员。 跨校核对独立早稻田高等研究所 2026-09 人事档，补 Alexander Henry Stokes 的有理曲面、吹起和差分方程几何成果。 2026-11-29 沿用系数学、数学教育、数物中心和应用数理的完整旧名册，复对当期日英教师、2026 指导手册和高等研究所在任入口。补录七人，覆盖复几何、双曲几何、有理点、奇异簇、Dirac 结构、Hessenberg 簇和仿射几何。区分已荣休的 Guest、动力系统及通讯。跨院和较新的校级科研项目尚有范围待核。",
       "rosterLinks": [
         [
           "基幹理工学部 · 应用数理学科",
@@ -88009,6 +88009,47 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-e4aba3886dff",
+      "name": "吉村 浩明",
+      "aliases": [
+        "Hiroaki Yoshimura"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Applied Mechanics and Aerospace Engineering",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100000339_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.yoshimura.mech.waseda.ac.jp/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Dirac structures, symplectic and Poisson geometry, variational geometry and geometric mechanics",
+          "url": "https://doi.org/10.1016/j.geomphys.2026.106021"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "person-ae88e7b05e90",
       "name": "大仁田 義裕",
       "aliases": [
@@ -88062,6 +88103,130 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-6f2a275e75a4",
+      "name": "大本 亨",
+      "aliases": [
+        "Toru Ohmoto"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Pure and Applied Mathematics",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100003456_en.html?k=2023",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/applied-singularity-theory",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of singular varieties and characteristic classes, enumerative geometry, Thom polynomials and holomorphic maps",
+          "url": "https://arxiv.org/abs/math/0407348"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-5dc4181054d4",
+      "name": "安福 悠",
+      "aliases": [
+        "Yu Yasufuku"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Mathematics, School of Education",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100004012_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://prj-edu-math.w.waseda.jp/professors/yasufuku.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Diophantine and rational points on varieties and arithmetic dynamics",
+          "url": "https://doi.org/10.1017/S0305004124000392"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-abd78642380b",
+      "name": "小森 洋平",
+      "aliases": [
+        "Yohei Komori"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Mathematics, School of Education",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100001141_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ykomori.w.waseda.jp/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry of hyperbolic manifolds and polyhedra, Kleinian groups and circle packings",
+          "url": "https://ykomori.w.waseda.jp/Aichi2024-komori.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "person-83ac392ee9ae",
       "name": "川邊 大貴",
       "aliases": [
@@ -88106,6 +88271,47 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-b048ccc20223",
+      "name": "工藤 陸",
+      "aliases": [
+        "Riku Kudo"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Pure and Applied Mathematics",
+          "title": "Assistant Professor (fixed-term)",
+          "url": "https://www.math.sci.waseda.ac.jp/math/gsdpstaff/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of affine surfaces, principal additive-group bundles, isomorphic cylinders and Zariski cancellation",
+          "url": "https://kaji.w.waseda.jp/DoctorThesis/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -88159,6 +88365,88 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-78a069711e04",
+      "name": "村上 順",
+      "aliases": [
+        "Jun Murakami"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Pure and Applied Mathematics",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100000564_en.html?k=2023",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://murakami.w.waseda.jp",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and hyperbolic geometry of tetrahedra and polyhedra, volume formulae, and quantum invariants",
+          "url": "https://arxiv.org/abs/1409.3355"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-31562056591a",
+      "name": "村井 聡",
+      "aliases": [
+        "Satoshi Murai"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Mathematics, School of Education",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100001615_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Hessenberg subvarieties of flag varieties, cohomology rings, and algebraic combinatorics of hyperplane arrangements",
+          "url": "https://waseda.elsevierpure.com/en/publications/hessenberg-varieties-and-algebraic-combinatorics-of-hyperplane-ar/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
