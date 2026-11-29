@@ -11823,11 +11823,23 @@
     {
       "id": "nottingham",
       "coverage": "sample",
-      "coverageNote": "已解析 1/6 个登记来源，70 条任职或方向待核。 已收录 16 位学者，个人主页 13、CV 4、指标 4。 已核对英国数学学院按任职类别列出的 180 人名册、具名个人档与几何、代数算术和重力研究组。补入有相应几何成果的教员并记录已转 Warwick 的旧成员。英国相关院系和宁波及马来西亚校区仍需比对。",
+      "coverageNote": "已解析 1/13 个登记来源，6 条任职或方向待核。 已收录 21 位学者，个人主页 14、CV 4、指标 4。 核对英国数学 180、物理天文 168、计算机 205、工程 494 人的分类名册，宁波数学 17、计算机 40、电子 28 人和马来西亚数学计算机 32 人名册。已合并同校跨院任职。仍需核对剩余少数数学研究档及海外工程、重力中心名单。",
       "rosterLinks": [
         [
           "Algebra, Arithmetic, and their Geometries",
           "https://www.nottingham.ac.uk/mathematics/research/algebra-arithmetic-and-their-geometries.aspx"
+        ],
+        [
+          "School of Computer Science",
+          "https://www.nottingham.ac.uk/computerscience/people/index.aspx"
+        ],
+        [
+          "Ningbo · Electrical and Electronic Engineering",
+          "https://www.nottingham.edu.cn/en/Science-Engineering/Department/EEE/People.aspx?STFPageIndex=1"
+        ],
+        [
+          "Faculty of Engineering",
+          "https://www.nottingham.ac.uk/engineering/people/index.aspx"
         ],
         [
           "Geometry and Symmetry",
@@ -11838,12 +11850,28 @@
           "https://www.nottingham.ac.uk/mathematics/research/gravity.aspx"
         ],
         [
+          "Malaysia · Computer and Mathematical Sciences",
+          "https://www.nottingham.edu.my/computer-mathematical-sciences/People/"
+        ],
+        [
           "School of Mathematical Sciences · Full categorized staff listing",
           "https://www.nottingham.ac.uk/mathematics/people/index.aspx"
         ],
         [
           "数学科学学院个人主页索引",
           "https://www.maths.nottingham.ac.uk/personal/"
+        ],
+        [
+          "Ningbo · Mathematical Sciences",
+          "https://www.nottingham.edu.cn/en/Science-Engineering/Department/MS/People.aspx?STFPageIndex=1"
+        ],
+        [
+          "Ningbo · Computer Science",
+          "https://www.nottingham.edu.cn/en/Science-Engineering/Department/CS/People.aspx?STFPageIndex=1"
+        ],
+        [
+          "School of Physics and Astronomy",
+          "https://www.nottingham.ac.uk/physics/people/index.aspx"
         ],
         [
           "School of Mathematical Sciences · Staff Listing",
@@ -51053,6 +51081,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "hayk-mikayelyan",
+      "name": "Hayk Mikayelyan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences, Ningbo campus",
+          "title": "Head of School of Mathematical Sciences, Associate Professor in Applied Mathematics",
+          "url": "https://www.nottingham.edu.cn/en/science-engineering/people/profile.aspx?id=31ef8830-e7aa-4246-a6e6-e66b45df66e7&language=en-GB",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis of free boundaries and free discontinuities, minimal cones",
+          "url": "https://people.kth.se/~henriksh/Henriks_page/research-papers/paper58.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ian-dryden",
       "name": "Ian Dryden",
       "aliases": [],
@@ -51359,6 +51426,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "luis-figueredo",
+      "name": "Luis Figueredo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Computer Science",
+          "title": "Assistant Professor in Assistive Robotics",
+          "url": "https://www.nottingham.ac.uk/computerscience/people/luis.figueredo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.luisfigueredo.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://nottingham-repository.worktribe.com/person/24390876/luis-figueredo/outputs",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, rigid-motion groups, dual-quaternion geometry and geometric control",
+          "url": "https://arxiv.org/abs/2402.05037"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matthias-kurzke",
+      "name": "Matthias Kurzke",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://www.nottingham.ac.uk/mathematics/people/matthias.kurzke",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.nottingham.ac.uk/mathematics/people/matthias.kurzke#lookup-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis of vortices, boundary curvature and variational singularities",
+          "url": "https://www.crm.cat/the-mathematics-behind-the-three-crm-lectures-at-icm-2026/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "michael-tretyakov",
       "name": "Michael Tretyakov",
       "aliases": [],
@@ -51392,6 +51537,46 @@
         {
           "text": "Differential geometry, symplectic integrators, constrained dynamics and manifold-valued stochastic differential equations",
           "url": "https://www.nottingham.ac.uk/mathematics/people/michael.tretyakov"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paul-saffin",
+      "name": "Paul Saffin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Physics and Astronomy",
+          "title": "Professor of Physics",
+          "url": "https://www.nottingham.ac.uk/physics/people/paul.saffin",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and Complex geometry, conifold transitions, compactified metrics and geometric dynamics",
+          "url": "https://nottingham-repository.worktribe.com/person/231258/paul-saffin/outputs?Organisation=Physics+and+Astronomy+Dept&Type=Journal+Article&page=4"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -51482,7 +51667,7 @@
       "affiliations": [
         {
           "schoolId": "nottingham",
-          "department": "School of Mathematical Sciences",
+          "department": "School of Mathematical Sciences and School of Physics and Astronomy",
           "title": "Professor of Gravitational Physics, Head of Section Mathematical Physics",
           "url": "https://www.nottingham.ac.uk/mathematics/people/thomas.sotiriou",
           "type": "primary",
@@ -51509,6 +51694,45 @@
         {
           "text": "Differential geometry, spacetime geometry, horizons, curvature and metric-affine gravitation",
           "url": "https://www.maths.nottingham.ac.uk/personal/pmzts/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "vladimir-toussaint",
+      "name": "Vladimir Toussaint",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nottingham",
+          "department": "School of Mathematical Sciences, Ningbo campus",
+          "title": "Assistant Professor (Lecturer)",
+          "url": "https://www.nottingham.edu.cn/en/science-engineering/people/profile.aspx?id=6aa8e0b8-5f9b-4ea2-b065-17971bc54b6f&language=en-GB",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Lorentzian geometry of locally de Sitter space-times and conformal coordinates",
+          "url": "https://doi.org/10.1103/PhysRevD.109.025007"
         }
       ],
       "checkedAt": "2026-11-29",
