@@ -8243,7 +8243,7 @@
     {
       "id": "iit-kharagpur",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，2 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 0、指标 0。 已查院系 Faculty 入口、官方科研概况、继续教育项目与院系内部实验室。科研概况列 37 名教师但未具名，实验室名单仅覆盖该组，两条线索均无法覆盖院系全量方向。已核对一位代数几何研究者。",
+      "coverageNote": "已解析 1/8 个登记来源，2 条任职或方向待核。 已收录 13 位学者，个人主页 6、CV 6、指标 0。 已查院系 Faculty 入口、官方科研概况、继续教育项目与院系内部实验室。科研概况列 37 名教师但未具名，实验室名单仅覆盖该组，两条线索均无法覆盖院系全量方向。已核对一位代数几何研究者。 2026-11-29 通过本校个人档案的 Faculty 侧栏补出数学 40 人及物理 47 人两份具名完整索引，补入已确认的代数簇、拟复结构、极小曲面、Poisson 几何和相对论曲率方向。数学、物理、CSE、机械工程总入口的命令行 HTTPS 连接失败，官方索引中的部分单人档仍可读。当前仍需核对部分个人研究、计算／工程方向，以及理论研究中心 26 位联属名册（中心入口超时）；保留校级待核。 Swanand Ravindra Khare 的矩阵流形数值优化和代数几何研讨班需要进一步区分独立几何研究与常规工具。",
       "rosterLinks": [
         [
           "Department of Mathematics · Faculty & areas of research",
@@ -8254,12 +8254,28 @@
           "https://sil.iitkgp.ac.in/members_faculty.html"
         ],
         [
+          "Mathematics · convex algebraic geometry workshop organisers",
+          "https://erp.iitkgp.ac.in/CEP/courses.htm"
+        ],
+        [
+          "Centre for Theoretical Studies · appointments and scope",
+          "https://www.iitkgp.ac.in/department/TS"
+        ],
+        [
           "Indian Institute of Technology Kharagpur ／",
           "https://www.iitkgp.ac.in/department/MA/faculty/ma-prateep"
         ],
         [
+          "Mathematics · all 40 sidebar faculty names",
+          "https://www.iitkgp.ac.in/department/MA/faculty/ma-priya"
+        ],
+        [
           "数学系（院系入口）",
           "https://www.iitkgp.ac.in/department/MA"
+        ],
+        [
+          "Physics · all 47 sidebar faculty names",
+          "https://www.iitkgp.ac.in/department/PH/faculty/ph-jyoti"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -35763,15 +35779,173 @@
       "recordStatus": "directory"
     },
     {
+      "id": "apurba-das",
+      "name": "Apurba Das",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor Grade-I",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-apurbadas348",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/apurbadas348math/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Poisson–Nijenhuis groupoids, multiplicative Nambu structures and Lie algebroids",
+          "url": "https://arxiv.org/abs/1709.08168"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "arindam-banerjee",
+      "name": "Arindam Banerjee",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor Grade-I",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-123.arindam",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/arindambanerjeeiitkgp",
+      "homepageStatus": null,
+      "cvUrl": "https://www.iitkgp.ac.in/assets/bio_sketch/MjEwMTM%3D.pdf",
+      "cvType": "具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and commutative algebra of homogeneous ideals, symbolic powers and complete intersection varieties",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-123.arindam"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "bappaditya-bhowmik",
+      "name": "Bappaditya Bhowmik",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-bappaditya",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "quasiconformal maps in complex analysis"
+      ],
+      "homepage": "https://sites.google.com/site/bappadity1abhowmik/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.iitkgp.ac.in/assets/bio_sketch/MTMwMjk%3D.pdf",
+      "cvType": "具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/site/bappadity1abhowmik/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of minimal surfaces and Gaussian curvature via harmonic mappings; quasiconformal maps in complex analysis",
+          "url": "https://doi.org/10.1080/17476933.2025.2519490"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "debapriya-biswas",
+      "name": "Debapriya Biswas",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-priya",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://facweb.iitkgp.ac.in/~debapriya/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://facweb.iitkgp.ac.in/~debapriya/publications-db.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Möbius actions and geometric invariants of SL(2,R) homogeneous spaces",
+          "url": "https://imi.pmf.kg.ac.rs/kjm/pub/kjom456/kjm_45_6-7.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "husney-parvez-sarwar",
       "name": "Husney Parvez Sarwar",
       "aliases": [],
       "affiliations": [
         {
           "schoolId": "iit-kharagpur",
-          "department": "数学系",
+          "department": "Department of Mathematics",
           "title": "Associate Professor",
-          "url": "https://erp.iitkgp.ac.in/CEP/courses.htm",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-parvez",
           "type": "primary",
           "checkedAt": "2026-11-24"
         }
@@ -35799,6 +35973,320 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jyotirmoy-bhattacharya",
+      "name": "Jyotirmoy Bhattacharya",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Physics",
+          "title": "Assistant Professor Grade-I",
+          "url": "https://www.iitkgp.ac.in/department/PH/faculty/ph-jyoti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://inspirehep.net/authors/1051101",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of anti-de Sitter spacetimes, minimal-volume surfaces and dynamical black-hole horizons",
+          "url": "https://arxiv.org/abs/1912.11030"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kamal-lochan-panigrahi",
+      "name": "Kamal Lochan Panigrahi",
+      "aliases": [
+        "Kamal L. Panigrahi"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Physics",
+          "title": "Professor",
+          "url": "https://www.iitkgp.ac.in/department/PH/faculty/ph-panigrahi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.iitkgp.ac.in/assets/bio_sketch/MDkwNDU%3D.pdf",
+      "cvType": "具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of integrable deformations of anti-de Sitter metrics and string solutions on curved spaces",
+          "url": "https://arxiv.org/abs/1503.07447"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mousumi-mandal",
+      "name": "Mousumi Mandal",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-mousumi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Local algebraic geometry of tangent cones, Hilbert functions and commutative algebra",
+          "url": "https://arxiv.org/abs/1402.2756"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "prateep-chakraborty",
+      "name": "Prateep Chakraborty",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor Grade-I",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-prateep",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and topology of almost complex structures, and maps between complex Grassmann manifolds",
+          "url": "https://www.isibang.ac.in/~statmath/eprints/2015/4.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ramakrishna-nanduri",
+      "name": "Ramakrishna Nanduri",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-nanduri",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/ramakrishna-nanduri/home",
+      "homepageStatus": null,
+      "cvUrl": "https://iitkgp2.broadwayinfotech.net.au/assets/bio_sketch/MTQwMTk%3D.pdf",
+      "cvType": "具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/view/ramakrishna-nanduri/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Schubert varieties, free divisors in the projective plane and toric ideals",
+          "url": "https://sites.google.com/view/ramakrishna-nanduri/publications"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sandipan-sengupta",
+      "name": "Sandipan Sengupta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Physics",
+          "title": "Associate Professor",
+          "url": "https://www.iitkgp.ac.in/department/PH/faculty/ph-sandipan",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://iitkgp2.broadwayinfotech.net.au/assets/bio_sketch/MTYwODE%3D.pdf",
+      "cvType": "具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of vacuum spacetimes, degenerate tetrads, curvature forms, and geodesics",
+          "url": "https://arxiv.org/abs/1805.03035"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sayan-kar",
+      "name": "Sayan Kar",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Physics",
+          "title": "Professor",
+          "url": "https://www.iitkgp.ac.in/department/PH/faculty/ph-sayan",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.iitkgp.ac.in/assets/bio_sketch/OTgwNDY%3D.pdf",
+      "cvType": "具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "结合院系具名档案和本人公开研究资料核对方向。可见论文入口尚无已核对作者身份与口径的合计值。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian metrics, geometric flows including Ricci flow, and wormhole spacetimes",
+          "url": "https://arxiv.org/abs/2411.09202"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "soumitra-ghara",
+      "name": "Soumitra Ghara",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "iit-kharagpur",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor Grade-I",
+          "url": "https://www.iitkgp.ac.in/department/MA/faculty/ma-soumitra",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已读本校单人档和具名论文。未在这两个入口找到直接可采用的完整论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of Hermitian holomorphic vector bundles, their curvature, and Cowen–Douglas operators",
+          "url": "https://arxiv.org/abs/2202.02402"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
