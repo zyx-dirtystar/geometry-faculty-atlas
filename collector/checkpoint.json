@@ -11042,6 +11042,36 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "montreal-cirget-b109",
+      "school": "montreal",
+      "url": "https://cirget.uqam.ca/fr/membres.html",
+      "label": "CIRGET · regular members with Université de Montréal appointments",
+      "status": "reference",
+      "count": 4,
+      "checked_at": "2026-11-29",
+      "note": "跨校中心常驻 26 名；单列本校四位，其他学校按名单主聘。研究人员与博士后另对照人事，中心成员身份本身不默认教师。"
+    },
+    {
+      "id": "montreal-cs-b109",
+      "school": "montreal",
+      "url": "https://diro.umontreal.ca/repertoire-departement/professeurs/",
+      "label": "DIRO · corps professoral régulier",
+      "status": "reference",
+      "count": 50,
+      "checked_at": "2026-11-29",
+      "note": "50 张现任教师卡，筛查曲面及几何建模、数值、量子和机器人方向。"
+    },
+    {
+      "id": "montreal-emer-b109",
+      "school": "montreal",
+      "url": "https://dms.umontreal.ca/fr/plan-du-site/articles/francais/repertoire-du-departement/professeurs-emerite-et-retraite",
+      "label": "Mathématiques et statistique · professeurs émérites et retraités",
+      "status": "reference",
+      "count": 35,
+      "checked_at": "2026-11-29",
+      "note": "退任与荣誉名册完整 35 卡，单独对照历史人事与当前资格。"
+    },
+    {
       "id": "montreal-full-audit-source",
       "school": "montreal",
       "url": "https://dms.umontreal.ca/en/research/research-interests/geometry-and-topology",
@@ -11050,6 +11080,36 @@
       "count": 3,
       "checked_at": "2026-11-23",
       "note": ""
+    },
+    {
+      "id": "montreal-gravity-b109",
+      "school": "montreal",
+      "url": "https://phys.umontreal.ca/english/research/research-interests/experts/ex/General%20relativity%20and%20gravitation/",
+      "label": "Physique · general relativity and mathematical physics experts",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-29",
+      "note": "引力方向索引列两名。与独立人事目录互证实职及联属类别，理论物理其他分栏仍需仔细对照。"
+    },
+    {
+      "id": "montreal-math-b109",
+      "school": "montreal",
+      "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/",
+      "label": "Mathématiques et statistique · corps professoral régulier",
+      "status": "reference",
+      "count": 34,
+      "checked_at": "2026-11-29",
+      "note": "法语正规教授全表，恢复页面实际展示 34 人。含一张无链接的 Leonid Rybnikov 卡，另从校域具名页校验。逐人对照研究专题、CV 和跨校成员。"
+    },
+    {
+      "id": "montreal-phys-b109",
+      "school": "montreal",
+      "url": "https://phys.umontreal.ca/repertoire-departement/professeurs/",
+      "label": "Physique · corps professoral régulier",
+      "status": "reference",
+      "count": 32,
+      "checked_at": "2026-11-29",
+      "note": "32 张现任教授卡。引力、数学物理及量子相邻方向分别与研究组和论文核对。"
     },
     {
       "id": "montreal-qs-roster",
@@ -520840,58 +520900,6 @@
         "homepage": "",
         "cv": "",
         "publications": "https://dmaclagan.warwick.ac.uk/papers/papers.html",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://dms.umontreal.ca/en/",
-      "cache_id": "profile-f5ba39c29d449e17",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://dms.umontreal.ca/en/departmental-directory/professors/portrait/cornea",
-      "cache_id": "profile-db384eb4b6567a12",
-      "status": "parsed",
-      "record": {
-        "research": "Geometry Topology Symplectic topology Lagrangian submanifold Floer homology",
-        "homepage": "https://dms.umontreal.ca/en/",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://dms.umontreal.ca/en/departmental-directory/professors/portrait/iossif",
-      "cache_id": "profile-6438a73eca78f724",
-      "status": "parsed",
-      "record": {
-        "research": "Geometry Topology Analysis and probability",
-        "homepage": "https://dms.umontreal.ca/en/",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://dms.umontreal.ca/en/departmental-directory/professors/portrait/shelukhin",
-      "cache_id": "profile-08ee52470adb6715",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "https://dms.umontreal.ca/en/",
-        "cv": "",
-        "publications": "",
         "checked_at": "2026-11-24"
       },
       "checked_at": "2026-11-24"

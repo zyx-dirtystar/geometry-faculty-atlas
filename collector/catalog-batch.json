@@ -6943,7 +6943,7 @@
     {
       "id": "montreal",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，3 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 0。 已查院系教授名册和研究方向索引，以及 CRM／CIRGET 跨校人员。按个人任职与 CV 核对研究者归属。跨校小组参与身份和其他专长仍待核。",
+      "coverageNote": "已解析 1/10 个登记来源，0 条任职或方向待核。 已收录 15 位学者，个人主页 13、CV 7、指标 0。 已查院系教授名册和研究方向索引，以及 CRM／CIRGET 跨校人员。按个人任职与 CV 核对研究者归属。跨校小组参与身份和其他专长仍待核。 2026-11-29 核到数学与统计 34 位正规教授和 35 位退任及荣誉、物理 32 位和 DIRO 50 位现任，同时对照 CIRGET 全名册的四位本校常驻、CRM 中心、物理引力和数学物理分栏。新增当前教授涵盖辛几何、拟黎曼曲率、Teichmüller 空间、代数模空间、时空及曲面映射。对照荣誉、访问与博士后档，保留各角色出处。院系联聘、CRM 独立研究级职务、Courtois 和其他跨院理论及工程分组尚需核全。",
       "rosterLinks": [
         [
           "Centre interuniversitaire · CIRGET membres",
@@ -6954,8 +6954,32 @@
           "https://www.crmath.ca/a-propos/repertoire/"
         ],
         [
+          "CIRGET · regular members with Université de Montréal appointments",
+          "https://cirget.uqam.ca/fr/membres.html"
+        ],
+        [
+          "DIRO · corps professoral régulier",
+          "https://diro.umontreal.ca/repertoire-departement/professeurs/"
+        ],
+        [
+          "Mathématiques et statistique · professeurs émérites et retraités",
+          "https://dms.umontreal.ca/fr/plan-du-site/articles/francais/repertoire-du-departement/professeurs-emerite-et-retraite"
+        ],
+        [
           "Geometry and topology",
           "https://dms.umontreal.ca/en/research/research-interests/geometry-and-topology"
+        ],
+        [
+          "Physique · general relativity and mathematical physics experts",
+          "https://phys.umontreal.ca/english/research/research-interests/experts/ex/General%20relativity%20and%20gravitation/"
+        ],
+        [
+          "Mathématiques et statistique · corps professoral régulier",
+          "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/"
+        ],
+        [
+          "Physique · corps professoral régulier",
+          "https://phys.umontreal.ca/repertoire-departement/professeurs/"
         ],
         [
           "数学与统计系教授名录",
@@ -46260,6 +46284,212 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrew-granville",
+      "name": "Andrew Granville",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur titulaire",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/andrew",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://dms.umontreal.ca/~andrew/Web.HomePage.pdf",
+      "homepageStatus": null,
+      "cvUrl": "https://dms.umontreal.ca/~andrew/shortcv.html",
+      "cvType": "本人公开学术履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://dms.umontreal.ca/~andrew/AllPublic.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of rational and integral points on quadratic twists of elliptic and hyperelliptic curves",
+          "url": "https://academic.oup.com/imrn/article-abstract/doi/10.1093/imrn/rnm027/670466"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "dmitry-faifman",
+      "name": "Dmitry Faifman",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur adjoint",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/faifmand",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "tel-aviv",
+          "department": "Department of Theoretical Mathematics",
+          "title": "Senior Lecturer",
+          "url": "https://english.tau.ac.il/profile/faifmand",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/faifmand/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/site/faifmand/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Finsler and pseudo-Riemannian manifolds, integral geometry and curvature measures",
+          "url": "https://arxiv.org/abs/2009.02230"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "dylan-cant",
+      "name": "Dylan Cant",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur adjoint",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/cantd",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://dylancant.ca/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://dylancant.ca/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic and contact manifolds, symplectic cohomology and Floer theory",
+          "url": "https://arxiv.org/abs/2410.03914"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "egor-shelukhin",
+      "name": "Egor Shelukhin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur titulaire",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/shelukhin",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "Differential geometry of symplectic and contact manifolds",
+        "Hamiltonian diffeomorphisms and symplectic rigidity"
+      ],
+      "homepage": "https://sites.google.com/site/egorshel/introduction",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/site/egorshel/research-interests",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic and contact manifolds; Hamiltonian diffeomorphisms and symplectic rigidity",
+          "url": "https://cirget.uqam.ca/fr/membres.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "iosif-polterovich",
+      "name": "Iosif Polterovich",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur titulaire",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/iossif",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://dms.umontreal.ca/~iossif/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://dms.umontreal.ca/~iossif/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and spectral geometry of Riemannian manifolds, Laplace and Steklov eigenvalues",
+          "url": "https://dms.umontreal.ca/~iossif/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "jake-levinson",
       "name": "Jake Levinson",
       "aliases": [],
@@ -46296,6 +46526,375 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jing-ren",
+      "name": "Jing Ren",
+      "aliases": [
+        "REN Jing"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département d’informatique et de recherche opérationnelle",
+          "title": "Professeure adjointe",
+          "url": "https://diro.umontreal.ca/repertoire-departement/professeurs/professeur/in/in39302/sg/Jing%20Ren/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ren-jing.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://ren-jing.com/files/cv.pdf",
+      "cvType": "本人公开学术履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://ren-jing.com/#publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "本人主页直链 Google Scholar rA4B6KgAAAAJ，经本次请求未取得可阅读的作者指标。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Discrete differential geometry of surface correspondence, local metric distortion, surface maps and geometric shape processing",
+          "url": "https://ren-jing.com/#publications"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "juan-margalef-bentabol",
+      "name": "Juan Margalef Bentabol",
+      "aliases": [
+        "Juan Margalef-Bentabol"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur adjoint",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/margalef",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://scala.uc3m.es/juanmargalef/",
+      "homepageStatus": null,
+      "cvUrl": "https://scala.uc3m.es/juanmargalef/",
+      "cvType": "本人主页 Short CV 分栏",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric mechanics of classical field theories; covariant phase space, symplectic structures and Lorentzian metrics",
+          "url": "https://arxiv.org/abs/2008.01842"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "leonid-rybnikov",
+      "name": "Leonid Rybnikov",
+      "aliases": [
+        "Leonid G. Rybnikov"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur agrégé",
+          "url": "https://dms.umontreal.ca/repertoire-departement/professeurs/portrait/rybnikov",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of moduli spaces of stable rational curves, Hilbert schemes, affine Grassmannians and quantization",
+          "url": "https://arxiv.org/abs/2507.12829"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "manu-paranjape",
+      "name": "Manu Paranjape",
+      "aliases": [
+        "Manu B. Paranjape",
+        "Manu B Paranjape"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de physique",
+          "title": "Professeur titulaire",
+          "url": "https://phys.umontreal.ca/repertoire-departement/professeurs/professeur/in/in15409/sg/Manu%20Paranjape/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.lps.umontreal.ca/webpages/manu.paranjape.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "加拿大物理学会公开页为叙述式简介，校方研究组主页暂未找到显式 CV。",
+      "publicationsUrl": "https://www.lps.umontreal.ca/en/pubprofile/manu-paranjape",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian spacetimes, de Sitter metrics and gravitating junctions",
+          "url": "https://arxiv.org/abs/1910.01774"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matilde-lalin",
+      "name": "Matilde Lalín",
+      "aliases": [
+        "Matilde Lalin",
+        "Matilde N. Lalín"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeure titulaire",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/mlalin",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://dms.umontreal.ca/~mlalin/",
+      "homepageStatus": null,
+      "cvUrl": "https://dms.umontreal.ca/~mlalin/CV.pdf",
+      "cvType": "本人公开学术履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://dms.umontreal.ca/~mlalin/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of elliptic and hyperelliptic curves, Mahler measure and special values of L-functions",
+          "url": "https://dms.umontreal.ca/~mlalin/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "maxime-fortier-bourque",
+      "name": "Maxime Fortier Bourque",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur agrégé",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/fortierboum",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [
+        "Complex geometry of Riemann surfaces and Teichmüller spaces",
+        "hyperbolic geometry and conformal embeddings"
+      ],
+      "homepage": "https://dms.umontreal.ca/~fortierboum/",
+      "homepageStatus": null,
+      "cvUrl": "https://dms.umontreal.ca/~fortierboum/CV_MFBourque.pdf",
+      "cvType": "本人公开学术履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://dms.umontreal.ca/~fortierboum/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of Riemann surfaces and Teichmüller spaces; hyperbolic geometry and conformal embeddings",
+          "url": "https://dms.umontreal.ca/~fortierboum/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mikhail-bessmeltsev",
+      "name": "Mikhail Bessmeltsev",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département d’informatique et de recherche opérationnelle",
+          "title": "Professeur agrégé",
+          "url": "https://diro.umontreal.ca/repertoire-departement/professeurs/professeur/in/in30075/sg/Mikhail%20Bessmeltsev/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of smooth surfaces fit to curve networks, tangent vector fields, and surface fairing",
+          "url": "https://enigma-li.github.io/projects/curvnet_surfacing/sketch_surface.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "noam-aigerman",
+      "name": "Noam Aigerman",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département d’informatique et de recherche opérationnelle",
+          "title": "Professeur agrégé",
+          "url": "https://diro.umontreal.ca/repertoire-departement/professeurs/professeur/in/in36606/sg/Noam%20Aigerman/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://noamaig.github.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://noamaig.github.io/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Discrete differential geometry of surface maps, intrinsic Jacobian fields, isometric distortion and injective mesh parametrizations",
+          "url": "https://arxiv.org/abs/2205.02904"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "octavian-cornea",
+      "name": "Octavian Cornea",
+      "aliases": [
+        "Octav Cornea"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "montreal",
+          "department": "Département de mathématiques et de statistique",
+          "title": "Professeur titulaire",
+          "url": "https://dms.umontreal.ca/fr/repertoire-departement/professeurs/portrait/cornea",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://dms.umontreal.ca/~cornea/",
+      "homepageStatus": null,
+      "cvUrl": "https://dms.umontreal.ca/~cornea/cv.pdf",
+      "cvType": "本人公开学术履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://dms.umontreal.ca/~cornea/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查具名任职和本人研究／成果。当前可见入口未提供可核实的全作者论文数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic manifolds, Lagrangian submanifolds and Floer homology",
+          "url": "https://dms.umontreal.ca/~cornea/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -70004,45 +70603,6 @@
       "directoryEvidence": [
         {
           "text": "Number Theory, Arithmetic Geometry",
-          "url": "https://en-exact-sciences.tau.ac.il/math/pure-mathematics-research"
-        }
-      ],
-      "checkedAt": "2026-11-24",
-      "recordStatus": "directory"
-    },
-    {
-      "id": "dmitry-faifman",
-      "name": "Dmitry Faifman",
-      "aliases": [],
-      "affiliations": [
-        {
-          "schoolId": "tel-aviv",
-          "department": "数学系",
-          "title": "Senior Academic Faculty",
-          "url": "https://english.tau.ac.il/profile/faifmand",
-          "type": "primary",
-          "checkedAt": "2026-11-24"
-        }
-      ],
-      "fields": [
-        "differential"
-      ],
-      "tags": [],
-      "homepage": "https://sites.google.com/site/faifmand/",
-      "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": null,
-      "publicationCounts": [],
-      "opportunities": [],
-      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
-      "metrics": [],
-      "identityUrl": null,
-      "papers": [],
-      "directoryEvidence": [
-        {
-          "text": "Differential geometry, integral geometry, convexity and valuations",
           "url": "https://en-exact-sciences.tau.ac.il/math/pure-mathematics-research"
         }
       ],
