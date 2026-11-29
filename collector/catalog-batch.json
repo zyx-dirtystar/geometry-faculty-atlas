@@ -9887,7 +9887,7 @@
     {
       "id": "heriot-watt",
       "coverage": "sample",
-      "coverageNote": "已解析 1/8 个登记来源，13 条任职或方向待核。 已收录 3 位学者，个人主页 3、CV 1、指标 3。 已核录科研门户数学可读索引的部分人员与职级，交叉检查数学物理组、Tait Institute 和个人档案。联合 Maxwell Institute 与其他分页待综合对账。",
+      "coverageNote": "已解析 1/8 个登记来源，13 条任职或方向待核。 已收录 4 位学者，个人主页 3、CV 1、指标 3。 已核录科研门户数学可读索引的部分人员与职级，交叉检查数学物理组、Tait Institute 和个人档案。联合 Maxwell Institute 与其他分页待综合对账。",
       "rosterLinks": [
         [
           "Edinburgh Mathematical Physics Group · Staff",
@@ -11142,12 +11142,16 @@
     },
     {
       "id": "unimi",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/14 个登记来源，0 条任职或方向待核。 已收录 29 位学者，个人主页 29、CV 25、指标 21。 数学系名册 138 条、UniFind 146 位、复代数几何 Research fellows、分析和非局部几何 5 位、算术几何与数论 11 位教员及 6 位博士后／学生、INdAM 项目、物理全院研究分组与理论物理四线 14 位已读。具名卡对照确认 Tortora 终身研究职、Pertusi 2026 年 7 月转副教授、Binda 离校访问、Neeman 主职与澳国立荣休、Rigoli 的合同授课、两个已退休名录和三个系内访问者。补核具名 CV、OpenAlex、机构成果数和分档。系访客 Jin Liu、Haoran Yang 的具名 Rubrica 403、UniFind 404，校级荣休总目录 403；现行研究组与具名文件可读，待核未公开的访客身份标识和完整历史荣休范围。校级物理目录已读，可继续逐人核对数学物理和分析外圈成员及其单独的作者计量。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/19 个登记来源，0 条任职或方向待核。 已收录 38 位学者，个人主页 29、CV 25、指标 21。 沿用并交叉核对数学系 138 条、UniFind 146 人、复代数几何、几何系总组、非局部几何、算术几何和 INdAM。复对数学分析和数学物理各线、物理系和计算机人员全表、理论物理与合办 Milano 1 String Theory Group，并用 2026/27 博士课题和物理教学指引检查。核对可读的两名退休几何教师及现行访问栏目；校级历史荣休总目录 403，Jin Liu、Haoran Yang 的具名 Rubrica 403、UniFind 404。当期正式名册仍明确是访问身份，历史荣休或访客完整身份不影响现任教职判定。Molinari 的具名校级和研究组档明确为长聘副教授，与本人 CV 相符；物理总表未列。现任的 Capoferri 两校明确列双聘。仍可按来源跟踪访问范围及这组公开网页差异。",
       "rosterLinks": [
         [
           "Geometria algebrica complessa · Chi siamo",
           "https://matematica.unimi.it/it/ricerca/attivita-e-risultati-di-ricerca/aree-e-linee-di-ricerca/geometria/geometria-algebrica-complessa"
+        ],
+        [
+          "Analisi Matematica · Persone",
+          "https://matematica.unimi.it/it/ricerca/attivita-e-risultati-di-ricerca/aree-e-linee-di-ricerca/analisi-matematica"
         ],
         [
           "Analisi Matematica · Calculus of Variations and nonlocal geometry",
@@ -11156,6 +11160,10 @@
         [
           "Arithmetic Geometry and Number Theory · faculty and trainees",
           "https://sites.unimi.it/geoaritmetica/"
+        ],
+        [
+          "Informatica Giovanni Degli Antoni · Persone",
+          "https://di.unimi.it/it/dipartimento/contatti/persone"
         ],
         [
           "Dipartimento di Matematica · Persone",
@@ -11186,12 +11194,24 @@
           "https://matematica.unimi.it/it/dipartimento/contatti/persone"
         ],
         [
+          "Fisica Matematica · Persone",
+          "https://matematica.unimi.it/it/ricerca/attivita-e-risultati-di-ricerca/aree-e-linee-di-ricerca/fisica-matematica"
+        ],
+        [
+          "Fisica Aldo Pontremoli · Persone",
+          "https://fisica.unimi.it/it/dipartimento/contatti/persone"
+        ],
+        [
           "Physics · research groups and contacts",
           "https://fisica.unimi.it/en/research/research-activities-and-findings/research-groups"
         ],
         [
           "Theoretical Physics · doctoral research lines",
           "https://phd.fisica.unimi.it/research/theoretical-physics/"
+        ],
+        [
+          "Milano 1 String Theory Group · Staff and trainees",
+          "https://www0.mi.infn.it/~strings/people.php"
         ],
         [
           "UniFind · Dipartimento di Matematica Federigo Enriques",
@@ -80448,6 +80468,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "carlo-mazza",
+      "name": "Carlo Mazza",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Ricercatore",
+          "url": "https://www.unimi.it/it/ugov/person/carlo-mazza",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of algebraic cycles and Chow groups, triangulated motives and motivic cohomology",
+          "url": "https://sites.unimi.it/mazza/wp-content/uploads/cv_it.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "chiara-camere",
       "name": "Chiara Camere",
       "aliases": [],
@@ -80617,6 +80676,47 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "daniel-john-kriz",
+      "name": "Daniel John Kriz",
+      "aliases": [
+        "Daniel Kriz"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Ricercatore a tempo determinato in Tenure Track",
+          "url": "https://www.unimi.it/it/ugov/person/daniel-kriz",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry, p-adic geometry of modular curves, Heegner points and elliptic curves",
+          "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/goldfelds-conjecture-and-congruences-between-heegner-points/05E581EF286E02A8B4D681096E24E709"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -81000,6 +81100,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "giorgio-gubbiotti",
+      "name": "Giorgio Gubbiotti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Professore Associato",
+          "url": "https://www.unimi.it/it/ugov/person/giorgio-gubbiotti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of birational maps of projective spaces and Bertini–Moody–Manin involutions, projective line geometry and Hamiltonian operators",
+          "url": "https://www.unimi.it/en/education/postgraduate-and-continuing-education-programmes/doctoral-programmes-phd/ay-2026/2027-mathematical-sciences"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giulio-ciraolo",
       "name": "Giulio Ciraolo",
       "aliases": [],
@@ -81043,6 +81182,45 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giulio-colombo",
+      "name": "Giulio Colombo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Ricercatore a tempo determinato in Tenure Track",
+          "url": "https://www.unimi.it/it/ugov/person/giulio-colombo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of Riemannian manifolds, Ricci curvature, mean-curvature graphs and harmonic maps",
+          "url": "https://www.matapp.unimib.it/it/eventi/seminari-geometria-giulio-colombo-e-filippo-sarti"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -81252,6 +81430,48 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luca-guido-molinari",
+      "name": "Luca Guido Molinari",
+      "aliases": [
+        "Luca G. Molinari",
+        "Luca Guido Arthur Molinari"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Fisica Aldo Pontremoli",
+          "title": "Professore Associato Confermato",
+          "url": "https://www.unimi.it/it/ugov/person/luca-molinari",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian manifolds, curvature tensors, conformal Killing tensors and warped and twisted spacetimes",
+          "url": "https://doi.org/10.1007/s10714-021-02819-x"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -81465,6 +81685,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "marco-adamo-seveso",
+      "name": "Marco Adamo Seveso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Professore Associato",
+          "url": "https://matematica.unimi.it/it/dipartimento/contatti/persone",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of elliptic curves and Kuga–Sato varieties, algebraic cycles, Heegner points and p-adic L-functions",
+          "url": "https://smf.emath.fr/sites/default/files/2023-09/smf_ast_434__sample.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-maria-peloso",
+      "name": "Marco Maria Peloso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Professore Ordinario",
+          "url": "https://www.unimi.it/it/ugov/person/marco-peloso",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Several complex variables and complex geometry of pseudoconvex domains, higher-dimensional worm domains and Bergman projection",
+          "url": "https://doi.org/10.1112/jlms.70195"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "marina-bertolini",
       "name": "Marina Bertolini",
       "aliases": [],
@@ -81542,6 +81840,53 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "matteo-capoferri",
+      "name": "Matteo Capoferri",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Professore Associato",
+          "url": "https://www.unimi.it/it/ugov/person/matteo-capoferri",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "heriot-watt",
+          "title": "Associate Professor in Mathematics and EPSRC Fellow",
+          "department": "Department of Mathematics",
+          "url": "https://www.hw.ac.uk/profiles/uk/school/macs/faculty/matteo-capoferri",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and spectral geometry of Riemannian manifolds, Laplace–Beltrami operators, curvature and geometric wave propagators",
+          "url": "https://expertise.unimi.it/resource/item/1359481?language=en-US"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -81956,6 +82301,45 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "rodolfo-venerucci",
+      "name": "Rodolfo Venerucci",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "unimi",
+          "department": "Dipartimento di Matematica Federigo Enriques",
+          "title": "Professore Associato",
+          "url": "https://www.unimi.it/it/ugov/person/rodolfo-venerucci",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of elliptic curves, Kuga–Sato varieties, Heegner points and p-adic L-functions",
+          "url": "https://smf.emath.fr/system/files/filepdf/smf_ast_434.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
