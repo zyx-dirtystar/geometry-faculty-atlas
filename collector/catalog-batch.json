@@ -7314,8 +7314,8 @@
     },
     {
       "id": "kfupm",
-      "coverage": "sample",
-      "coverageNote": "已解析 9/31 个登记来源，1 条任职或方向待核。 已收录 6 位学者，个人主页 6、CV 1、指标 2。 数学全部 58 张现任、教学与访问人员名片和具名网页逐一核对，并查 2026–27 当期委员会、六个研究组和 20 条专题研究说明。另核物理全 36 人、计算机旧版 52 张及 2026-11-24 学术数据 20 张、智能安全／工业核能／航空航天中心及学校跨院中心分类。旧网页中三位学者用 Google、卡塔尔大学和 Abdus Salam School 的具名资料补证。学校 Pure 数学／物理／计算机组织名册直访及数学分页 403，现行具名档仍可读取；物理博士后页无姓名。另有同名指标、未列个人研究和未公开荣休成员待核。",
+      "coverage": "verified",
+      "coverageNote": "已解析 9/38 个登记来源，0 条任职或方向待核。 已收录 9 位学者，个人主页 7、CV 1、指标 3。 数学全部 58 张现任、教学与访问人员名片和具名网页逐一核对，并查 2026–27 当期委员会、六个研究组和 20 条专题研究说明。另核物理全 36 人、计算机旧版 52 张及 2026-11-24 学术数据 20 张、智能安全／工业核能／航空航天中心及学校跨院中心分类。旧网页中三位学者用 Google、卡塔尔大学和 Abdus Salam School 的具名资料补证。 学校科研成果入口用公开索引和具名研究档核对；物理系空缺的研究方向从具名论文、电子论文库和同组档补证。复核 Dammam Community College 数学名册九位、预科数学十一位、控制与仪器工程二十八位以及智慧交通、智能制造与机器人、生物系统与机器、可持续能源四个具名中心。补入常规教职的 Lorentzian 时空、次黎曼几何和几何力学研究；控制机构、工程中心及数学正式任命分别判断。访问优化教授、博士后及旧站跳转或外校现职逐名登记。",
       "rosterLinks": [
         [
           "KFUPM Bulletin · Mathematics",
@@ -7342,6 +7342,14 @@
           "https://ri.kfupm.edu.sa/irc-ase/about-us/people"
         ],
         [
+          "Bio Systems and Machines · public appointments and affiliations",
+          "https://ri.kfupm.edu.sa/irc-bsm/about-us/people"
+        ],
+        [
+          "Control and Instrumentation Engineering · current faculty and affiliates",
+          "https://cie.kfupm.edu.sa/people/faculty/"
+        ],
+        [
           "Information and Computer Science · adjunct faculty",
           "https://ics.kfupm.edu.sa/people/adjunct-professors"
         ],
@@ -7352,6 +7360,18 @@
         [
           "Information and Computer Science · current named publication",
           "https://ics.kfupm.edu.sa/people/faculty---new"
+        ],
+        [
+          "Dammam Community College · Mathematics Faculty",
+          "https://dcc.kfupm.edu.sa/mathfac.html"
+        ],
+        [
+          "Sustainable Energy Systems · public appointments and affiliations",
+          "https://ri.kfupm.edu.sa/irc-ses/about-us/people"
+        ],
+        [
+          "Intelligent Manufacturing and Robotics · public appointments and affiliations",
+          "https://ri.kfupm.edu.sa/ircimr/about-us/people"
         ],
         [
           "Interdisciplinary Research Center · Industrial Nuclear Energy",
@@ -7434,12 +7454,20 @@
           "https://pure.kfupm.edu.sa/en/organisations/department-of-physics/persons/"
         ],
         [
+          "Preparatory Year · Mathematics Faculty",
+          "https://pyp.kfupm.edu.sa/pmp/People/faculty"
+        ],
+        [
           "数学科学系教师名录",
           "https://math.kfupm.edu.sa/people/math-faculty-directory"
         ],
         [
           "Saudi Center for Theoretical Physics historical link",
           "https://sctp.kacst.edu.sa/"
+        ],
+        [
+          "Smart Mobility and Logistics · public appointments and affiliations",
+          "https://ri.kfupm.edu.sa/irc-sml/about-us/people"
         ]
       ],
       "checkedAt": "2026-11-26"
@@ -37700,6 +37728,48 @@
       "recordStatus": "directory"
     },
     {
+      "id": "aamer-iqbal-bhatti",
+      "name": "Aamer Iqbal Bhatti",
+      "aliases": [
+        "Aamer Bhatti",
+        "Muhammad Aamer Iqbal Bhatti"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "kfupm",
+          "department": "Department of Control and Instrumentation Engineering",
+          "title": "Professor",
+          "url": "https://cie.kfupm.edu.sa/people/faculty/dr-aamer-iqbal-bhatti/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "校方具名页面和学术履历可读，未见本人公开完整或简版 CV。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "2026-11-29 查 https://scholar.google.com/citations?user=wuaPBsIAAAAJ。Google Scholar 作者档无法读取。作者链接来自本人站或院系具名档，本轮计量留空。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and sub-Riemannian geometry of Lie groups, geodesics, cut loci and conjugate points",
+          "url": "https://arxiv.org/abs/1507.02719"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "abdallah-m-al-zahrani",
       "name": "Abdallah M. Al-Zahrani",
       "aliases": [
@@ -38109,6 +38179,107 @@
         }
       ],
       "checkedAt": "2026-11-26",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ramy-rashad",
+      "name": "Ramy Rashad",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "kfupm",
+          "department": "Department of Control and Instrumentation Engineering",
+          "title": "Assistant Professor",
+          "url": "https://cie.kfupm.edu.sa/people/faculty/dr-ramy-rashad/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ramyrashad.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "查阅本人主页、研究页和院系具名档，未见标明 CV 的独立文档。",
+      "publicationsUrl": "https://ramyrashad.com/index.php/research/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "2026-11-29 查 https://scholar.google.com/citations?user=M7fdYekAAAAJ。Google Scholar 返回 429。作者链接来自本人站或院系具名档，本轮计量留空。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Riemannian manifolds and bundles, exterior calculus, Hamiltonian structures and geometric continuum mechanics",
+          "url": "https://doi.org/10.1007/s00332-025-10130-1"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "taha-aziz",
+      "name": "Taha Aziz",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "kfupm",
+          "department": "Dammam Community College · Mathematics",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://pure.kfupm.edu.sa/en/persons/taha-aziz/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "机构具名档和 ORCID 可读，搜索到的原个人域名已无法解析。未见具名公开 CV。",
+      "publicationsUrl": "https://pure.kfupm.edu.sa/en/persons/taha-aziz/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5009806462",
+          "url": "https://openalex.org/A5009806462",
+          "orcid": "https://orcid.org/0000-0003-0519-1320",
+          "authorApiUrl": "https://api.openalex.org/authors/A5009806462",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5009806462,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-29",
+          "articles": 59,
+          "works": 64,
+          "citations": 800,
+          "hIndex": 15,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Classification of proper teleparallel conformal symmetry of spherically symmetric static spacetimes using diagonal tetrads",
+          "year": 2020,
+          "url": "https://doi.org/10.1142/S0217732320502326",
+          "type": "期刊论文"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian spacetimes, teleparallel conformal symmetries of static spherically symmetric metrics and Lie symmetry methods",
+          "url": "https://doi.org/10.1142/S0217732320502326"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
