@@ -5263,7 +5263,7 @@
     {
       "id": "science-tokyo",
       "coverage": "sample",
-      "coverageNote": "已解析 2/6 个登记来源，5 条任职或方向待核。 已收录 13 位学者，个人主页 5、CV 0、指标 0。 对照理学院数学系英日名单、日文研究生导师 28 人任职，英文 A 与日文助教校对 5 人，并补证黎曼曲面和微分几何两位具名专长。核对计算科学系导师的交叉任职，后续检查其他跨院研究组。 日文页附录另列 5 位学术研究员和 9 位特别研究员，逐名转录，并已登记需继续核实的方向。",
+      "coverageNote": "已解析 2/12 个登记来源，1 条任职或方向待核。 已收录 30 位学者，个人主页 12、CV 3、指标 0。 对照理学院数学系英日名单、日文研究生导师 28 人任职，英文 A 与日文助教校对 5 人，并补证黎曼曲面和微分几何两位具名专长。核对计算科学系导师的交叉任职，后续检查其他跨院研究组。 日文页附录另列 5 位学术研究员和 9 位特别研究员，逐名转录，，用当期具名来源处理已能辨明的研究员。 2026-11-29 对照理学院 2026 手册、校级几何及代数方向索引、理学院物理四分栏和信息理工 2026 指导。从几何测度、拓扑、交换代数、数论及粒子理论栏目补证漏列的现任。用 JSPS 和校级具名档分辨 Lohmann、山口樹、山本立規、竹内大智四名博士后。清水陸嗣仅见数学院系研究员姓名；查询日文原名、研究人事库及公开论文未找到具名研究或可等同教职的任期。物理四分栏覆盖实验室负责人和特任教师，尚须与完整导师名册及生命、医学和其他工程跨院名册交叉。",
       "rosterLinks": [
         [
           "理学院数学系教师名录",
@@ -5274,8 +5274,28 @@
           "https://www.math.sci.isct.ac.jp/en/page_03.html"
         ],
         [
+          "STRDB cross-school discipline query · A11010",
+          "https://strdb.s.isct.ac.jp/search?f1=A1000&f2=A11010&l=ja&m=field&s=1"
+        ],
+        [
+          "Physics current research and special appointments · condensed-matter-physics_experiment",
+          "https://www.phys.sci.isct.ac.jp/professor/condensed-matter-physics_experiment/"
+        ],
+        [
+          "Physics current research and special appointments · condensed-matter-physics_theoretics",
+          "https://www.phys.sci.isct.ac.jp/professor/condensed-matter-physics_theoretics/"
+        ],
+        [
           "理学院数学系 · 日文职级及研究方向",
           "https://www.math.sci.isct.ac.jp/page_03.html"
+        ],
+        [
+          "Physics current research and special appointments · pedestal-physics_experiment",
+          "https://www.phys.sci.isct.ac.jp/professor/pedestal-physics_experiment/"
+        ],
+        [
+          "STRDB cross-school discipline query · A11020",
+          "https://strdb.s.isct.ac.jp/search?f1=A1000&f2=A11020&l=ja&m=field&s=1"
         ],
         [
           "理学院数学系 · 2026 研究生导师名册",
@@ -5288,6 +5308,10 @@
         [
           "理学院数学系 · 学术研究员及特别研究员",
           "https://www.math.sci.isct.ac.jp/page_03.html"
+        ],
+        [
+          "Physics current research and special appointments · pedestal-physics_theoretics",
+          "https://www.phys.sci.isct.ac.jp/professor/pedestal-physics_theoretics/"
         ]
       ],
       "checkedAt": "2026-11-25"
@@ -62412,6 +62436,47 @@
       "recordStatus": "directory"
     },
     {
+      "id": "hironori-oya",
+      "name": "Hironori Oya",
+      "aliases": [
+        "大矢 浩徳"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Associate Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100003361_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://hironorioya.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://hironorioya.github.io/CV%2808.2025%29.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and geometric representation theory of Schubert varieties, cluster varieties and decorated flags",
+          "url": "https://hironorioya.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "hiroshi-tsuji",
       "name": "Hiroshi Tsuji",
       "aliases": [
@@ -62460,6 +62525,211 @@
       "recordStatus": "directory"
     },
     {
+      "id": "hisaaki-endo",
+      "name": "Hisaaki Endo",
+      "aliases": [
+        "遠藤 久顕"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100001204_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/hisaaki-endo/english",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/hisaaki-endo/english/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of symplectic four-manifolds, Lefschetz fibrations, characteristic classes and mapping class groups",
+          "url": "https://arxiv.org/abs/1403.7946"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jin-takahashi",
+      "name": "Jin Takahashi",
+      "aliases": [
+        "高橋 仁"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematical and Computing Science, School of Computing",
+          "title": "Associate Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100002392_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of Yamabe flow, evolving conformal metrics and singularities of nonlinear diffusion",
+          "url": "https://arxiv.org/abs/2111.03222"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "katsushi-ito",
+      "name": "Katsushi Ito",
+      "aliases": [
+        "伊藤 克司"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Physics, School of Science",
+          "title": "Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100001226_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of minimal surfaces in anti-de Sitter space and Hitchin systems",
+          "url": "https://arxiv.org/abs/1211.6225"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kazuma-shimomoto",
+      "name": "Kazuma Shimomoto",
+      "aliases": [
+        "下元 数馬"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100003320_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and mixed-characteristic singularities, perfectoid spaces, Du Bois singularities, and commutative algebra",
+          "url": "https://www.jstage.jst.go.jp/article/sugaku/74/4/74_0744356/_article/-char/en"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kiyonori-gomi",
+      "name": "Kiyonori Gomi",
+      "aliases": [
+        "五味 清紀"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Professor",
+          "url": "https://www.math.sci.isct.ac.jp/page_03.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/kgomi",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of bundle gerbes, connections and curvature, differential K-theory, and geometric structures on bundles",
+          "url": "https://doi.org/10.1112/S0024610702004076"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "masaaki-umehara",
       "name": "Masaaki Umehara",
       "aliases": [],
@@ -62498,6 +62768,129 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "masaharu-tanabe",
+      "name": "Masaharu Tanabe",
+      "aliases": [
+        "田辺 正晴"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Lecturer",
+          "url": "https://strdb.s.isct.ac.jp/html/100001297_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of compact Riemann surfaces, their moduli and holomorphic maps, and the Eichler trace formula",
+          "url": "https://www.acadsci.fi/mathematica/Vol42/Tanabe.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michiaki-onodera",
+      "name": "Michiaki Onodera",
+      "aliases": [
+        "小野寺 有紹"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Associate Professor",
+          "url": "https://www.math.sci.isct.ac.jp/page_03.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of moving hypersurfaces, geometric flows for quadrature domains and free boundaries",
+          "url": "https://doi.org/10.1090/suga/509"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mutsuro-somekawa",
+      "name": "Mutsuro Somekawa",
+      "aliases": [
+        "染川 睦郎"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Lecturer",
+          "url": "https://www.math.sci.isct.ac.jp/page_03.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of semi-abelian varieties, Milnor K-groups and p-adic regulators",
+          "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/721.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -62546,6 +62939,89 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "satoshi-naito",
+      "name": "Satoshi Naito",
+      "aliases": [
+        "内藤 聡"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100001206_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and equivariant K-theory of semi-infinite flag varieties and Schubert varieties",
+          "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/2355.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "shingo-kawai",
+      "name": "Shingo Kawai",
+      "aliases": [
+        "河井 真吾"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Assistant Professor",
+          "url": "https://www.math.sci.isct.ac.jp/page_03.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and algebraic geometry of projective connections, moduli of stable curves, and holomorphic monodromy",
+          "url": "https://educ.titech.ac.jp/math/publications/file/math_pamph2026.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -62678,6 +63154,88 @@
       "recordStatus": "directory"
     },
     {
+      "id": "shunsuke-ichiki",
+      "name": "Shunsuke Ichiki",
+      "aliases": [
+        "一木 俊助"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematical and Computing Science, School of Computing",
+          "title": "Assistant Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100002687_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of immersed curves and surfaces, singularities of distance-squared maps and Lorentzian geometry",
+          "url": "https://arxiv.org/abs/1306.4553"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "soma-purkait",
+      "name": "Soma Purkait",
+      "aliases": [
+        "PURKAIT, Soma"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Associate Professor",
+          "url": "https://www.math.sci.isct.ac.jp/page_03.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.titech.ac.jp/top/~purkait/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.titech.ac.jp/top/~purkait/CVapp.pdf",
+      "cvType": "本人公开 PDF CV（2022）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of elliptic curves, rational points on twists, modular forms and Shimura correspondence",
+          "url": "https://www.jstage.jst.go.jp/article/kyushujm/78/2/78_413/_pdf/-char/en"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "tadashi-ochiai",
       "name": "Tadashi Ochiai",
       "aliases": [],
@@ -62764,6 +63322,48 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tamas-kalman",
+      "name": "Tamás Kálmán",
+      "aliases": [
+        "Tamas Kalman",
+        "カールマン タマシュ"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Associate Professor",
+          "url": "https://www.math.sci.isct.ac.jp/page_03.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.titech.ac.jp/top/~kalman/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.titech.ac.jp/top/~kalman/resume.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of contact and symplectic manifolds, Legendrian knots and holomorphic curves",
+          "url": "https://www.math.titech.ac.jp/top/~kalman/resume.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -62859,6 +63459,130 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yoshihiro-tonegawa",
+      "name": "Yoshihiro Tonegawa",
+      "aliases": [
+        "利根川 吉廣"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100001202_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/yoshihirotonegawa/home-page",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/yoshihirotonegawa/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of minimal surfaces, mean curvature flow, and geometric measure theory",
+          "url": "https://sites.google.com/view/yoshihirotonegawa/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yosuke-imamura",
+      "name": "Yosuke Imamura",
+      "aliases": [
+        "今村 洋介"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Physics, School of Science",
+          "title": "Associate Professor",
+          "url": "https://www.phys.sci.isct.ac.jp/professor/pedestal-physics_theoretics/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and algebraic geometry of toric Calabi–Yau orbifolds, orientifolds and brane-tiling moduli",
+          "url": "https://arxiv.org/abs/2310.03332"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yuichiro-taguchi",
+      "name": "Yuichiro Taguchi",
+      "aliases": [
+        "田口 雄一郎"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "science-tokyo",
+          "department": "Department of Mathematics, School of Science",
+          "title": "Professor",
+          "url": "https://strdb.s.isct.ac.jp/html/100001201_ja.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.titech.ac.jp/top/~taguchi/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic algebraic geometry of abelian varieties, Galois representations, Kummer theory and anabelian geometry",
+          "url": "https://www.kurims.kyoto-u.ac.jp/~kenkyubu/youran2025.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {

@@ -15572,6 +15572,36 @@
       "note": "网页暂未读取成功。"
     },
     {
+      "id": "st-algfield-b104",
+      "school": "science-tokyo",
+      "url": "https://strdb.s.isct.ac.jp/search?f1=A1000&f2=A11010&l=ja&m=field&s=1",
+      "label": "STRDB cross-school discipline query · A11010",
+      "status": "reference",
+      "count": 10,
+      "checked_at": "2026-11-29",
+      "note": "读取研究方向标签公开具名分页，与当期院系主名单、具名方向和任命交叉。标签跨其他研究用途，不直接决定是否收录。"
+    },
+    {
+      "id": "st-condexp-b104",
+      "school": "science-tokyo",
+      "url": "https://www.phys.sci.isct.ac.jp/professor/condensed-matter-physics_experiment/",
+      "label": "Physics current research and special appointments · condensed-matter-physics_experiment",
+      "status": "reference",
+      "count": 15,
+      "checked_at": "2026-11-29",
+      "note": "按物理系当期单独分栏核对 15 名研究组负责人及特任教员。特任与主聘另按具名资料判断。"
+    },
+    {
+      "id": "st-condtheory-b104",
+      "school": "science-tokyo",
+      "url": "https://www.phys.sci.isct.ac.jp/professor/condensed-matter-physics_theoretics/",
+      "label": "Physics current research and special appointments · condensed-matter-physics_theoretics",
+      "status": "reference",
+      "count": 7,
+      "checked_at": "2026-11-29",
+      "note": "按物理系当期单独分栏核对 7 名研究组负责人及特任教员。特任与主聘另按具名资料判断。"
+    },
+    {
       "id": "st-faculty-jp31",
       "school": "science-tokyo",
       "url": "https://www.math.sci.isct.ac.jp/page_03.html",
@@ -15580,6 +15610,26 @@
       "count": 0,
       "checked_at": null,
       "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
+    },
+    {
+      "id": "st-fundexp-b104",
+      "school": "science-tokyo",
+      "url": "https://www.phys.sci.isct.ac.jp/professor/pedestal-physics_experiment/",
+      "label": "Physics current research and special appointments · pedestal-physics_experiment",
+      "status": "reference",
+      "count": 11,
+      "checked_at": "2026-11-29",
+      "note": "按物理系当期单独分栏核对 11 名研究组负责人及特任教员。特任与主聘另按具名资料判断。"
+    },
+    {
+      "id": "st-geofield-b104",
+      "school": "science-tokyo",
+      "url": "https://strdb.s.isct.ac.jp/search?f1=A1000&f2=A11020&l=ja&m=field&s=1",
+      "label": "STRDB cross-school discipline query · A11020",
+      "status": "reference",
+      "count": 10,
+      "checked_at": "2026-11-29",
+      "note": "读取研究方向标签公开具名分页，与当期院系主名单、具名方向和任命交叉。标签跨其他研究用途，不直接决定是否收录。"
     },
     {
       "id": "st-grad31",
@@ -15610,6 +15660,16 @@
       "count": 14,
       "checked_at": "2026-11-25",
       "note": "日文公开现任名单中 5 位学术研究员及 9 位特别研究员。按非主聘教职分册。"
+    },
+    {
+      "id": "st-theory-b104",
+      "school": "science-tokyo",
+      "url": "https://www.phys.sci.isct.ac.jp/professor/pedestal-physics_theoretics/",
+      "label": "Physics current research and special appointments · pedestal-physics_theoretics",
+      "status": "reference",
+      "count": 7,
+      "checked_at": "2026-11-29",
+      "note": "按物理系当期单独分栏核对 7 名研究组负责人及特任教员。特任与主聘另按具名资料判断。"
     },
     {
       "id": "stanford-analysis31",
