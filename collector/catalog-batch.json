@@ -8531,11 +8531,59 @@
     {
       "id": "polito",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，51 条任职或方向待核。 已收录 18 位学者，个人主页 12、CV 8、指标 2。 数学系官方人员表 87，MUR 当期正式数学教职 82，82 人逐一匹配。代数几何和微分几何组已与具名人事和成果交叉；两位原录入人员沿用并补证资料。旧代数几何名单识别退休／离任人员和博士、兼职教学者。其他数学研究专题、相邻模型和跨系教职继续逐人复核。",
+      "coverageNote": "已解析 1/17 个登记来源，0 条任职或方向待核。 已收录 22 位学者，个人主页 13、CV 8、指标 2。 DISMA 87 条官方人事，MUR 82 正式数学教职逐一匹配。交叉代数几何、微分几何、数值、数学物理、非线性分析、控制、统计、随机、数论等 13 项的院系公开专题入口。核对数学物理与几何交界及具名成果，补曲率约束、几何控制、弹性杆与非欧生长度量。跨系应用的计算机、建筑、物理与工程正式岗位接续核对。",
       "rosterLinks": [
         [
           "DISMA · Complete departmental academic directory (87 records)",
           "https://www.disma.polito.it/en/personale/elenco/%28tipo%29/professori"
+        ],
+        [
+          "DISMA · Analisi e Controllo di Sistemi Interconnessi",
+          "https://www.disma.polito.it/la_ricerca/gruppi/analisi_e_controllo_di_sistemi_interconnessi"
+        ],
+        [
+          "DISMA · Analisi e Teorie Quantistiche",
+          "https://www.disma.polito.it/la_ricerca/gruppi/analisi_e_teorie_quantistiche"
+        ],
+        [
+          "DISMA · Statistica e Scienza dei Dati",
+          "https://www.disma.polito.it/la_ricerca/gruppi/statistica_e_scienza_dei_dati"
+        ],
+        [
+          "DISMA · TEACH - Teaching Engineering Avant-garde Challenge Host",
+          "https://www.disma.polito.it/research/research_groups/teach_teaching_engineering_avant_garde_challenge_host"
+        ],
+        [
+          "DISMA · Analisi Funzionale e Geometria Differenziale",
+          "https://www.disma.polito.it/la_ricerca/gruppi/analisi_funzionale_e_geometria_differenziale"
+        ],
+        [
+          "DISMA · Analisi Non Lineare e Calcolo delle Variazioni",
+          "https://www.disma.polito.it/la_ricerca/gruppi/analisi_non_lineare_e_calcolo_delle_variazioni"
+        ],
+        [
+          "DISMA · Analisi Numerica e Calcolo Scientifico",
+          "https://www.disma.polito.it/la_ricerca/gruppi/analisi_numerica_e_calcolo_scientifico"
+        ],
+        [
+          "DISMA · Crittografia e Teoria dei Numeri",
+          "https://www.disma.polito.it/la_ricerca/gruppi/crittografia_e_teoria_dei_numeri"
+        ],
+        [
+          "DISMA · Geometria Algebrica, Algebra Commutativa e loro Aspetti Computazionali",
+          "https://www.disma.polito.it/la_ricerca/gruppi/geometria_algebrica_algebra_commutativa_e_loro_aspetti_computazionali"
+        ],
+        [
+          "DISMA · Modelli e Metodi della Fisica Matematica",
+          "https://www.disma.polito.it/la_ricerca/gruppi/modelli_e_metodi_della_fisica_matematica"
+        ],
+        [
+          "DISMA · Ottimizzazione e ricerca operativa",
+          "https://www.disma.polito.it/la_ricerca/gruppi/ottimizzazione_e_ricerca_operativa"
+        ],
+        [
+          "DISMA · Probabilità e Applicazioni",
+          "https://www.disma.polito.it/la_ricerca/gruppi/probabilita_e_applicazioni"
         ],
         [
           "DISMA · Functional Analysis and Differential Geometry",
@@ -69872,6 +69920,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alfio-grillo",
+      "name": "Alfio Grillo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=alfio.grillo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp14897",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, non-Euclidean growth metrics and geometric mechanics of deforming continua",
+          "url": "https://www.gla.ac.uk/schools/mathematicsstatistics/events/details/?id=10283"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "berchio-elvise",
       "name": "BERCHIO ELVISE",
       "aliases": [
@@ -69999,6 +70086,50 @@
         {
           "text": "个人研究或论文来源",
           "url": "https://www.disma.polito.it/en/personale/scheda/(nominativo)/antonio.discala"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-carlo-ambrosi",
+      "name": "Davide Carlo Ambrosi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=davide.ambrosi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://staff.polito.it/davide.ambrosi/papers.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp06969",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Equilibrium of Two Rods in Contact Under Pressure",
+          "url": "https://iris.polito.it/handle/11583/2869404"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of elastic curves and rod contact, and mathematical biomechanics",
+          "url": "https://iris.polito.it/handle/11583/2869404"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -70529,6 +70660,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "marta-zoppello",
+      "name": "Marta Zoppello",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Associate Professor",
+          "url": "https://www.polito.it/en/staff?p=marta.zoppello",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.polito.it/cris/rp/rp80858",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Trajectory Generation for Nonholonomic Control Systems Using Reconstruction Techniques on SE(2)",
+          "url": "https://iris.polito.it/handle/11583/3016630"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Lie-group reconstruction and geometric control for nonholonomic mechanics",
+          "url": "https://iris.polito.it/handle/11583/3016630"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "michele-rimoldi",
       "name": "Michele Rimoldi",
       "aliases": [],
@@ -70562,6 +70737,50 @@
         {
           "text": "Differential geometry, Ricci solitons, minimal hypersurfaces and geometric analysis",
           "url": "https://michelerimoldi.altervista.org/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "paolo-tilli",
+      "name": "Paolo Tilli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polito",
+          "department": "Department of Mathematical Sciences (DISMA)",
+          "title": "Full Professor",
+          "url": "https://www.polito.it/en/staff?p=paolo.tilli",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://cvgmt.sns.it/person/114/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Some Explicit Examples of Minimizers for the Irrigation Problem",
+          "url": "https://journalofconvexanalysis.com/articles/jca17039/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, curvature-constrained curves, geometric measure theory and variational shape optimization",
+          "url": "https://journalofconvexanalysis.com/articles/jca17039/"
         }
       ],
       "checkedAt": "2026-11-29",
