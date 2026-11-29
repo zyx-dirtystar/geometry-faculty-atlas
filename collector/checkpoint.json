@@ -4062,14 +4062,64 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "copenhagen-appliedag-b173",
+      "school": "copenhagen",
+      "url": "https://www.math.ku.dk/english/research/ag/applied-algebra-research-group/",
+      "label": "Mathematical Sciences · Applied Algebra and Geometry",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
+    },
+    {
+      "id": "copenhagen-cs-appl-b173",
+      "school": "copenhagen",
+      "url": "https://di.ku.dk/english/research/groups/applied-geometry/",
+      "label": "Computer Science · Applied Geometry group",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
+    },
+    {
+      "id": "copenhagen-cs-image-b173",
+      "school": "copenhagen",
+      "url": "https://di.ku.dk/english/staff/vip/researchers_image/",
+      "label": "Computer Science · Image Analysis and Geometry staff",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
+    },
+    {
       "id": "copenhagen-full-audit-source",
       "school": "copenhagen",
       "url": "https://www.math.ku.dk/english/research/ag/",
-      "label": "Algebra & Geometry",
+      "label": "Algebra & Geometry · announced faculty and appointments",
       "status": "parsed",
-      "count": 10,
-      "checked_at": "2026-11-23",
-      "note": ""
+      "count": 19,
+      "checked_at": "2026-11-30",
+      "note": "代数与几何分部公开概览的常任名单 16，另列兼职访问教授 2，关联几何中心副教授 1。两处人事变动使用较新个人档。"
+    },
+    {
+      "id": "copenhagen-full-da-b173",
+      "school": "copenhagen",
+      "url": "https://www.math.ku.dk/ansatte/vip/",
+      "label": "Mathematical Sciences · staff in Danish",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
+    },
+    {
+      "id": "copenhagen-gravity-b173",
+      "school": "copenhagen",
+      "url": "https://nbi.ku.dk/english/research/theoretical-particle-physics-and-cosmology/the-center-for-gravity/",
+      "label": "Niels Bohr Institute · Center of Gravity staff",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
     },
     {
       "id": "copenhagen-math-source",
@@ -4080,6 +4130,46 @@
       "count": 0,
       "checked_at": "2026-11-23",
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
+    },
+    {
+      "id": "copenhagen-nbiafaculty-b173",
+      "school": "copenhagen",
+      "url": "https://nbia.nbi.ku.dk/members/faculty/",
+      "label": "Niels Bohr International Academy · Faculty",
+      "status": "reference",
+      "count": 27,
+      "checked_at": "2026-11-30",
+      "note": "中心名录逐项登记 27，保留原职位和领域，下一批逐人对照实际聘任与几何原作。"
+    },
+    {
+      "id": "copenhagen-nbiajunior-b173",
+      "school": "copenhagen",
+      "url": "https://nbia.nbi.ku.dk/members/junior-faculty/",
+      "label": "Niels Bohr International Academy · Junior Faculty",
+      "status": "reference",
+      "count": 17,
+      "checked_at": "2026-11-30",
+      "note": "中心名录逐项登记 17，保留原职位和领域，下一批逐人对照实际聘任与几何原作。"
+    },
+    {
+      "id": "copenhagen-pure-math-b173",
+      "school": "copenhagen",
+      "url": "https://researchprofiles.ku.dk/da/organisations/institut-for-matematiske-fag/persons/",
+      "label": "Mathematical Sciences · institutional researcher directory",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
+    },
+    {
+      "id": "copenhagen-qa-b173",
+      "school": "copenhagen",
+      "url": "https://www.math.ku.dk/english/research/qa/",
+      "label": "Mathematical Sciences · Analysis & Quantum",
+      "status": "reference",
+      "count": 0,
+      "checked_at": null,
+      "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
     },
     {
       "id": "cornell-faculty",
@@ -113877,18 +113967,34 @@
     },
     {
       "source": "copenhagen-full-audit-source",
-      "person_key": "copenhagencenterforgeometrytopology",
+      "person_key": "asbjørnchristiannordentoft",
       "school": "copenhagen",
       "record": {
-        "name": "Copenhagen Center for Geometry & Topology",
-        "title": "",
+        "name": "Asbjørn Christian Nordentoft",
+        "title": "Tenure-Track Assistant Professor",
         "research": "",
-        "profile": "https://geotop.math.ku.dk/",
+        "profile": "https://www.math.ku.dk/english/news/new-names/asbjoern-nordentoft-joins-as-tenure-track-assistant-professor/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "damianosajda",
+      "school": "copenhagen",
+      "record": {
+        "name": "Damian Osajda",
+        "title": "Professor of Mathematics",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/research/qa/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -113897,30 +114003,78 @@
       "school": "copenhagen",
       "record": {
         "name": "Elisenda Feliu",
-        "title": "",
+        "title": "Professor of Mathematics",
         "research": "",
-        "profile": "https://web.math.ku.dk/~efeliu/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/elisenda-feliu/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
       }
     },
     {
       "source": "copenhagen-full-audit-source",
-      "person_key": "henrikholm",
+      "person_key": "emanuelreinecke",
       "school": "copenhagen",
       "record": {
-        "name": "Henrik Holm",
-        "title": "",
+        "name": "Emanuel Reinecke",
+        "title": "Tenure-Track Assistant Professor",
         "research": "",
-        "profile": "http://web.math.ku.dk/~holm/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/emanuel-reinecke/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "fabienpazuki",
+      "school": "copenhagen",
+      "record": {
+        "name": "Fabien Pazuki",
+        "title": "Professor of Mathematics",
+        "research": "",
+        "profile": "https://researchprofiles.ku.dk/en/persons/fabien-pazuki/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "heleneesnault",
+      "school": "copenhagen",
+      "record": {
+        "name": "Hélène Esnault",
+        "title": "Visiting Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/research/ag/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "henrikgranauholm",
+      "school": "copenhagen",
+      "record": {
+        "name": "Henrik Granau Holm",
+        "title": "Professor of Mathematics",
+        "research": "",
+        "profile": "https://www.math.ku.dk/forskning/ag/medarbejdere/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -113929,14 +114083,14 @@
       "school": "copenhagen",
       "record": {
         "name": "Henrik Schlichtkrull",
-        "title": "",
+        "title": "Professor Emeritus",
         "research": "",
-        "profile": "http://web.math.ku.dk/~schlicht/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/henrik-schlichtkrull/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -113945,14 +114099,30 @@
       "school": "copenhagen",
       "record": {
         "name": "Ian Kiming",
-        "title": "",
+        "title": "Professor of Mathematics",
         "research": "",
-        "profile": "http://web.math.ku.dk/~kiming/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/ian-kiming/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "jasminmatz",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jasmin Matz",
+        "title": "Associate Professor of Mathematics",
+        "research": "",
+        "profile": "https://www.math.ku.dk/om/Nyheder/nye-navne/jasmin-matz-lektor/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -113961,14 +114131,14 @@
       "school": "copenhagen",
       "record": {
         "name": "Jesper Grodal",
-        "title": "",
+        "title": "Professor of Mathematics",
         "research": "",
-        "profile": "http://web.math.ku.dk/~jg/",
+        "profile": "https://geotop.math.ku.dk/research/research-interests-geometry-topology/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -113977,14 +114147,30 @@
       "school": "copenhagen",
       "record": {
         "name": "Lars Hesselholt",
-        "title": "",
+        "title": "Professor of Mathematics",
         "research": "",
-        "profile": "http://web.math.ku.dk/~larsh/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/lars-hesselholt",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "mortensrisager",
+      "school": "copenhagen",
+      "record": {
+        "name": "Morten S. Risager",
+        "title": "Professor of Mathematics",
+        "research": "",
+        "profile": "https://researchprofiles.ku.dk/da/persons/morten-s-risager/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -113993,46 +114179,94 @@
       "school": "copenhagen",
       "record": {
         "name": "Nathalie Wahl",
-        "title": "",
+        "title": "Professor of Mathematics",
         "research": "",
-        "profile": "http://web.math.ku.dk/~wahl/",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/?pure=en%2Fpersons%2F301863",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
       }
     },
     {
       "source": "copenhagen-full-audit-source",
-      "person_key": "nielsmmøller",
+      "person_key": "nielsmartinmøller",
       "school": "copenhagen",
       "record": {
-        "name": "Niels M.Møller",
-        "title": "",
+        "name": "Niels Martin Møller",
+        "title": "Associate Professor (Promotion Programme)",
         "research": "",
-        "profile": "http://web.math.ku.dk/~nmoller/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/niels-martin-m%C3%B8ller/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
       }
     },
     {
       "source": "copenhagen-full-audit-source",
-      "person_key": "numbertheoryseminar",
+      "person_key": "robertburklund",
       "school": "copenhagen",
       "record": {
-        "name": "Number Theory seminar",
-        "title": "",
+        "name": "Robert Burklund",
+        "title": "Associate Professor of Mathematics",
         "research": "",
-        "profile": "https://www.math.ku.dk/english/research/ag/ntseminar/",
+        "profile": "https://researchprofiles.ku.dk/en/persons/robert-wayne-burklund/",
         "homepage": "",
         "topics": [],
-        "source_kind": "research",
+        "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
-        "checked_at": "2026-11-23"
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "ryomeiiwasa",
+      "school": "copenhagen",
+      "record": {
+        "name": "Ryomei Iwasa",
+        "title": "Associate Professor of Mathematics",
+        "research": "",
+        "profile": "https://geotop.math.ku.dk/staff/?pure=en%2Fpersons%2F624301",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "søreneilers",
+      "school": "copenhagen",
+      "record": {
+        "name": "Søren Eilers",
+        "title": "Professor of Mathematics",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/research/ag/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-full-audit-source",
+      "person_key": "tobiasholckcolding",
+      "school": "copenhagen",
+      "record": {
+        "name": "Tobias Holck Colding",
+        "title": "GeoTop visiting professor · MIT Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/research/ag/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -575030,45 +575264,6 @@
       "cache_id": "profile-2d762a97061c4c20",
       "status": "source_error",
       "record": null,
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.math.ku.dk/english/calendar/events/relative-trace-formulae/",
-      "cache_id": "profile-c0415bf04bafa7da",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.math.ku.dk/english/news/new-names/niels-martin-moeller-associate-professor-of-mathematics/",
-      "cache_id": "profile-1996bd47f605df85",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.math.ku.dk/english/research/ag/ntseminar/",
-      "cache_id": "profile-58dff91272217edf",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "https://www.math.ku.dk/english/calendar/events/relative-trace-formulae/",
-        "cv": "",
-        "publications": "https://www.math.ku.dk/english/research/publications/",
-        "checked_at": "2026-11-24"
-      },
       "checked_at": "2026-11-24"
     },
     {

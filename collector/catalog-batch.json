@@ -12475,22 +12475,58 @@
     {
       "id": "copenhagen",
       "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，10 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 0。 已查 Algebra & Geometry、GeoTop 两套机构资料并交叉核实部分常任教师。其余研究组及中心的共同任职仍待对账。",
+      "coverageNote": "已解析 1/12 个登记来源，0 条任职或方向待核。 已收录 12 位学者，个人主页 10、CV 7、指标 0。 2026-11-30 复核代数与几何分部公布的 16 位常任及 2 位访问，交叉 GeoTop 与当前任命档。补代数几何、实代数组合、双曲测地线、算术几何和模空间教师。Schlichtkrull 与 Petersen 的现任科研档列荣休，Galatius 的 2026 本人 CV 显示哥本哈根教授岗于 2025 年结束，Colding 和 Esnault 属访问。主名册英、丹文目前都提示无法从人员系统加载，已在浏览器确认，学校科研机构目录返回 403。继续用其它数学各分部、GeoTop、计算机图形与应用几何、Niels Bohr 物理与重力组逐一核实，已保存 NBIA 正式与初级师资 27 和 17 条作交叉入口。",
       "rosterLinks": [
         [
           "GeoTop · Staff and Research Interests",
           "https://geotop.math.ku.dk/research/research-interests-geometry-topology/"
         ],
         [
-          "Algebra & Geometry",
+          "Mathematical Sciences · Applied Algebra and Geometry",
+          "https://www.math.ku.dk/english/research/ag/applied-algebra-research-group/"
+        ],
+        [
+          "Computer Science · Applied Geometry group",
+          "https://di.ku.dk/english/research/groups/applied-geometry/"
+        ],
+        [
+          "Computer Science · Image Analysis and Geometry staff",
+          "https://di.ku.dk/english/staff/vip/researchers_image/"
+        ],
+        [
+          "Algebra & Geometry · announced faculty and appointments",
           "https://www.math.ku.dk/english/research/ag/"
+        ],
+        [
+          "Mathematical Sciences · staff in Danish",
+          "https://www.math.ku.dk/ansatte/vip/"
+        ],
+        [
+          "Niels Bohr Institute · Center of Gravity staff",
+          "https://nbi.ku.dk/english/research/theoretical-particle-physics-and-cosmology/the-center-for-gravity/"
         ],
         [
           "数学系或所属学院人员入口",
           "https://www.math.ku.dk/english/staff/faculty/"
+        ],
+        [
+          "Niels Bohr International Academy · Faculty",
+          "https://nbia.nbi.ku.dk/members/faculty/"
+        ],
+        [
+          "Niels Bohr International Academy · Junior Faculty",
+          "https://nbia.nbi.ku.dk/members/junior-faculty/"
+        ],
+        [
+          "Mathematical Sciences · institutional researcher directory",
+          "https://researchprofiles.ku.dk/da/organisations/institut-for-matematiske-fag/persons/"
+        ],
+        [
+          "Mathematical Sciences · Analysis & Quantum",
+          "https://www.math.ku.dk/english/research/qa/"
         ]
       ],
-      "checkedAt": "2026-11-23"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "exeter",
@@ -27065,6 +27101,421 @@
       "recordStatus": "directory"
     },
     {
+      "id": "asbjrn-christian-nordentoft",
+      "name": "Asbjørn Christian Nordentoft",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Tenure-Track Assistant Professor",
+          "url": "https://www.math.ku.dk/english/news/new-names/asbjoern-nordentoft-joins-as-tenure-track-assistant-professor/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/asbjornnordentoft/start",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/asbjornnordentoft/start",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Equidistribution of partial coverings from closed geodesics",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.aim.2026.110959"
+        },
+        {
+          "title": "Equidistribution of q-orbits of closed geodesics",
+          "year": 2026,
+          "url": "https://doi.org/10.4171/CMH/621"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic surfaces, geodesic equidistribution, and arithmetic geometry of modular curves",
+          "url": "https://doi.org/10.1016/j.aim.2026.110959"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "elisenda-feliu",
+      "name": "Elisenda Feliu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/elisenda-feliu/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://web.math.ku.dk/~efeliu/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.math.ku.dk/~efeliu/cv.html",
+      "cvType": "本人公开学术 CV（网页版）",
+      "cvStatus": null,
+      "publicationsUrl": "https://web.math.ku.dk/~efeliu/research.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The Generic Geometry of Steady State Varieties",
+          "year": 2026,
+          "url": "https://doi.org/10.1137/25M1731289"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Applied real algebraic geometry, positive solutions of parametric polynomial systems, and steady state varieties",
+          "url": "https://doi.org/10.1137/25M1731289"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "emanuel-reinecke",
+      "name": "Emanuel Reinecke",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Tenure-Track Assistant Professor",
+          "url": "https://researchprofiles.ku.dk/en/persons/emanuel-reinecke/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Relative Poincaré duality in nonarchimedean geometry",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2410.08200",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and nonarchimedean p-adic geometry, rigid-analytic varieties, moduli of curves and étale cohomology",
+          "url": "https://arxiv.org/abs/2410.08200"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "fabien-pazuki",
+      "name": "Fabien Pazuki",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/fabien-pazuki/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pazuki.perso.math.cnrs.fr/index.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pazuki.perso.math.cnrs.fr/maths.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Variation of height in an isogeny class over a function field",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2503.14318",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic and arithmetic geometry of abelian varieties, heights, rational points, isogenies and moduli spaces",
+          "url": "https://arxiv.org/abs/2503.14318"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ian-kiming",
+      "name": "Ian Kiming",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/ian-kiming/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://web.math.ku.dk/~kiming/",
+      "homepageStatus": null,
+      "cvUrl": "https://researchprofiles.ku.dk/en/persons/ian-kiming/",
+      "cvType": "本人公开学术履历（大学科研档 CV 栏）",
+      "cvStatus": null,
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/ian-kiming/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Dihedral Group, 4-Torsion on an Elliptic Curve, and a Peculiar Eigenform Modulo 4",
+          "year": 2018,
+          "url": "https://sigma-journal.com/2018/057/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic and arithmetic geometry of elliptic curves and torsion, modular forms and Galois representations",
+          "url": "https://sigma-journal.com/2018/057/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jasmin-matz",
+      "name": "Jasmin Matz",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://www.math.ku.dk/om/Nyheder/nye-navne/jasmin-matz-lektor/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Quantum ergodicity in the Benjamini–Schramm limit for locally symmetric spaces",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2604.01075",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of locally symmetric Riemannian spaces, spectral geometry and quantum ergodicity",
+          "url": "https://arxiv.org/abs/2604.01075"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lars-hesselholt",
+      "name": "Lars Hesselholt",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/lars-hesselholt",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.nagoya-u.ac.jp/~larsh/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.nagoya-u.ac.jp/~larsh/cv/cv.pdf",
+      "cvType": "本人公开学术 CV（PDF）",
+      "cvStatus": null,
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/lars-hesselholt",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the K-theory of planar cuspical curves and a new family of polytopes",
+          "year": 2014,
+          "url": "https://researchprofiles.ku.dk/en/publications/on-the-iki-theory-of-planar-cuspical-curves-and-a-new-family-of-p/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic and arithmetic geometry, p-adic cohomology, and algebraic K-theory of singular curves",
+          "url": "https://researchprofiles.ku.dk/en/publications/on-the-iki-theory-of-planar-cuspical-curves-and-a-new-family-of-p/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "morten-s-risager",
+      "name": "Morten S. Risager",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/da/persons/morten-s-risager/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://web.math.ku.dk/~risager/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.math.ku.dk/~risager/CV/",
+      "cvType": "本人公开学术 CV（网页版）",
+      "cvStatus": null,
+      "publicationsUrl": "https://web.math.ku.dk/~risager/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Equidistribution of geodesics on homology classes and analogues for free groups",
+          "year": 2005,
+          "url": "https://arxiv.org/abs/math/0509513",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential and complex geometry of hyperbolic Riemann surfaces, closed geodesics and spectral deformations",
+          "url": "https://arxiv.org/abs/math/0509513"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "nathalie-wahl",
+      "name": "Nathalie Wahl",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://www.math.ku.dk/english/staff/faculty/?pure=en%2Fpersons%2F301863",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://web.math.ku.dk/~wahl/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.math.ku.dk/~wahl/cv.pdf",
+      "cvType": "本人公开学术 CV（PDF）",
+      "cvStatus": null,
+      "publicationsUrl": "https://web.math.ku.dk/~wahl/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Hochschild homology of structured algebras",
+          "year": 2016,
+          "url": "https://researchprofiles.ku.dk/en/publications/hochschild-homology-of-structured-algebras/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Moduli of Riemann surfaces in complex geometry, homological stability of moduli, fat graphs and string topology",
+          "url": "https://researchprofiles.ku.dk/en/publications/hochschild-homology-of-structured-algebras/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "niels-martin-mller",
       "name": "Niels Martin Møller",
       "aliases": [
@@ -27075,22 +27526,20 @@
         {
           "schoolId": "copenhagen",
           "department": "数学系",
-          "title": "Associate Professor",
-          "url": "https://www.math.ku.dk/english/news/new-names/niels-martin-moeller-associate-professor-of-mathematics/",
+          "title": "Associate Professor (Promotion Programme)",
+          "url": "https://researchprofiles.ku.dk/en/persons/niels-martin-m%C3%B8ller/",
           "type": "primary",
-          "checkedAt": "2026-11-24"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
         "differential"
       ],
-      "tags": [
-        "Geometric analysis, differential geometry and geometric flows"
-      ],
+      "tags": [],
       "homepage": "https://web.math.ku.dk/~nmoller/",
       "homepageStatus": null,
       "cvUrl": "https://web.math.ku.dk/~nmoller/NielsMartinMollerCVEnglish_web.pdf",
-      "cvType": null,
+      "cvType": "本人公开学术 CV（PDF）",
       "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
@@ -27101,11 +27550,101 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Geometric analysis, differential geometry and geometric flows",
+          "text": "Differential geometry and geometric analysis of mean curvature flow, minimal surfaces and singularities",
           "url": "https://geotop.math.ku.dk/research/research-interests-geometry-topology/"
         }
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "robert-burklund",
+      "name": "Robert Burklund",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/robert-wayne-burklund/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://burklund.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://burklund.github.io/cv.pdf",
+      "cvType": "本人公开学术 CV（PDF）",
+      "cvStatus": null,
+      "publicationsUrl": "https://burklund.github.io/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Galois reconstruction of Artin–Tate ℝ-motivic spectra",
+          "year": 2026,
+          "url": "https://doi.org/10.2140/gt.2026.30.1625"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of moduli stacks of formal groups, motivic spectra and algebraic K-theory",
+          "url": "https://doi.org/10.2140/gt.2026.30.1625"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ryomei-iwasa",
+      "name": "Ryomei Iwasa",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://geotop.math.ku.dk/staff/?pure=en%2Fpersons%2F624301",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.ryomei.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.ryomei.com/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Cohomology of the moduli stack of algebraic vector bundles",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.aim.2022.108638"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, motivic cohomology, algebraic cobordism, moduli stacks of bundles and algebraic K-theory",
+          "url": "https://doi.org/10.1016/j.aim.2022.108638"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
