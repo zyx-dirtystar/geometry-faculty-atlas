@@ -3338,12 +3338,16 @@
     },
     {
       "id": "sissa",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/7 个登记来源，1 条任职或方向待核。 已收录 26 位学者，个人主页 16、CV 16、指标 0。 核对数学 29、物理 44、神经科学 21 位具名师资，并逐项对照 IGAP、理论物理及 mathLab。识别数学实验室双聘、理论物理的 Kähler、环面簇和统计物理的黎曼面方向；Pavlo Gavrylenko 已按现任 Birmingham 收录。IFPU 成员入口公开网页未返回具名清单，已用 SISSA 当期物理全表及校方小组页对照任职。Laura Donnay 现于 UMONS 带组；2025 SISSA 副教授和 IGAP 列名与当前物理总表缺名并存，SISSA 现任并聘待确认。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/10 个登记来源，0 条任职或方向待核。 已收录 26 位学者，个人主页 16、CV 16、指标 0。 核对数学 29、物理 44、神经科学 21 位具名师资，并比对 IGAP、理论物理及 mathLab 各分组。IFPU 公开成员页无具名名单；其正式规则定义关联与访问身份，SISSA 正式教职用当期物理全表及专题组具名档案确认。Laura Donnay 当前 MUR 无 SISSA 教职，SISSA 电话簿列 Other，UMONS 官方确认 2026 年 9 月起的现任研究岗。",
       "rosterLinks": [
         [
           "Mathematics Area · Geometry and Mathematical Physics",
           "https://www.math.sissa.it/content/geometry-and-mathematical-physics/index.html"
+        ],
+        [
+          "IFPU · Join Us (affiliated member criteria)",
+          "https://www.ifpu.it/join-us/"
         ],
         [
           "IFPU · 联合所成员入口",
@@ -3358,6 +3362,10 @@
           "https://www.mathlab.sissa.it/people/faculty"
         ],
         [
+          "MUR · SISSA historical and current appointment check",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
           "Neuroscience Area · 现任师资全表",
           "https://neuroscience.sissa.it/en/faculty-members-neuroscience"
         ],
@@ -3368,6 +3376,10 @@
         [
           "Physics Area · 现任师资全表",
           "https://physics.sissa.it/en/faculty-members-physics"
+        ],
+        [
+          "SISSA Phonebook · Theoretical Particle Physics (current Donnay status)",
+          "https://phonebook.sissa.it/structure/61"
         ]
       ],
       "checkedAt": "2026-11-23"
