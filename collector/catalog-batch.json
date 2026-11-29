@@ -9243,11 +9243,15 @@
     {
       "id": "bath",
       "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，64 条任职或方向待核。 已收录 6 位学者，个人主页 2、CV 0、指标 5。 已查 Algebra, Geometry, and Number Theory 官方组页及科研门户，复核首批学者。其他几何研究组及跨院联合任职仍待对账。",
+      "coverageNote": "已解析 4/5 个登记来源，103 条任职或方向待核。 已收录 19 位学者，个人主页 11、CV 3、指标 13。 已查 Algebra, Geometry, and Number Theory 官方组页及科研门户，复核首批学者。其他几何研究组及跨院联合任职仍待对账。 2026-11-30 对照数学系正式 49 数学和 28 统计/概率，另列 7 荣休、10 访问。纯数学组核完 15 学术岗、2 研究助理、8 博士生，分析组和统计组另分栏目。本批补纯数学和几何分析、统计及计算机交叉学者，补个人主页、公开 CV 和可直接核对的计量。David Calderbank 旧教授页与新名册冲突，Ross Paterson 的 Prize Fellow 聘任层级需对账。继续核查数学其余交叉方向和校内计算机、物理、工程，校级仍为工作名单。",
       "rosterLinks": [
         [
           "Algebra, Geometry and Number Theory",
           "https://www.bath.ac.uk/case-studies/algebra-geometry-and-number-theory-research/"
+        ],
+        [
+          "Analysis members",
+          "https://www.bath.ac.uk/teams/analysis-members/"
         ],
         [
           "Algebra, geometry, and number theory members",
@@ -9256,9 +9260,13 @@
         [
           "数学系或所属学院人员入口",
           "https://www.bath.ac.uk/teams/department-of-mathematical-sciences-academic-staff/"
+        ],
+        [
+          "Statistics members",
+          "https://www.bath.ac.uk/teams/statistics-members/"
         ]
       ],
-      "checkedAt": "2026-11-23"
+      "checkedAt": "2026-11-30"
     },
     {
       "id": "ucas",
@@ -15769,18 +15777,18 @@
       "affiliations": [
         {
           "schoolId": "bath",
-          "department": "数学系",
-          "title": ", Professor of Mathematics, Head of Division - Pure",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/alastair-craw/",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/alastair-craw/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
         "algebraic"
       ],
       "tags": [],
-      "homepage": null,
+      "homepage": "https://sites.google.com/view/alastair-craw/",
       "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
@@ -15823,15 +15831,74 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "My research interests lie in pure mathematics, and specifically in algebraic geometry and representation theory. Much of my research applies explicit methods to improve our understanding of moduli spaces of quiver representations and their derived categories.",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/alastair-craw/"
+          "text": "Algebraic geometry of quiver moduli, symplectic resolutions, Hilbert schemes and derived categories of coherent sheaves",
+          "url": "https://researchportal.bath.ac.uk/en/persons/alastair-craw/"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.bath.ac.uk/math-sci/contacts/academics/alastair-craw/"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alastair-king",
+      "name": "Alastair King",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Pure Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/alastair-king/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchportal.bath.ac.uk/en/persons/alastair-king/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "实验室文献列的巴斯个人目录重定向大学首页；现有科研档与机构作品列表公开。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5072556301",
+          "url": "https://openalex.org/A5072556301",
+          "orcid": "https://orcid.org/0000-0002-8399-2345",
+          "authorApiUrl": "https://api.openalex.org/authors/A5072556301",
+          "works": 33,
+          "citations": 2695,
+          "hIndex": 15,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Moduli of representations of finite dimensional algebras",
+          "year": 1994,
+          "url": "https://doi.org/10.1093/qmath/45.4.515"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of moduli spaces of quiver representations, geometric invariant theory, and derived categories of coherent sheaves",
+          "url": "https://doi.org/10.1093/qmath/45.4.515"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -15845,7 +15912,7 @@
           "title": "Professor",
           "url": "https://researchportal.bath.ac.uk/en/persons/daniel-loughran/",
           "type": "primary",
-          "checkedAt": "2026-11-24"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
@@ -15854,7 +15921,7 @@
       "tags": [
         "Algebraic geometry, arithmetic geometry and rational points"
       ],
-      "homepage": "https://researchportal.bath.ac.uk/en/persons/daniel-loughran/",
+      "homepage": "https://sites.google.com/site/danielloughran/",
       "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
@@ -15872,7 +15939,52 @@
           "url": "https://researchportal.bath.ac.uk/en/persons/daniel-loughran/"
         }
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "eric-hester",
+      "name": "Eric Hester",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Lecturer in Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/eric-hester/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ericwhester.github.io/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchportal.bath.ac.uk/en/persons/eric-hester/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "Bath 公开科研档明确 ORCID 0000-0003-1651-9141。已取同 ORCID OpenAlex A5059179157，本轮先保留论文代表作。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Orthogonal signed-distance coordinates and vector calculus near evolving curves and surfaces",
+          "year": 2023,
+          "url": "https://researchportal.bath.ac.uk/en/publications/orthogonal-signed-distance-coordinates-and-vector-calculus-near-e/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of moving curves and surfaces, orthogonal signed-distance coordinates, and geometric boundary-layer analysis",
+          "url": "https://researchportal.bath.ac.uk/en/publications/orthogonal-signed-distance-coordinates-and-vector-calculus-near-e/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -15882,11 +15994,11 @@
       "affiliations": [
         {
           "schoolId": "bath",
-          "department": "数学系",
-          "title": ", Professor of Mathematics",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/fran-burstall/",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://www.bath.ac.uk/profiles/francis-burstall-professor-francis-burstall/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
@@ -15943,19 +16055,596 @@
           "title": "Conformal Geometry of Surfaces in S4 and Quaternions",
           "year": 2002,
           "url": "https://doi.org/10.1007/b82935"
+        },
+        {
+          "title": "Harmonic Riemannian submersions between Riemannian symmetric spaces of noncompact type",
+          "year": 2024,
+          "url": "https://doi.org/10.1112/blms.13155"
         }
       ],
       "directoryEvidence": [
         {
-          "text": "My main interests lie in geometric approaches to the study of non-linear equations in Differential Geometry and Theoretical Physics. In particular, I have worked extensively on twistorial and soliton theoretic methods for harmonic maps, isothermic surfaces and related problems in both Riemannian and parabolic geometries.",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/fran-burstall/"
+          "text": "Differential geometry of harmonic maps, isothermic surfaces, conformal and discrete differential geometry, and Riemannian symmetric spaces",
+          "url": "https://doi.org/10.1112/blms.13155"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.bath.ac.uk/math-sci/contacts/academics/fran-burstall/"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gregory-sankaran",
+      "name": "Gregory Sankaran",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Pure Mathematics",
+          "url": "https://www.bath.ac.uk/profiles/professor-gregory-sankaran-gregory-sankaran/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.bath.ac.uk/masgks/gks.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://people.bath.ac.uk/masgks/gksresearch.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the generalised Kummer fourfold of the Jacobian of a genus two curve",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2505.14444",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of toroidal compactifications of moduli spaces, modular varieties, and projective models of holomorphic symplectic varieties",
+          "url": "https://arxiv.org/abs/2505.14444"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hartmut-schwetlick",
+      "name": "Hartmut Schwetlick",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Senior Lecturer in Applied Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/hartmut-schwetlick/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "校方所列个人站根目录回到大学首页，教学子页仍可访问。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Higher order curvature flows on surfaces",
+          "year": 2006,
+          "url": "https://doi.org/10.1007/s10455-006-9020-1"
+        },
+        {
+          "title": "Calculation of long time classical trajectories: algorithmic treatment and applications for molecular systems",
+          "year": 2009,
+          "url": "https://doi.org/10.1063/1.3096294"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of conformal curvature flows on Riemannian surfaces, geodesics, and variational geometry",
+          "url": "https://doi.org/10.1007/s10455-006-9020-1"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "james-h-davenport",
+      "name": "James H. Davenport",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Computer Science",
+          "title": "Hebron and Medlock Professor of Information Technology",
+          "url": "https://researchportal.bath.ac.uk/en/persons/james-davenport/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://cphc.ac.uk/wp-content/uploads/2020/04/jhd-cphcextract.pdf",
+      "cvType": "本人公开履历摘要（2020-04-03，PDF）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "Bath 与 OpenAlex 的 ORCID 和早期专著一致。OpenAlex 作者档 404 项，ORCID 搜索 314 项，范围差异尚未核清，保留任职和代表作。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the Integration of Algebraic Functions",
+          "year": 1981,
+          "url": "https://doi.org/10.1007/3-540-10290-6",
+          "type": "研究专著"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational real algebraic geometry, cylindrical algebraic decomposition, and algorithms for integral differentials and torsion divisors on algebraic curves",
+          "url": "https://doi.org/10.1007/3-540-10290-6"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "johannes-nordstrom",
+      "name": "Johannes Nordström",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Reader in Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/johannes-nordstrom/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchportal.bath.ac.uk/en/persons/johannes-nordstrom/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "Simons 合作网络链接的巴斯个人目录重定向至大学首页；现存科研门户继续作为官方任职和发表证据。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5052382587",
+          "url": "https://openalex.org/A5052382587",
+          "orcid": "https://orcid.org/0000-0001-9998-1344",
+          "authorApiUrl": "https://api.openalex.org/authors/A5052382587",
+          "works": 28,
+          "citations": 852,
+          "hIndex": 15,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "An analytic invariant of G₂ manifolds",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s00222-024-01310-z"
+        },
+        {
+          "title": "Complete noncompact G₂-manifolds from asymptotically conical Calabi–Yau 3-folds",
+          "year": 2021,
+          "url": "https://doi.org/10.1215/00127094-2020-0092"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of G₂- and Spin(7)-holonomy manifolds, calibrated geometry, and algebraic geometry of Calabi–Yau threefolds and Fano building blocks",
+          "url": "https://doi.org/10.1007/s00222-024-01310-z"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "juan-davila",
+      "name": "Juan Dávila",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/juan-davila-bonczos/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "个人网站公开检索仅见同名非学者；旧 CMM 页面为历史项目简介。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5062456925",
+          "url": "https://openalex.org/A5062456925",
+          "orcid": "https://orcid.org/0000-0002-7058-7930",
+          "authorApiUrl": "https://api.openalex.org/authors/A5062456925",
+          "works": 95,
+          "citations": 3443,
+          "hIndex": 33,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Finite topology self-translating surfaces for the mean curvature flow in R³",
+          "year": 2017,
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870816308209"
+        },
+        {
+          "title": "Nonlocal s-minimal surfaces and Lawson cones",
+          "year": 2018,
+          "url": "https://doi.org/10.4310/jdg/1525399218"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Geometric analysis of minimal surfaces, nonlocal curvature, translating solitons and mean curvature flow",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870816308209"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "karim-anaya-izquierdo",
+      "name": "Karim Anaya-Izquierdo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Senior Lecturer in Statistics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/karim-anaya-izquierdo/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://karim-ai.netlify.app/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchportal.bath.ac.uk/en/persons/karim-anaya-izquierdo/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5079328197",
+          "url": "https://openalex.org/A5079328197",
+          "orcid": "https://orcid.org/0000-0001-9718-5256",
+          "authorApiUrl": "https://api.openalex.org/authors/A5079328197",
+          "works": 32,
+          "citations": 436,
+          "hIndex": 11,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Computational information geometry in statistics: foundations",
+          "year": 2013,
+          "url": "https://researchportal.bath.ac.uk/en/publications/computational-information-geometry-in-statistics-foundations/"
+        },
+        {
+          "title": "Towards the Geometry of Model Sensitivity: an Illustration",
+          "year": 2017,
+          "url": "https://doi.org/10.1007/978-3-319-47058-0_2"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and computational information geometry of statistical models, mixture families, and probability simplices",
+          "url": "https://researchportal.bath.ac.uk/en/publications/computational-information-geometry-in-statistics-foundations/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lewis-topley",
+      "name": "Lewis Topley",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/lewis-topley/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/lewistopley/home",
+      "homepageStatus": null,
+      "cvUrl": "https://www.math.unipd.it/~lewis/CV_LT.pdf",
+      "cvType": "本人公开学术 CV（2016 年历史版本，PDF）",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/view/lewistopley/home",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5004049646",
+          "url": "https://openalex.org/A5004049646",
+          "orcid": "https://orcid.org/0000-0002-4701-4384",
+          "authorApiUrl": "https://api.openalex.org/authors/A5004049646",
+          "works": 32,
+          "citations": 226,
+          "hIndex": 10,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Equivariant deformation theory for nilpotent slices in symplectic Lie algebras",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/qmath/haae063"
+        },
+        {
+          "title": "Shifted twisted Yangians and Slodowy slices in classical Lie algebras",
+          "year": 2026,
+          "url": "https://researchportal.bath.ac.uk/en/publications/shifted-twisted-yangians-and-slodowy-slices-in-classical-lie-algebr/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and geometric representation theory of Slodowy slices and nilpotent orbits, Poisson geometry and finite W-algebras",
+          "url": "https://doi.org/10.1093/qmath/haae063"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "manuel-del-pino",
+      "name": "Manuel del Pino",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/manuel-del-pino/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "独立个人主页与公开 CV 暂未从巴斯科研档、SAMBa 个人卡或学会记录取得；原作和科研作品列表可查。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5064625916",
+          "url": "https://openalex.org/A5064625916",
+          "orcid": "https://orcid.org/0000-0001-6048-0657",
+          "authorApiUrl": "https://api.openalex.org/authors/A5064625916",
+          "works": 198,
+          "citations": 10556,
+          "hIndex": 54,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Finite topology self-translating surfaces for the mean curvature flow in R³",
+          "year": 2017,
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870816308209"
+        },
+        {
+          "title": "Nonlocal s-minimal surfaces and Lawson cones",
+          "year": 2018,
+          "url": "https://doi.org/10.4310/jdg/1525399218"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of minimal surfaces, curvature flow, and blow-up in harmonic map flow",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0001870816308209"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mason-pember",
+      "name": "Mason Pember",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Lecturer in Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/mason-pember/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/masonpember/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/site/masonpember/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "Bath ORCID 与 OpenAlex A5080644944 同人。ORCID 作品列表 27 条，作者档案 24 条，抽查有本人具名章节的 authorship 无作者 ID。作品归并未进一步对账，计量留空。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Conformal geometry of quasi-umbilical timelike surfaces",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s12220-025-02105-1"
+        },
+        {
+          "title": "Discrete Weierstrass-type representations",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00454-022-00439-z"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Smooth and discrete differential geometry of isothermic surfaces, Lie sphere geometry, Weingarten surfaces, and integrable systems",
+          "url": "https://doi.org/10.1007/s12220-025-02105-1"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "monica-musso",
+      "name": "Monica Musso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/monica-musso/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/monicamusso/home",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/monicamusso/home/short-cv",
+      "cvType": "本人公开学术简历（网页）",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/view/monicamusso/home/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5004342994",
+          "url": "https://openalex.org/A5004342994",
+          "orcid": "https://orcid.org/0000-0002-2564-0931",
+          "authorApiUrl": "https://api.openalex.org/authors/A5004342994",
+          "works": 165,
+          "citations": 4027,
+          "hIndex": 38,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Existence theorems of the fractional Yamabe problem",
+          "year": 2018,
+          "url": "https://doi.org/10.2140/apde.2018.11.75"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of conformal metrics, fractional and boundary Yamabe problems, and curvature equations",
+          "url": "https://doi.org/10.2140/apde.2018.11.75"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -15965,19 +16654,17 @@
       "affiliations": [
         {
           "schoolId": "bath",
-          "department": "数学系",
-          "title": ", Professor of Mathematics",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/roger-moser/",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/roger-moser/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
         "differential"
       ],
-      "tags": [
-        "For more details see my personal webpage"
-      ],
+      "tags": [],
       "homepage": "https://sites.google.com/view/roger-moser/home",
       "homepageStatus": null,
       "cvUrl": null,
@@ -16018,18 +16705,83 @@
         }
       ],
       "identityUrl": null,
-      "papers": [],
+      "papers": [
+        {
+          "title": "The ∞-Elastica Problem on a Riemannian Manifold",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s12220-023-01281-2"
+        }
+      ],
       "directoryEvidence": [
         {
-          "text": "I am a mathematical analyst with interests in partial differential equations, the calculus of variations, and geometric analysis. For more details see my personal webpage .",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/roger-moser/"
+          "text": "Differential geometry and geometric analysis of elastica, geodesic curvature on Riemannian manifolds, and harmonic maps",
+          "url": "https://doi.org/10.1007/s12220-023-01281-2"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.bath.ac.uk/math-sci/contacts/academics/roger-moser/"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tristan-pryer",
+      "name": "Tristan Pryer",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bath",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/tristan-pryer/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://tristanpryer.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://tristanpryer.com/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5016415517",
+          "url": "https://openalex.org/A5016415517",
+          "orcid": "https://orcid.org/0000-0003-4499-0563",
+          "authorApiUrl": "https://api.openalex.org/authors/A5016415517",
+          "works": 123,
+          "citations": 1225,
+          "hIndex": 17,
+          "worksScope": "OpenAlex 作者索引成果总数（含多种成果类型）",
+          "citationScope": "OpenAlex 作者档案累计引用",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Applications of Nonvariational Finite Element Methods to Monge–Ampère Type Equations",
+          "year": 2013,
+          "url": "https://doi.org/10.1007/978-3-642-33134-3_47"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of prescribed Gaussian curvature and nonlinear elliptic geometric equations",
+          "url": "https://doi.org/10.1007/978-3-642-33134-3_47"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -16039,26 +16791,23 @@
       "affiliations": [
         {
           "schoolId": "bath",
-          "department": "数学系",
-          "title": ", Reader in Analysis",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/veronique-fischer/index.html",
+          "department": "Department of Mathematical Sciences",
+          "title": "Reader in Analysis",
+          "url": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
         "differential"
       ],
-      "tags": [
-        "See https:",
-        "www.veroniquefischer.com"
-      ],
-      "homepage": null,
+      "tags": [],
+      "homepage": "https://www.veroniquefischer.com/",
       "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
       "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer/publications/",
+      "publicationsUrl": "https://www.veroniquefischer.com/publications",
       "publicationCounts": [
         {
           "value": 13,
@@ -16092,19 +16841,26 @@
           "citationScope": "OpenAlex 作者档案累计引用"
         }
       ],
-      "identityUrl": null,
-      "papers": [],
+      "identityUrl": "https://openalex.org/authors/A5000394811",
+      "papers": [
+        {
+          "title": "Quantization on Filtered Manifolds",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2412.17448",
+          "type": "预印本"
+        }
+      ],
       "directoryEvidence": [
         {
-          "text": "See https://www.veroniquefischer.com/ . Harmonic analyst working at the interface of harmonic analysis, microlocal and semiclassical analysis, and spectral geometry. My research develops pseudodifferential and semiclassical methods on Lie groups, nilmanifolds and filtered manifolds, with applications to sub-Riemannian geometry, non-elliptic operators and mathematical physics.",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/veronique-fischer/index.html"
+          "text": "Differential geometry and geometric analysis of filtered manifolds, nilmanifolds, and subelliptic operators",
+          "url": "https://arxiv.org/abs/2412.17448"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.bath.ac.uk/math-sci/contacts/academics/veronique-fischer/index.html"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -16114,11 +16870,11 @@
       "affiliations": [
         {
           "schoolId": "bath",
-          "department": "数学系",
-          "title": ", Senior Lecturer in Pure Mathematics",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/xiuping-su/",
+          "department": "Department of Mathematical Sciences",
+          "title": "Senior Lecturer in Pure Mathematics",
+          "url": "https://researchportal.bath.ac.uk/en/persons/xiuping-su/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
@@ -16165,18 +16921,24 @@
         }
       ],
       "identityUrl": null,
-      "papers": [],
+      "papers": [
+        {
+          "title": "A geometric realisation of 0-Schur and 0-Hecke algebras",
+          "year": 2015,
+          "url": "https://purehost.bath.ac.uk/ws/portalfiles/portal/109305778/Published_version.pdf"
+        }
+      ],
       "directoryEvidence": [
         {
-          "text": "My research interests are quiver representation theory (or representation theory of associative algebras) and its related topics. Quiver representation theory has broad connections to various subjects in mathematics, e.g. Kac-Moody Lie algebras, quantum groups, cluster algebras and algebraic geometry. In particular, I have been working on the following topics: tame behavior of wild quivers, degeneration orders in derived categories, Grassmannian cluster algebras and the interaction between quivers, Lie theory and Schur algebras. / My research interests are quiver representation theory (or representation theory of associative algebras) and its related topics. Quiver representation theory has broad connections to various subjects in mathematics, e.g. Kac-Moody Lie algebras, quantum groups, cluster algebras and algebraic geometry.",
-          "url": "https://www.bath.ac.uk/math-sci/contacts/academics/xiuping-su/"
+          "text": "Algebraic geometry of double flag varieties and their orbits, geometric realizations of Schur algebras, and quantum flag varieties",
+          "url": "https://purehost.bath.ac.uk/ws/portalfiles/portal/109305778/Published_version.pdf"
         },
         {
           "text": "个人研究或论文来源",
           "url": "https://www.bath.ac.uk/math-sci/contacts/academics/xiuping-su/"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {

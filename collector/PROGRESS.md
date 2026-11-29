@@ -1,9 +1,9 @@
 # 几何学者库进度
 
 更新日期 2026-11-30。QS 2026 数学 200 所，软科 GRAS 2026 数学 100 所，两榜合并去重 222 所。已登记来源 222 所，至少有一个已解析来源 222 所。
-目录去重后共 22663 条学者与学校记录，来源外的任职或研究交叉需要继续复核。
-网页收录 2056 位，覆盖 220 所。有个人主页 1263 位、公开 CV 721 位、发表列表 945 位、代表作 726 位、机构或作者计数 293 位、OpenAlex 指标 434 位、Google Scholar 指标 33 位。
-有 6605 个个人页面的可读访问记录。校级全名单对账完成 50 所。
+目录去重后共 22718 条学者与学校记录，来源外的任职或研究交叉需要继续复核。
+网页收录 2069 位，覆盖 220 所。有个人主页 1272 位、公开 CV 724 位、发表列表 954 位、代表作 742 位、机构或作者计数 293 位、OpenAlex 指标 442 位、Google Scholar 指标 33 位。
+有 6590 个个人页面的可读访问记录。校级全名单对账完成 50 所。
 
 ## 公开 CV 链接复核
 
@@ -186,7 +186,7 @@
 | 莫斯科物理技术学院 | =116 | — | 工作名单 | [Centre of Pure Mathematics · graduate courses and lecturers](https://puremaths.ru/courses.html) · [Centre of Pure Mathematics · Staff (English and Russian matched)](https://puremaths.ru/staff_en.html) · [Centre of Pure Mathematics · Сотрудники](https://puremaths.ru/staff.html) · [Members – Laboratory of Combinatorial and Geometric Structures](https://combgeo.org/en/members/) · [Steklov 研究所联合教席（仅部分范围）](https://www.mi.ras.ru/index.php/cs/i/index.php?c=chairmfti&l=1) | 3 | 0 / 0 / 0 | 12 |
 | 马德里自治大学 | =116 | — | 工作名单 | [数学系或所属学院人员入口](https://www.uam.es/ciencias/facultad/departamentos/matematicas/listado-pdi) | 1 | 1 / 1 / 0 | 79 |
 | 波士顿大学 | =119 | — | 工作名单 | [Geometry and Physics](https://www.bu.edu/math/research/geometry-and-physics/) · [数学系或所属学院人员入口](https://www.bu.edu/math/people/faculty/) | 1 | 1 / 0 / 0 | 43 |
-| 巴斯大学 | =119 | — | 工作名单 | [Algebra, Geometry and Number Theory](https://www.bath.ac.uk/case-studies/algebra-geometry-and-number-theory-research/) · [Algebra, geometry, and number theory members](https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/) · [数学系或所属学院人员入口](https://www.bath.ac.uk/teams/department-of-mathematical-sciences-academic-staff/) | 6 | 2 / 0 / 5 | 64 |
+| 巴斯大学 | =119 | — | 工作名单 | [Algebra, Geometry and Number Theory](https://www.bath.ac.uk/case-studies/algebra-geometry-and-number-theory-research/) · [Analysis members](https://www.bath.ac.uk/teams/analysis-members/) · [Algebra, geometry, and number theory members](https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/) · [数学系或所属学院人员入口](https://www.bath.ac.uk/teams/department-of-mathematical-sciences-academic-staff/) · [Statistics members](https://www.bath.ac.uk/teams/statistics-members/) | 19 | 11 / 3 / 13 | 103 |
 | 中国科学院大学 | =119 | — | 工作名单 | [师资队伍](https://math.ucas.ac.cn/szdw) · [数学科学学院教研室](https://math.ucas.ac.cn/index.php/zh-CN/about/jiaoyanshi) · [数学系或所属学院人员入口](https://math.ucas.ac.cn/index.php/en/facultystaff) · [数学科学学院专任教师](https://math.ucas.ac.cn/index.php/zh-CN/szdw/fulltimeteacher) · [分析数学与微分方程](https://math.ucas.ac.cn/index.php/zh-CN/szdw/fulltimeteacher/jys2) | 2 | 2 / 0 / 1 | 67 |
 | 阿德莱德大学 | =122 | — | 工作名单 | [Our research](https://adelaide.edu.au/about/school/mathematical-sciences/our-research/) · [数学系或所属学院人员入口](https://adelaide.edu.au/about/school/mathematical-sciences/our-people/) | 1 | 1 / 0 / 0 | 50 |
 | 慕尼黑大学 | =122 | — | 工作名单 | [Mathematisches Institut · Algebraische Geometrie](https://www.math.lmu.de/de/forschung/arbeitsgruppen/algebraische-geometrie/) · [- Department of Mathematics - LMU München](https://www.math.lmu.de/en/forschung/arbeitsgruppen/algebraische-geometrie/) · [数学系或所属学院人员入口](https://www.math.lmu.de/de/personen/professorinnen-und-professoren/) | 2 | 2 / 0 / 0 | 23 |
@@ -374,7 +374,7 @@
 - 印度理工学院卡拉格普尔分校。已查院系 Faculty 入口、官方科研概况、继续教育项目与院系内部实验室。科研概况列 37 名教师但未具名，实验室名单仅覆盖该组，两条线索均无法覆盖院系全量方向。已核对一位代数几何研究者。 2026-11-29 通过本校个人档案的 Faculty 侧栏补出数学 40 人及物理 47 人两份具名完整索引，补入已确认的代数簇、拟复结构、极小曲面、Poisson 几何和相对论曲率方向。数学、物理、CSE、机械工程总入口的命令行 HTTPS 连接失败，官方索引中的部分单人档仍可读。当前仍需核对部分个人研究、计算／工程方向，以及理论研究中心 26 位联属名册（中心入口超时）；保留校级待核。 Swanand Ravindra Khare 的矩阵流形数值优化和代数几何研讨班需要进一步区分独立几何研究与常规工具。
 - 莫斯科物理技术学院。已查俄文系所结构、现代数学课程、2025–26 高等数学选修课及校方教务。课程授课与现任导师分开，继续保留任职来源缺项。 新增纯数学中心双语现任表 21 项、中心结构与研究课程。逐个区分独立科研任职、其他大学荣休与跨机构联聘。
 - 马德里自治大学。已查数学系人员、博士研究方向和学者公开 CV 并核对具名现任任职。学院之外的研究组与联合人员仍待对账。
-- 巴斯大学。已查 Algebra, Geometry, and Number Theory 官方组页及科研门户，复核首批学者。其他几何研究组及跨院联合任职仍待对账。
+- 巴斯大学。已查 Algebra, Geometry, and Number Theory 官方组页及科研门户，复核首批学者。其他几何研究组及跨院联合任职仍待对账。 2026-11-30 对照数学系正式 49 数学和 28 统计/概率，另列 7 荣休、10 访问。纯数学组核完 15 学术岗、2 研究助理、8 博士生，分析组和统计组另分栏目。本批补纯数学和几何分析、统计及计算机交叉学者，补个人主页、公开 CV 和可直接核对的计量。David Calderbank 旧教授页与新名册冲突，Ross Paterson 的 Prize Fellow 聘任层级需对账。继续核查数学其余交叉方向和校内计算机、物理、工程，校级仍为工作名单。
 - 中国科学院大学。已查看数学科学学院相关名录及校级个人页，核对两位教师的教授任职与研究方向。中科院相关院所双聘和院系覆盖仍待核。
 - 慕尼黑大学。已核录代数与几何组教授名单，并用个人研究页确认部分常任人员。微分几何组旧页和现任、休任变动仍待复核。
 - 维也纳工业大学。已提取 E104 下微分几何与几何结构小组的当前人员和公开职级。代数、其他研究单元与联合身份仍待对账。 2026-11-29 由校方当期任职报告与具名论文补录研究微分几何的 Gerben Oling。
@@ -444,7 +444,6 @@
 - 巴塞罗那大学 · Departament de Matemàtiques i Informàtica · Membres。机构网站限制了目录请求。 [Departament de Matemàtiques i Informàtica · Membres](https://web.ub.edu/ca/web/departament-matematiques-informatica/membres)
 - 巴塞罗那大学 · Research groups。机构网站限制了目录请求。 [Research groups](https://web.ub.edu/ca/web/departament-matematiques-informatica/grups-de-recerca)
 - 巴斯大学 · Algebra, Geometry and Number Theory。已保存网页，目录为动态列表或结构尚未对账。 [Algebra, Geometry and Number Theory](https://www.bath.ac.uk/case-studies/algebra-geometry-and-number-theory-research/)
-- 巴斯大学 · Algebra, geometry, and number theory members。已保存网页，目录为动态列表或结构尚未对账。 [Algebra, geometry, and number theory members](https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/)
 - 北京航空航天大学 · 科研方向-北京航空航天大学 数学科学学院。已保存网页，目录为动态列表或结构尚未对账。 [科研方向-北京航空航天大学 数学科学学院](https://math.buaa.edu.cn/jxky/kyfx.htm)
 - 加州大学伯克利分校 · 数学系 Geometry/Topology。已保存网页，目录为动态列表或结构尚未对账。 [数学系 Geometry/Topology](https://math.berkeley.edu/research/areas/geometry-topology)
 - 伯明翰大学 · Geometry and Mathematical Physics。已保存网页，目录为动态列表或结构尚未对账。 [Geometry and Mathematical Physics](https://www.birmingham.ac.uk/research/centres-institutes/research-in-mathematics/geometry-and-mathematical-physics-research-group)

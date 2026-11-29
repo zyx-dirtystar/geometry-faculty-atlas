@@ -1012,14 +1012,24 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "bath-analysis-b170",
+      "school": "bath",
+      "url": "https://www.bath.ac.uk/teams/analysis-members/",
+      "label": "Analysis members",
+      "status": "parsed",
+      "count": 29,
+      "checked_at": "2026-11-30",
+      "note": "分析组 14 个教师，4 个访问或荣休，2 个研究助理，9 个分条列出的博士生。浏览器页面有嵌入在同一列表块的多个名册，按实际栏目拆开。"
+    },
+    {
       "id": "bath-full-audit-source",
       "school": "bath",
       "url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
       "label": "Algebra, geometry, and number theory members",
-      "status": "needs_adapter",
-      "count": 0,
-      "checked_at": "2026-11-23",
-      "note": "已保存网页，目录为动态列表或结构尚未对账。"
+      "status": "parsed",
+      "count": 25,
+      "checked_at": "2026-11-30",
+      "note": "纯数学正式页分学术教师与奖聘 15、在组研究助理 2、博士生 8。按页面分类并对 15 个学术名单逐人和全系名册比对。"
     },
     {
       "id": "bath-math-source",
@@ -1030,6 +1040,16 @@
       "count": 94,
       "checked_at": "2026-11-23",
       "note": ""
+    },
+    {
+      "id": "bath-stats-b170",
+      "school": "bath",
+      "url": "https://www.bath.ac.uk/teams/statistics-members/",
+      "label": "Statistics members",
+      "status": "parsed",
+      "count": 44,
+      "checked_at": "2026-11-30",
+      "note": "统计正式教师 17，研究岗 6，博士生 21。正式教师与数学系统计与概率联合目录交叉。"
     },
     {
       "id": "beihang-full-audit-source",
@@ -46560,6 +46580,870 @@
       }
     },
     {
+      "source": "bath-analysis-b170",
+      "person_key": "amirrezaharandi",
+      "school": "bath",
+      "record": {
+        "name": "Amirreza Harandi",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/amirreza-harandi",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "averkiosaverkiou",
+      "school": "bath",
+      "record": {
+        "name": "Averkios Averkiou",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/averkios-averkiou",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "chuanjiewu",
+      "school": "bath",
+      "record": {
+        "name": "Chuanjie Wu",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/chuanjie-wu",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "danielabraham",
+      "school": "bath",
+      "record": {
+        "name": "Daniel Abraham",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/daniel-abraham",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "eliottvansteirteghem",
+      "school": "bath",
+      "record": {
+        "name": "Eliott Van Steirteghem",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/eliott-van-steirteghem",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "euanspence",
+      "school": "bath",
+      "record": {
+        "name": "Euan Spence",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/euan-spence",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "generyan",
+      "school": "bath",
+      "record": {
+        "name": "Gene Ryan",
+        "title": "Visiting or Emeritus Professor",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/gene-ryan",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "geoffreyburton",
+      "school": "bath",
+      "record": {
+        "name": "Geoffrey Burton",
+        "title": "Visiting or Emeritus Professor",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/geoffrey-burton",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "hartmutlogemann",
+      "school": "bath",
+      "record": {
+        "name": "Hartmut Logemann",
+        "title": "Visiting or Emeritus Professor",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/hartmut-logemann",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "hartmutschwetlick",
+      "school": "bath",
+      "record": {
+        "name": "Hartmut Schwetlick",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/hartmut-schwetlick",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "jeysivaloganathan",
+      "school": "bath",
+      "record": {
+        "name": "Jey Sivaloganathan",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/jeyabal-sivaloganathan",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "johntolandfrsfrse",
+      "school": "bath",
+      "record": {
+        "name": "John Toland FRS FRSE",
+        "title": "Visiting or Emeritus Professor",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/john-toland",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "joshpayne",
+      "school": "bath",
+      "record": {
+        "name": "Josh Payne",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/josh-payne",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "juandavila",
+      "school": "bath",
+      "record": {
+        "name": "Juan Davila",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/juan-davila-bonczos",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "karstenmatthies",
+      "school": "bath",
+      "record": {
+        "name": "Karsten Matthies",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/karsten-matthies",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "kirillcherednichenko",
+      "school": "bath",
+      "record": {
+        "name": "Kirill Cherednichenko",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/kirill-cherednichenko",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "manueldelpino",
+      "school": "bath",
+      "record": {
+        "name": "Manuel del Pino",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/manuel-del-pino",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "markopmeer",
+      "school": "bath",
+      "record": {
+        "name": "Mark Opmeer",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/mark-opmeer",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "matthewschrecker",
+      "school": "bath",
+      "record": {
+        "name": "Matthew Schrecker",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/matthew-schrecker",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "mihailskosmans",
+      "school": "bath",
+      "record": {
+        "name": "Mihails Kosmans",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/mihails-kosmans",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "mileswheeler",
+      "school": "bath",
+      "record": {
+        "name": "Miles Wheeler",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/miles-wheeler",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "monicamusso",
+      "school": "bath",
+      "record": {
+        "name": "Monica Musso",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/monica-musso",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "olivergough",
+      "school": "bath",
+      "record": {
+        "name": "Oliver Gough",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/oliver-gough",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "rogermoser",
+      "school": "bath",
+      "record": {
+        "name": "Roger Moser",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/roger-moser",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "ruilinhu",
+      "school": "bath",
+      "record": {
+        "name": "Ruilin Hu",
+        "title": "Research Associate",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/ruilin-hu",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "shrishparmeshwar",
+      "school": "bath",
+      "record": {
+        "name": "Shrish Parmeshwar",
+        "title": "Research Associate",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/shrish-parmeshwar/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "tobiasbarker",
+      "school": "bath",
+      "record": {
+        "name": "Tobias Barker",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/tobias-barker",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "veroniquefischer",
+      "school": "bath",
+      "record": {
+        "name": "Veronique Fischer",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-analysis-b170",
+      "person_key": "yitingyao",
+      "school": "bath",
+      "record": {
+        "name": "Yiting Yao",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/yiting-yao/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/analysis-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "alastaircraw",
+      "school": "bath",
+      "record": {
+        "name": "Alastair Craw",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://sites.google.com/view/alastair-craw/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "alastairking",
+      "school": "bath",
+      "record": {
+        "name": "Alastair King",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/alastair-king/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "alexbarrett",
+      "school": "bath",
+      "record": {
+        "name": "Alex Barrett",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/alex-barrett",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "ameenhassan",
+      "school": "bath",
+      "record": {
+        "name": "Ameen Hassan",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/ameen-hassan",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "conanpickford",
+      "school": "bath",
+      "record": {
+        "name": "Conan Pickford",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "danielloughran",
+      "school": "bath",
+      "record": {
+        "name": "Daniel Loughran",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://sites.google.com/site/danielloughran/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "elliscaird",
+      "school": "bath",
+      "record": {
+        "name": "Ellis Caird",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/ellis-caird",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "francisburstall",
+      "school": "bath",
+      "record": {
+        "name": "Francis Burstall",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/fran-burstall/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "gregorysankaran",
+      "school": "bath",
+      "record": {
+        "name": "Gregory Sankaran",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/gregory-sankaran/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "gunnartraustason",
+      "school": "bath",
+      "record": {
+        "name": "Gunnar Traustason",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/gunnar-traustason/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "harryshaw",
+      "school": "bath",
+      "record": {
+        "name": "Harry Shaw",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://sites.google.com/view/harry-c-shaw/home",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "jamesdavenport",
+      "school": "bath",
+      "record": {
+        "name": "James Davenport",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "http://staff.bath.ac.uk/masjhd",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "joelsummerfieldrepresentationtheory",
+      "school": "bath",
+      "record": {
+        "name": "Joel Summerfield. Representation theory",
+        "title": "Research Associate",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "johannesnordstrom",
+      "school": "bath",
+      "record": {
+        "name": "Johannes Nordström",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/johannes-nordstrom/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "julietavernier",
+      "school": "bath",
+      "record": {
+        "name": "Julie Tavernier",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://julietavernier.com/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "katerinasanticola",
+      "school": "bath",
+      "record": {
+        "name": "Katerina Santicola",
+        "title": "Research Associate",
+        "research": "",
+        "profile": "https://sites.google.com/view/katerinasanticola/home",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "lewisgroves",
+      "school": "bath",
+      "record": {
+        "name": "Lewis Groves",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/lewis-groves",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "lewistopley",
+      "school": "bath",
+      "record": {
+        "name": "Lewis Topley",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://sites.google.com/view/lewistopley/home",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "masonpember",
+      "school": "bath",
+      "record": {
+        "name": "Mason Pember",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://sites.google.com/site/masonpember/home",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "riccardogiappichini",
+      "school": "bath",
+      "record": {
+        "name": "Riccardo Giappichini",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "rogermoser",
+      "school": "bath",
+      "record": {
+        "name": "Roger Moser",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/roger-moser/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "rosspaterson",
+      "school": "bath",
+      "record": {
+        "name": "Ross Paterson",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://ramifiedprime.github.io/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "thomascottrell",
+      "school": "bath",
+      "record": {
+        "name": "Thomas Cottrell",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/thomas-cottrell",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "veroniquefischer",
+      "school": "bath",
+      "record": {
+        "name": "Veronique Fischer",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-full-audit-source",
+      "person_key": "xiupingsu",
+      "school": "bath",
+      "record": {
+        "name": "Xiuping Su",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/xiuping-su/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/algebra-geometry-and-number-theory-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
       "source": "bath-math-source",
       "person_key": "alastaircraw",
       "school": "bath",
@@ -48061,6 +48945,710 @@
         "source_kind": "department",
         "source_url": "https://www.bath.ac.uk/teams/department-of-mathematical-sciences-academic-staff/",
         "checked_at": "2026-11-23"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "adeebmahmood",
+      "school": "bath",
+      "record": {
+        "name": "Adeeb Mahmood",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/adeeb-mahmood",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "amandinepierrot",
+      "school": "bath",
+      "record": {
+        "name": "Amandine Pierrot",
+        "title": "Research staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/amandine-pierrot",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "andrewchallenger",
+      "school": "bath",
+      "record": {
+        "name": "Andrew Challenger",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/andrew-challenger",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "annierussell",
+      "school": "bath",
+      "record": {
+        "name": "Annie Russell",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/annie-russell",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "anushachaudhury",
+      "school": "bath",
+      "record": {
+        "name": "Anusha Chaudhury",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/anusha-chaudhury",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "beateehrhardt",
+      "school": "bath",
+      "record": {
+        "name": "Beate Ehrhardt",
+        "title": "Research staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/beate-ehrhardt/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "chiaraboetti",
+      "school": "bath",
+      "record": {
+        "name": "Chiara Boetti",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/chiara-boetti",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "chrisjennison",
+      "school": "bath",
+      "record": {
+        "name": "Chris Jennison",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/christopher-jennison",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "christianrohrbeck",
+      "school": "bath",
+      "record": {
+        "name": "Christian Rohrbeck",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/christian-rohrbeck",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "coreyvoller",
+      "school": "bath",
+      "record": {
+        "name": "Corey Voller",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/corey-voller",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "davidjones",
+      "school": "bath",
+      "record": {
+        "name": "David Jones",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/david-jones",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "edozieiweka",
+      "school": "bath",
+      "record": {
+        "name": "Edozie Iweka",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/statistics-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "elenapaglierani",
+      "school": "bath",
+      "record": {
+        "name": "Elena Paglierani",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/statistics-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "emikodupont",
+      "school": "bath",
+      "record": {
+        "name": "Emiko Dupont",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/emiko-dupont",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "ensorpalacios",
+      "school": "bath",
+      "record": {
+        "name": "Ensor Palacios",
+        "title": "Research staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/ensor-palacios",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "evangelosevangelou",
+      "school": "bath",
+      "record": {
+        "name": "Evangelos Evangelou",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/evangelos-evangelou",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "haiyanzheng",
+      "school": "bath",
+      "record": {
+        "name": "Haiyan Zheng",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/haiyan-zheng",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "ilariabussoli",
+      "school": "bath",
+      "record": {
+        "name": "Ilaria Bussoli",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/ilaria-bussoli",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "jamesfoadi",
+      "school": "bath",
+      "record": {
+        "name": "James Foadi",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/james-foadi",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "johnayanwale",
+      "school": "bath",
+      "record": {
+        "name": "John Ayanwale",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/statistics-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "julianfaraway",
+      "school": "bath",
+      "record": {
+        "name": "Julian Faraway",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/julian-faraway",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "kariheine",
+      "school": "bath",
+      "record": {
+        "name": "Kari Heine",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/kari-heine",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "karimanayaizquierdo",
+      "school": "bath",
+      "record": {
+        "name": "Karim Anaya-Izquierdo",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/karim-anaya-izquierdo",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "kirstinstrokorb",
+      "school": "bath",
+      "record": {
+        "name": "Kirstin Strokorb",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/kirstin-strokorb",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "llaragonzalezcolubi",
+      "school": "bath",
+      "record": {
+        "name": "Llara González Colubi",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/statistics-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "luanaboumendil",
+      "school": "bath",
+      "record": {
+        "name": "Luana Boumendil",
+        "title": "Research staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/luana-boumendil",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "lukehamil",
+      "school": "bath",
+      "record": {
+        "name": "Luke Hamil",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://www.bath.ac.uk/teams/statistics-members/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "mattnunes",
+      "school": "bath",
+      "record": {
+        "name": "Matt Nunes",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/matthew-nunes-2",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "merrileehurn",
+      "school": "bath",
+      "record": {
+        "name": "Merrilee Hurn",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/merrilee-hurn",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "naeunkim",
+      "school": "bath",
+      "record": {
+        "name": "Na Eun Kim",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/na-eun-kim",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "nezadvorsak",
+      "school": "bath",
+      "record": {
+        "name": "Neža Dvorsak",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/neza-dvorsak",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "nirvoloshin",
+      "school": "bath",
+      "record": {
+        "name": "Nir Voloshin",
+        "title": "Research staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/nir-voloshin",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "oliverbrady",
+      "school": "bath",
+      "record": {
+        "name": "Oliver Brady",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/oliver-brady",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "paddyotoole",
+      "school": "bath",
+      "record": {
+        "name": "Paddy O'Toole",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/paddy-otoole",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "rachelcarrington",
+      "school": "bath",
+      "record": {
+        "name": "Rachel Carrington",
+        "title": "Research staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/rachel-carrington",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "ruchenliu",
+      "school": "bath",
+      "record": {
+        "name": "Ruchen Liu",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/ruchen-liu",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "samuelwilliams",
+      "school": "bath",
+      "record": {
+        "name": "Samuel Williams",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/samuel-williams",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "sandipanroy",
+      "school": "bath",
+      "record": {
+        "name": "Sandipan Roy",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/sandipan-roy",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "sebastianquintanillaterminel",
+      "school": "bath",
+      "record": {
+        "name": "Sebastian Quintanilla Terminel",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/sebastian-quintanilla-terminel",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "shiyiding",
+      "school": "bath",
+      "record": {
+        "name": "Shiyi Ding",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/shiyi-ding",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "simonshaw",
+      "school": "bath",
+      "record": {
+        "name": "Simon Shaw",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/simon-shaw",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "sinyoungpark",
+      "school": "bath",
+      "record": {
+        "name": "Sinyoung Park",
+        "title": "PhD student",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/sinyoung-park",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "theresasmith",
+      "school": "bath",
+      "record": {
+        "name": "Theresa Smith",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/theresa-smith",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "bath-stats-b170",
+      "person_key": "thomasburnett",
+      "school": "bath",
+      "record": {
+        "name": "Thomas Burnett",
+        "title": "Academic staff",
+        "research": "",
+        "profile": "https://researchportal.bath.ac.uk/en/persons/thomas-burnett",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.bath.ac.uk/teams/statistics-members/",
+        "checked_at": "2026-11-30"
       }
     },
     {
@@ -560367,32 +561955,6 @@
       "checked_at": "2026-11-23"
     },
     {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/alastair-craw/",
-      "cache_id": "profile-c90d541aaf4c487e",
-      "status": "parsed",
-      "record": {
-        "research": "My research interests lie in pure mathematics, and specifically in algebraic geometry and representation theory. Much of my research applies explicit methods to improve our understanding of moduli spaces of quiver representations and their derived categories.",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/alastair-craw/publications/",
-        "orcid": "0000-0002-5865-1709",
-        "publication_counts": [
-          {
-            "value": 34,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/alastair-craw/publications/"
-          },
-          {
-            "value": 23,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/alastair-craw/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
       "url": "https://www.bath.ac.uk/math-sci/contacts/academics/alexander-cox/",
       "cache_id": "profile-6b8c234577e0a8b1",
       "status": "parsed",
@@ -560608,113 +562170,10 @@
       "checked_at": "2026-11-24"
     },
     {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/fran-burstall/",
-      "cache_id": "profile-ca77da6619d57e5a",
-      "status": "parsed",
-      "record": {
-        "research": "My main interests lie in geometric approaches to the study of non-linear equations in Differential Geometry and Theoretical Physics. In particular, I have worked extensively on twistorial and soliton theoretic methods for harmonic maps, isothermic surfaces and related problems in both Riemannian and parabolic geometries.",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/fran-burstall/publications/",
-        "orcid": "0000-0002-3599-0783",
-        "publication_counts": [
-          {
-            "value": 21,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/fran-burstall/publications/"
-          },
-          {
-            "value": 19,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/fran-burstall/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
       "url": "https://www.bath.ac.uk/math-sci/contacts/academics/geoff-smith/",
       "cache_id": "profile-8044548ba8c74c9f",
       "status": "source_error",
       "record": null,
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/gregory-sankaran/",
-      "cache_id": "profile-fac651d51ecf4323",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/gregory-sankaran/publications/",
-        "orcid": "0000-0002-5846-6490",
-        "publication_counts": [
-          {
-            "value": 40,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/gregory-sankaran/publications/"
-          },
-          {
-            "value": 27,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/gregory-sankaran/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/gunnar-traustason/",
-      "cache_id": "profile-22a699e2fa608792",
-      "status": "parsed",
-      "record": {
-        "research": "My research interests include Engel type conditions in groups, classes of generalised nilpotent groups, problems of Burnside type, Lie ring methods in groups and certain linear structures associated with Engel groups that are called Symplectic Alternating Algebras.",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/gunnar-traustason/publications/",
-        "orcid": "0000-0002-5950-1040",
-        "publication_counts": [
-          {
-            "value": 62,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/gunnar-traustason/publications/"
-          },
-          {
-            "value": 60,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/gunnar-traustason/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/hartmut-schwetlick/",
-      "cache_id": "profile-abc2dc68b99c1f78",
-      "status": "parsed",
-      "record": {
-        "research": "My research interests are in Analysis, Partial differential equations, and Applied mathematics (e.g. Modelling of biological systems and Numerics).",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/hartmut-schwetlick/publications/",
-        "publication_counts": [
-          {
-            "value": 35,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/hartmut-schwetlick/publications/"
-          },
-          {
-            "value": 31,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/hartmut-schwetlick/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
       "checked_at": "2026-11-24"
     },
     {
@@ -560763,32 +562222,6 @@
             "value": 42,
             "scope": "机构 Pure 档案的 Article 分类",
             "url": "https://researchportal.bath.ac.uk/en/persons/jeyabal-sivaloganathan/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/johannes-nordstrom/",
-      "cache_id": "profile-57c52a65a785a67e",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/johannes-nordstrom/publications/",
-        "orcid": "0000-0001-9998-1344",
-        "publication_counts": [
-          {
-            "value": 21,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/johannes-nordstrom/publications/"
-          },
-          {
-            "value": 20,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/johannes-nordstrom/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
           }
         ],
         "checked_at": "2026-11-24"
@@ -560867,32 +562300,6 @@
             "value": 66,
             "scope": "机构 Pure 档案的 Article 分类",
             "url": "https://researchportal.bath.ac.uk/en/persons/julian-faraway/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/karim-anaya-izquierdo/",
-      "cache_id": "profile-1f4aeb630c073d1a",
-      "status": "parsed",
-      "record": {
-        "research": "Statistics, Mechanical Engineering, Information Geometry. / Personal website https://karim-ai.netlify.app/",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/karim-anaya-izquierdo/publications/",
-        "orcid": "0000-0001-9718-5256",
-        "publication_counts": [
-          {
-            "value": 23,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/karim-anaya-izquierdo/publications/"
-          },
-          {
-            "value": 19,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/karim-anaya-izquierdo/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
           }
         ],
         "checked_at": "2026-11-24"
@@ -561114,32 +562521,6 @@
       "checked_at": "2026-11-24"
     },
     {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/roger-moser/",
-      "cache_id": "profile-f247ab038a1f1b9a",
-      "status": "parsed",
-      "record": {
-        "research": "I am a mathematical analyst with interests in partial differential equations, the calculus of variations, and geometric analysis. For more details see my personal webpage .",
-        "homepage": "https://sites.google.com/view/roger-moser/home",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/roger-moser/publications/",
-        "orcid": "0000-0002-9571-5142",
-        "publication_counts": [
-          {
-            "value": 63,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/roger-moser/publications/"
-          },
-          {
-            "value": 58,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/roger-moser/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
       "url": "https://www.bath.ac.uk/math-sci/contacts/academics/theresa-smith/",
       "cache_id": "profile-7619bc4e8e832dfc",
       "status": "parsed",
@@ -561218,73 +562599,8 @@
       "checked_at": "2026-11-24"
     },
     {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/veronique-fischer/index.html",
-      "cache_id": "profile-263d0f5603d62347",
-      "status": "parsed",
-      "record": {
-        "research": "See https://www.veroniquefischer.com/ . Harmonic analyst working at the interface of harmonic analysis, microlocal and semiclassical analysis, and spectral geometry. My research develops pseudodifferential and semiclassical methods on Lie groups, nilmanifolds and filtered manifolds, with applications to sub-Riemannian geometry, non-elliptic operators and mathematical physics.",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer/publications/",
-        "orcid": "0000-0002-2057-6184",
-        "publication_counts": [
-          {
-            "value": 13,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer/publications/"
-          },
-          {
-            "value": 12,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/veronique-fischer/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/math-sci/contacts/academics/xiuping-su/",
-      "cache_id": "profile-24bd4c0edcb9c9c2",
-      "status": "parsed",
-      "record": {
-        "research": "My research interests are quiver representation theory (or representation theory of associative algebras) and its related topics. Quiver representation theory has broad connections to various subjects in mathematics, e.g. Kac-Moody Lie algebras, quantum groups, cluster algebras and algebraic geometry. In particular, I have been working on the following topics: tame behavior of wild quivers, degeneration orders in derived categories, Grassmannian cluster algebras and the interaction between quivers, Lie theory and Schur algebras. / My research interests are quiver representation theory (or representation theory of associative algebras) and its related topics. Quiver representation theory has broad connections to various subjects in mathematics, e.g. Kac-Moody Lie algebras, quantum groups, cluster algebras and algebraic geometry.",
-        "homepage": "",
-        "cv": "",
-        "publications": "https://researchportal.bath.ac.uk/en/persons/xiuping-su/publications/",
-        "orcid": "0000-0002-4337-8850",
-        "publication_counts": [
-          {
-            "value": 28,
-            "scope": "机构 Pure 档案的 Research output 总数",
-            "url": "https://researchportal.bath.ac.uk/en/persons/xiuping-su/publications/"
-          },
-          {
-            "value": 25,
-            "scope": "机构 Pure 档案的 Article 分类",
-            "url": "https://researchportal.bath.ac.uk/en/persons/xiuping-su/publications/?type=%2Fdk%2Fatira%2Fpure%2Fresearchoutput%2Fresearchoutputtypes%2Fcontributiontojournal%2Farticle"
-          }
-        ],
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
       "url": "https://www.bath.ac.uk/person/1163135",
       "cache_id": "profile-7085ad83dba50831",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/person/1213254",
-      "cache_id": "profile-f8df672011e649e1",
       "status": "parsed",
       "record": {
         "research": "",
@@ -561348,19 +562664,6 @@
       "checked_at": "2026-11-23"
     },
     {
-      "url": "https://www.bath.ac.uk/person/1392989",
-      "cache_id": "profile-4b7f801d69cd312d",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
       "url": "https://www.bath.ac.uk/person/1398899",
       "cache_id": "profile-ce1863b2f0a79ca3",
       "status": "parsed",
@@ -561372,19 +562675,6 @@
         "checked_at": "2026-11-24"
       },
       "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.bath.ac.uk/person/1408368",
-      "cache_id": "profile-123668e276f853a8",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
     },
     {
       "url": "https://www.bath.ac.uk/person/1419713",
@@ -561415,19 +562705,6 @@
     {
       "url": "https://www.bath.ac.uk/person/1448517",
       "cache_id": "profile-31706f981977306c",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.bath.ac.uk/person/1491806",
-      "cache_id": "profile-b87c8daeb7b5c0b8",
       "status": "parsed",
       "record": {
         "research": "",
@@ -561528,19 +562805,6 @@
         "checked_at": "2026-11-23"
       },
       "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.bath.ac.uk/person/864536",
-      "cache_id": "profile-9a8b076fc2ecd2ae",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "",
-        "publications": "",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
     },
     {
       "url": "https://www.bath.ac.uk/person/926935",
