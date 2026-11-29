@@ -4092,6 +4092,16 @@
       "note": "全校名录保留作任职补证。研究人员范围由数学研究所及有关研究组确认。"
     },
     {
+      "id": "copenhagen-diku-full-b174",
+      "school": "copenhagen",
+      "url": "https://di.ku.dk/english/staff/vip/",
+      "label": "Computer Science · Research Staff (public indexed table)",
+      "status": "reference",
+      "count": 285,
+      "checked_at": "2026-11-30",
+      "note": "取得本系官网的公开索引名册表，共 285 条人岗记录，含学生、博士后、访问、荣休等栏目。逐条保留题名，74 条在所列正、副、助理、教学等教职范围供后续筛查。"
+    },
+    {
       "id": "copenhagen-full-audit-source",
       "school": "copenhagen",
       "url": "https://www.math.ku.dk/english/research/ag/",
@@ -4125,11 +4135,11 @@
       "id": "copenhagen-math-source",
       "school": "copenhagen",
       "url": "https://www.math.ku.dk/english/staff/faculty/",
-      "label": "数学系或所属学院人员入口",
-      "status": "needs_adapter",
-      "count": 0,
-      "checked_at": "2026-11-23",
-      "note": "已保存网页，目录为动态列表或结构尚未对账。"
+      "label": "Mathematical Sciences · Faculty (public indexed table)",
+      "status": "parsed",
+      "count": 53,
+      "checked_at": "2026-11-30",
+      "note": "系官网当前底层列表不可用，取得同一官方 URL 的公开索引名册文本。53 条从首位到末位按原题名列出，继续逐人交叉部门资料以纠正旧聘任。"
     },
     {
       "id": "copenhagen-nbiafaculty-b173",
@@ -114266,6 +114276,854 @@
         "topics": [],
         "source_kind": "department",
         "source_url": "https://www.math.ku.dk/english/research/ag/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "alberthwerner",
+      "school": "copenhagen",
+      "record": {
+        "name": "Albert H. Werner",
+        "title": "Associate Professor - Promotion Programme",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "asbjørnchristiannordentoft",
+      "school": "copenhagen",
+      "record": {
+        "name": "Asbjørn Christian Nordentoft",
+        "title": "Assistant Professor - Tenure Track",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "asgerdagtornquist",
+      "school": "copenhagen",
+      "record": {
+        "name": "Asger Dag Törnquist",
+        "title": "Associate Professor - Promotion Programme",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "bomarkussen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Bo Markussen",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "carstenwiuf",
+      "school": "copenhagen",
+      "record": {
+        "name": "Carsten Wiuf",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "damianlonginosajda",
+      "school": "copenhagen",
+      "record": {
+        "name": "Damian Longin Osajda",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "danielstilckfranca",
+      "school": "copenhagen",
+      "record": {
+        "name": "Daniel Stilck França",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "davidglavindskovmand",
+      "school": "copenhagen",
+      "record": {
+        "name": "David Glavind Skovmand",
+        "title": "Associate professor, Head of Studies",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "elisendafeliu",
+      "school": "copenhagen",
+      "record": {
+        "name": "Elisenda Feliu",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "emanuelreinecke",
+      "school": "copenhagen",
+      "record": {
+        "name": "Emanuel Reinecke",
+        "title": "Assistant Professor - Tenure Track",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "ernsthansen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Ernst Hansen",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "fabienpazuki",
+      "school": "copenhagen",
+      "record": {
+        "name": "Fabien Pazuki",
+        "title": "Professor, Head of Studies",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "giovannipantuso",
+      "school": "copenhagen",
+      "record": {
+        "name": "Giovanni Pantuso",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "hansplesnerjakobsen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Hans Plesner Jakobsen",
+        "title": "Affiliate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "heleneesnault",
+      "school": "copenhagen",
+      "record": {
+        "name": "Hélène Esnault",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "hellesørensen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Helle Sørensen",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "henrikgranauholm",
+      "school": "copenhagen",
+      "record": {
+        "name": "Henrik Granau Holm",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "henriklaurbergpedersen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Henrik Laurberg Pedersen",
+        "title": "Professor, Head of Section",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "iankiming",
+      "school": "copenhagen",
+      "record": {
+        "name": "Ian Kiming",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "janphilipsolovej",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jan Philip Solovej",
+        "title": "Professor, Head of Studies",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "jasminmatz",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jasmin Matz",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "jeffreyfcollamore",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jeffrey F. Collamore",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "jespergrodal",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jesper Grodal",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "jesperlundpedersen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jesper Lund Pedersen",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "jesperlutzen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jesper Lützen",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "joachimkock",
+      "school": "copenhagen",
+      "record": {
+        "name": "Joachim Kock",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "johanneswiesel",
+      "school": "copenhagen",
+      "record": {
+        "name": "Johannes Wiesel",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "junyang",
+      "school": "copenhagen",
+      "record": {
+        "name": "Jun Yang",
+        "title": "Assistant Professor - Tenure Track",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "larshesselholt",
+      "school": "copenhagen",
+      "record": {
+        "name": "Lars Hesselholt",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "lauramancinska",
+      "school": "copenhagen",
+      "record": {
+        "name": "Laura Mancinska",
+        "title": "Associate Professor - Promotion Programme",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "linekatrineharderclemmensen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Line Katrine Harder Clemmensen",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "magdalenaelenamusat",
+      "school": "copenhagen",
+      "record": {
+        "name": "Magdalena Elena Musat",
+        "title": "Professor, Head of Studies",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "martinrainerbladt",
+      "school": "copenhagen",
+      "record": {
+        "name": "Martin Rainer Bladt",
+        "title": "Associate Professor - Promotion Programme",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "matthiaschristandl",
+      "school": "copenhagen",
+      "record": {
+        "name": "Matthias Christandl",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "mikaelrørdam",
+      "school": "copenhagen",
+      "record": {
+        "name": "Mikael Rørdam",
+        "title": "Professor, Deputy Head of Department",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "mogensbladt",
+      "school": "copenhagen",
+      "record": {
+        "name": "Mogens Bladt",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "mogenssteffensen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Mogens Steffensen",
+        "title": "Head of Department",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "mortensrisager",
+      "school": "copenhagen",
+      "record": {
+        "name": "Morten S. Risager",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "munireberhardthiabu",
+      "school": "copenhagen",
+      "record": {
+        "name": "Munir Eberhardt Hiabu",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "nathaliewahl",
+      "school": "copenhagen",
+      "record": {
+        "name": "Nathalie Wahl",
+        "title": "Head of Centre, Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "nielsmartinmøller",
+      "school": "copenhagen",
+      "record": {
+        "name": "Niels Martin Møller",
+        "title": "Associate Professor - Promotion Programme",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "nielsrichardhansen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Niels Richard Hansen",
+        "title": "Professor, Head of Section",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "robertwayneburklund",
+      "school": "copenhagen",
+      "record": {
+        "name": "Robert Wayne Burklund",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "rolfpoulsen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Rolf Poulsen",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "sebastianweichwald",
+      "school": "copenhagen",
+      "record": {
+        "name": "Sebastian Weichwald",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "susanneditlevsen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Susanne Ditlevsen",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "søreneilers",
+      "school": "copenhagen",
+      "record": {
+        "name": "Søren Eilers",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "sørenfournais",
+      "school": "copenhagen",
+      "record": {
+        "name": "Søren Fournais",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "sørenladegaardkristensen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Søren Ladegaard Kristensen",
+        "title": "Teaching Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "thomashjortgaarddanielsen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Thomas Hjortgaard Danielsen",
+        "title": "Teaching Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "thomasvilspedersen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Thomas Vils Pedersen",
+        "title": "Associate Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "tinnehoffkjeldsen",
+      "school": "copenhagen",
+      "record": {
+        "name": "Tinne Hoff Kjeldsen",
+        "title": "Professor, Deputy Head of Department",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
+        "checked_at": "2026-11-30"
+      }
+    },
+    {
+      "source": "copenhagen-math-source",
+      "person_key": "trinekroghboomsma",
+      "school": "copenhagen",
+      "record": {
+        "name": "Trine Krogh Boomsma",
+        "title": "Professor",
+        "research": "",
+        "profile": "https://www.math.ku.dk/english/staff/faculty/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "department",
+        "source_url": "https://www.math.ku.dk/english/staff/faculty/",
         "checked_at": "2026-11-30"
       }
     },

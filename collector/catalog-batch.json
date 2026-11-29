@@ -10299,7 +10299,7 @@
     {
       "id": "lisbon",
       "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，11 条任职或方向待核。 已收录 6 位学者，个人主页 1、CV 0、指标 0。 已读取 Instituto Superior Técnico 数学系 Faculty and Researchers。其余校内数学院系和联合单位仍待与大学口径对账。",
+      "coverageNote": "已解析 1/3 个登记来源，11 条任职或方向待核。 已收录 7 位学者，个人主页 2、CV 1、指标 0。 已读取 Instituto Superior Técnico 数学系 Faculty and Researchers。其余校内数学院系和联合单位仍待与大学口径对账。",
       "rosterLinks": [
         [
           "Matemática IST faculty and researchers",
@@ -12475,7 +12475,7 @@
     {
       "id": "copenhagen",
       "coverage": "sample",
-      "coverageNote": "已解析 1/12 个登记来源，0 条任职或方向待核。 已收录 12 位学者，个人主页 10、CV 7、指标 0。 2026-11-30 复核代数与几何分部公布的 16 位常任及 2 位访问，交叉 GeoTop 与当前任命档。补代数几何、实代数组合、双曲测地线、算术几何和模空间教师。Schlichtkrull 与 Petersen 的现任科研档列荣休，Galatius 的 2026 本人 CV 显示哥本哈根教授岗于 2025 年结束，Colding 和 Esnault 属访问。主名册英、丹文目前都提示无法从人员系统加载，已在浏览器确认，学校科研机构目录返回 403。继续用其它数学各分部、GeoTop、计算机图形与应用几何、Niels Bohr 物理与重力组逐一核实，已保存 NBIA 正式与初级师资 27 和 17 条作交叉入口。",
+      "coverageNote": "已解析 2/13 个登记来源，32 条任职或方向待核。 已收录 26 位学者，个人主页 15、CV 12、指标 0。 2026-11-30 复核代数与几何分部公布的 16 位常任及 2 位访问，交叉 GeoTop 与当前任命档。补代数几何、实代数组合、双曲测地线、算术几何和模空间教师。Schlichtkrull 与 Petersen 的现任科研档列荣休，Galatius 的 2026 本人 CV 显示哥本哈根教授岗于 2025 年结束，Colding 和 Esnault 属访问。主名册英、丹文目前都提示无法从人员系统加载，已在浏览器确认，学校科研机构目录返回 403。继续用其它数学各分部、GeoTop、计算机图形与应用几何、Niels Bohr 物理与重力组逐一核实，已保存 NBIA 正式与初级师资 27 和 17 条作交叉入口。 2026-11-30 经公开索引恢复数学正式教师表 53 条、计算机科研人员表 285 条，其中计算机 74 条为所列教职范围。 补统计的实代数反应网络、计算机的黎曼与实代数几何、Niels Bohr 时空与 Newton–Cartan 几何。 Kock 的旧副教授聘用已结束，Clausen 转 IHES，Lauritzen 荣休，Orselli 为本校联属，Hauberg 正聘在 DTU。Vítor Cardoso 的里斯本正式兼聘已并到同一 ID。 继续逐人筛完剩余数学、计算机与物理正职，并交叉中心和兄弟院系。",
       "rosterLinks": [
         [
           "GeoTop · Staff and Research Interests",
@@ -12494,6 +12494,10 @@
           "https://di.ku.dk/english/staff/vip/researchers_image/"
         ],
         [
+          "Computer Science · Research Staff (public indexed table)",
+          "https://di.ku.dk/english/staff/vip/"
+        ],
+        [
           "Algebra & Geometry · announced faculty and appointments",
           "https://www.math.ku.dk/english/research/ag/"
         ],
@@ -12506,7 +12510,7 @@
           "https://nbi.ku.dk/english/research/theoretical-particle-physics-and-cosmology/the-center-for-gravity/"
         ],
         [
-          "数学系或所属学院人员入口",
+          "Mathematical Sciences · Faculty (public indexed table)",
           "https://www.math.ku.dk/english/staff/faculty/"
         ],
         [
@@ -27101,6 +27105,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessia-benedetta-platania",
+      "name": "Alessia Benedetta Platania",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Associate Professor of Physics",
+          "url": "https://nbia.nbi.ku.dk/members/junior-faculty/alessia-benedetta-platania/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Dynamical renormalization of black-hole spacetimes",
+          "year": 2019,
+          "url": "https://doi.org/10.1140/epjc/s10052-019-6990-2"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry of renormalized black-hole metrics, spacetime curvature singularities and quantum gravity",
+          "url": "https://doi.org/10.1140/epjc/s10052-019-6990-2"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "asbjrn-christian-nordentoft",
       "name": "Asbjørn Christian Nordentoft",
       "aliases": [],
@@ -27146,6 +27195,97 @@
         {
           "text": "Differential geometry of hyperbolic surfaces, geodesic equidistribution, and arithmetic geometry of modular curves",
           "url": "https://doi.org/10.1016/j.aim.2026.110959"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "asta-heinesen-clifton",
+      "name": "Asta Heinesen Clifton",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Assistant Professor of Physics",
+          "url": "https://researchprofiles.ku.dk/en/persons/asta-heinesen-clifton/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/asta-heinesen-clifton/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Multipole decomposition of the general luminosity distance ‘Hubble law’",
+          "year": 2020,
+          "url": "https://arxiv.org/abs/2010.06534",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry of general cosmological spacetimes, null congruences and luminosity distance expansions",
+          "url": "https://arxiv.org/abs/2010.06534"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "carsten-wiuf",
+      "name": "Carsten Wiuf",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/carsten-wiuf/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Identifying parameter regions for multistationarity",
+          "year": 2017,
+          "url": "https://doi.org/10.1371/journal.pcbi.1005751"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Applied real algebraic geometry of positive polynomial steady states, multistationarity and reaction network equilibria",
+          "url": "https://doi.org/10.1371/journal.pcbi.1005751"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -27289,6 +27429,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "francois-lauze",
+      "name": "François Lauze",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Associate Professor of Computer Science",
+          "url": "https://di.ku.dk/english/staff/vip/researchers_image/?pure=en%2Fpersons%2F200294",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://loutchoa.github.io/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://loutchoa.github.io/index.html#short-cv",
+      "cvType": "本人公开履历（主页 Short CV）",
+      "cvStatus": null,
+      "publicationsUrl": "https://loutchoa.github.io/index.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Optimization over geodesics for exact principal geodesic analysis",
+          "year": 2014,
+          "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Riemannian shape spaces, geodesic optimization, curvature and statistical manifold models",
+          "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ian-kiming",
       "name": "Ian Kiming",
       "aliases": [],
@@ -27380,6 +27565,96 @@
       "recordStatus": "directory"
     },
     {
+      "id": "jon-sporring",
+      "name": "Jon Sporring",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Professor of Computer Science",
+          "url": "https://researchprofiles.ku.dk/en/persons/jon-sporring/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/jon-sporring/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Maurer-Cartan Forms for Fields on Surfaces: Application to Heart Fiber Geometry",
+          "year": 2015,
+          "url": "https://cim.mcgill.ca/~shape/publications/pami15.pdf"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of moving frames and shape fields, Maurer–Cartan forms and geometric image analysis",
+          "url": "https://cim.mcgill.ca/~shape/publications/pami15.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kim-steenstrup-pedersen",
+      "name": "Kim Steenstrup Pedersen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Professor of Computer Science",
+          "url": "https://di.ku.dk/english/research/groups/mathimage/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://kimstp.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://kimstp.github.io/files/kimscv_full.pdf",
+      "cvType": "本人公开学术 CV（PDF）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Natural Metrics and Least-Committed Priors for Articulated Tracking",
+          "year": 2012,
+          "url": "https://people.compute.dtu.dk/sohau/papers/imavis2012/Hauberg_IMAVIS_2012_Brownian_Motion.pdf"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry and shape statistics, intrinsic Riemannian metrics, manifold geodesics and stochastic filtering",
+          "url": "https://people.compute.dtu.dk/sohau/papers/imavis2012/Hauberg_IMAVIS_2012_Brownian_Motion.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "lars-hesselholt",
       "name": "Lars Hesselholt",
       "aliases": [],
@@ -27419,6 +27694,141 @@
         {
           "text": "Algebraic and arithmetic geometry, p-adic cohomology, and algebraic K-theory of singular curves",
           "url": "https://researchprofiles.ku.dk/en/publications/on-the-iki-theory-of-planar-cuspical-curves-and-a-new-family-of-p/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "maarten-van-de-meent",
+      "name": "Maarten van de Meent",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Associate Professor of Gravitational Physics",
+          "url": "https://researchprofiles.ku.dk/da/persons/maarten-van-de-meent/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.aei.mpg.de/person/52146",
+      "cvType": "本人公开学术履历（AEI 具名页面）",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.aei.mpg.de/person/52146",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Analytic solutions for parallel transport along generic bound geodesics in Kerr spacetime",
+          "year": 2020,
+          "url": "https://doi.org/10.1088/1361-6382/ab79d5"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry of Kerr spacetime, geodesics and explicit parallel transport",
+          "url": "https://doi.org/10.1088/1361-6382/ab79d5"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mads-nielsen",
+      "name": "Mads Nielsen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Professor of Computer Science",
+          "url": "https://researchprofiles.ku.dk/en/persons/mads-nielsen-2/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/mads-nielsen-2/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Optimization over geodesics for exact principal geodesic analysis",
+          "year": 2014,
+          "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of shape manifolds, exact principal geodesics and the differential of the exponential map",
+          "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mikkel-abrahamsen",
+      "name": "Mikkel Abrahamsen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Associate Professor (Promotion Programme)",
+          "url": "https://researchprofiles.ku.dk/en/persons/mikkel-abrahamsen/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/mikkel-abrahamsen",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "The Art Gallery Problem is ∃ℝ-complete",
+          "year": 2021,
+          "url": "https://doi.org/10.1145/3486220"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Applied real algebraic geometry of semialgebraic realization spaces and ∃ℝ in computational geometry",
+          "url": "https://doi.org/10.1145/3486220"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -27510,6 +27920,51 @@
         {
           "text": "Moduli of Riemann surfaces in complex geometry, homological stability of moduli, fat graphs and string topology",
           "url": "https://researchprofiles.ku.dk/en/publications/hochschild-homology-of-structured-algebras/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "niels-a-obers",
+      "name": "Niels A. Obers",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Professor of Theoretical Physics",
+          "url": "https://nbi.ku.dk/english/research/theoretical-particle-physics-and-cosmology/the-center-for-gravity/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.nbi.dk/~obers/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.nbi.dk/~obers/Vita.html",
+      "cvType": "本人公开 Vita（网页版）",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.nbi.dk/~obers/Research.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Torsional string Newton-Cartan geometry for non-relativistic strings",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/JHEP02(2022)116"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of non-Lorentzian spacetime structures, torsional Newton–Cartan geometry and higher-dimensional black holes",
+          "url": "https://doi.org/10.1007/JHEP02(2022)116"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -27642,6 +28097,199 @@
         {
           "text": "Algebraic geometry, motivic cohomology, algebraic cobordism, moduli stacks of bundles and algebraic K-theory",
           "url": "https://doi.org/10.1016/j.aim.2022.108638"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefan-sommer",
+      "name": "Stefan Sommer",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Professor of Computer Science",
+          "url": "https://di.ku.dk/english/staff/vip/?pure=en%2Fpersons%2F254908",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "系门户和具名原作可访问，Pioneer AI 所列独立站本轮读取超时。公开的 2012 CV 是当年学生版本，先保留当前院档。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Optimization over geodesics for exact principal geodesic analysis",
+          "year": 2014,
+          "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        },
+        {
+          "title": "Differential geometry and stochastic dynamics with deep learning numerics",
+          "year": 2019,
+          "url": "https://researchprofiles.ku.dk/en/publications/differential-geometry-and-stochastic-dynamics-with-deep-learning-/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and statistics of Riemannian shape manifolds, exact geodesic analysis, Jacobi fields and manifold diffusions",
+          "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "troels-harmark",
+      "name": "Troels Harmark",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Associate Professor of Theoretical Physics",
+          "url": "https://researchprofiles.ku.dk/da/persons/troels-harmark/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Torsional string Newton-Cartan geometry for non-relativistic strings",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/JHEP02(2022)116"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of torsional Newton–Cartan spacetimes and nonrelativistic string theory",
+          "url": "https://doi.org/10.1007/JHEP02(2022)116"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "vitor-cardoso",
+      "name": "Vítor Cardoso",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Professor of Physics",
+          "url": "https://nbia.nbi.ku.dk/members/faculty/nbia-vitor-cardoso/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        },
+        {
+          "schoolId": "lisbon",
+          "department": "Department of Physics · Instituto Superior Técnico",
+          "title": "Distinguished Professor of Physics",
+          "url": "https://scholar.tecnico.ulisboa.pt/authors/895dfe72d22188e7f14a20e0a25adf13d3c67836489fb035eb32801d982a49f3",
+          "checkedAt": "2026-11-30",
+          "type": "secondary"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://vitorcardoso.strong-gr.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.cienciavitae.pt/2D17-470A-6C3C",
+      "cvType": "本人公开科研履历（CIÊNCIAVITAE）",
+      "cvStatus": null,
+      "publicationsUrl": "https://scholar.tecnico.ulisboa.pt/authors/895dfe72d22188e7f14a20e0a25adf13d3c67836489fb035eb32801d982a49f3",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Geodesic stability, Lyapunov exponents, and quasinormal modes",
+          "year": 2009,
+          "url": "https://doi.org/10.1103/PhysRevD.79.064016"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry of black hole metrics, stability of spacetime geodesics, and strong gravity",
+          "url": "https://doi.org/10.1103/PhysRevD.79.064016"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ziqi-yan",
+      "name": "Ziqi Yan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Associate Professor of Theoretical Physics",
+          "url": "https://nbi.ku.dk/english/staff/theoretical-particle-physics-and-cosmology/?pure=en%2Fpersons%2F923053",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "本人应为哥本哈根理论物理教师，Harvard 设计同名简历与本人不同。已用具名研究核对，CV 未确认。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Torsional deformation of nonrelativistic string theory",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/JHEP09(2021)035"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of non-Lorentzian spacetimes and torsional string Newton–Cartan structures",
+          "url": "https://doi.org/10.1007/JHEP09(2021)035"
         }
       ],
       "checkedAt": "2026-11-30",
