@@ -10179,7 +10179,7 @@
     {
       "id": "birmingham",
       "coverage": "sample",
-      "coverageNote": "已解析 2/10 个登记来源，0 条任职或方向待核。 已收录 19 位学者，个人主页 6、CV 3、指标 0。 数学 81、物理天文 79、计算机 94 现任名册已全分页对照，代数、几何与数学物理、理论物理、引力及计算机方向均开展复核。补入时空几何、量子曲率、曲率曲面重建和机械工程离散微分几何。电子工程读完 6 页。机械和土木当前官网只显示若干职级、管理及荣休记录，科研门户拒绝全名单；持续查各相关研究团队，暂保留校级部分对账。",
+      "coverageNote": "已解析 2/16 个登记来源，2 条任职或方向待核。 已收录 20 位学者，个人主页 7、CV 3、指标 0。 已核对数学 81、物理天文 79、计算机 94、电子电气 53、机械 60、土木 39 位及迪拜学术名册和轨道中心。新确认 Jack Binysh 的几何研究。旧几何建模页中的 Alan Ball 和 Robert Cripps 未在现任名册出现，旧具名任职与新名单尚无法互证。",
       "rosterLinks": [
         [
           "Geometry and Mathematical Physics",
@@ -10194,8 +10194,20 @@
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/civil-engineering/staff"
         ],
         [
+          "Civil Engineering · Academic staff, all pages",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/civil-engineering/staff/academic-staff"
+        ],
+        [
           "School of Computer Science · Academic staff",
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/computer-science/people/academic"
+        ],
+        [
+          "Dubai · Computer Science academics",
+          "https://www.birmingham.ac.uk/dubai/departments/computer-science/meet-our-computer-science-academics"
+        ],
+        [
+          "Dubai · Mathematics academics",
+          "https://www.birmingham.ac.uk/dubai/departments/mathematics/academic-staff"
         ],
         [
           "Electronic, Electrical and Systems Engineering · Department listing",
@@ -10218,8 +10230,20 @@
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/mechanical-engineering/staff"
         ],
         [
+          "Mechanical Engineering · Academic staff, all pages",
+          "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/mechanical-engineering/staff/academic-staff"
+        ],
+        [
           "School of Physics and Astronomy · Academic staff",
           "https://www.birmingham.ac.uk/about/college-of-engineering-and-physical-sciences/physics-and-astronomy/staff/academic-staff"
+        ],
+        [
+          "BCRRE · Academic Staff",
+          "https://www.birmingham.ac.uk/research/centres-institutes/railway-research-and-education/meet-the-team/bcrre-academic-staff"
+        ],
+        [
+          "Dubai · Academic staff",
+          "https://www.birmingham.ac.uk/dubai/about/staff/academic-staff"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -16785,6 +16809,45 @@
         {
           "text": "Differential geometry of Berry curvature, Berry connections and geometric/topological structures in synthetic quantum lattices",
           "url": "https://arxiv.org/abs/1112.5616"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jack-binysh",
+      "name": "Jack Binysh",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "birmingham",
+          "department": "Department of Mechanical Engineering",
+          "title": "Assistant Professor",
+          "url": "https://www.birmingham.ac.uk/staff/profiles/mechanical/jack-binysh",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://binyshlab.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://research.birmingham.ac.uk/en/persons/jack-binysh/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of active elastic filaments, curvature, knotted curves and nonreciprocal mechanics",
+          "url": "https://doi.org/10.1073/pnas.2531723123"
         }
       ],
       "checkedAt": "2026-11-29",
