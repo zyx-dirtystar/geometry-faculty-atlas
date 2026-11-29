@@ -1013,7 +1013,11 @@
     "yifan-wang": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
     "yijie-shen": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
     "guo-zhan-lum": "核查现任中心教师名册、校级个人档、本人实验室和具名论文；本批未见可直接采用的公开作者级论文数或累计引用。",
-    "francisco-arana-herrera": "查到 ORCID 关联且有本人署名 DOI 互证的 OpenAlex 作者档。已记录 type:article 论文数和累计引用。"
+    "francisco-arana-herrera": "查到 ORCID 关联且有本人署名 DOI 互证的 OpenAlex 作者档。已记录 type:article 论文数和累计引用。",
+    "tsachik-gelander": "查到与机构具名 ORCID 和署名 DOI 相符的 OpenAlex 作者档，保留作品口径和累计引用。",
+    "nir-gov": "查到与机构具名 ORCID 和署名 DOI 相符的 OpenAlex 作者档，保留作品口径和累计引用。",
+    "sam-a-safran": "查到与机构具名 ORCID 和署名 DOI 相符的 OpenAlex 作者档，保留作品口径和累计引用。",
+    "eran-bouchbinder": "核对具名研究组、机构档及代表作；保留发表列表。当前批次无已经核实的作者级统计。"
   },
   "evidence": {
     "ravi-vakil": {
@@ -11385,6 +11389,42 @@
         "https://doi.org/10.2140/gt.2022.26.1291"
       ],
       "note": "IAS 具名学者档证实 ORCID；与 OpenAlex 同一 ORCID 和本人主页、期刊 DOI 对照。采用 works 接口 type:article 和作者档累计引用；作者档 all works 与 works 查询索引计数的差异保留为不同口径。"
+    },
+    "tsachik-gelander": {
+      "status": "accepted",
+      "checkedAt": "2026-11-30",
+      "authorId": "A5062916788",
+      "url": "https://openalex.org/A5062916788",
+      "identitySources": [
+        "https://weizmann.elsevierpure.com/en/persons/tsachik-gelander/",
+        "https://orcid.org/0000-0003-4669-8582",
+        "https://doi.org/10.4007/annals.2017.185.3.1"
+      ],
+      "note": "机构 ORCID 与 OpenAlex 一致，代表 DOI 用作者论文核对。期刊论文按该索引 type:article，累计引用为作者档。"
+    },
+    "nir-gov": {
+      "status": "accepted",
+      "checkedAt": "2026-11-30",
+      "authorId": "A5077179422",
+      "url": "https://openalex.org/A5077179422",
+      "identitySources": [
+        "https://weizmann.elsevierpure.com/en/persons/nir-gov/",
+        "https://orcid.org/0000-0001-7774-1139",
+        "https://doi.org/10.1073/pnas.0910785107"
+      ],
+      "note": "机构 ORCID 与 OpenAlex 一致，代表 DOI 用作者论文核对。期刊论文按该索引 type:article，累计引用为作者档。"
+    },
+    "sam-a-safran": {
+      "status": "accepted",
+      "checkedAt": "2026-11-30",
+      "authorId": "A5053211414",
+      "url": "https://openalex.org/A5053211414",
+      "identitySources": [
+        "https://weizmann.elsevierpure.com/en/persons/sam-a-safran/",
+        "https://orcid.org/0000-0002-0798-1492",
+        "https://doi.org/10.1103/PhysRevA.36.4371"
+      ],
+      "note": "机构 ORCID 与 OpenAlex 一致，代表 DOI 用作者论文核对。期刊论文按该索引 type:article，累计引用为作者档。"
     }
   }
 }

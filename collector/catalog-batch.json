@@ -2746,9 +2746,13 @@
     },
     {
       "id": "weizmann",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/14 个登记来源，1 条任职或方向待核。 已收录 17 位学者，个人主页 16、CV 5、指标 0。 2026-11-29 核对数学与计算机学院 65 张教师卡、3 位科研职员、27 位博士后、5 位访问学者及具名研究兴趣表；粒子与天体物理 31 位 Faculty、9 位科研职员和 25 位博士后逐组登记。补入辛几何、Gromov–Witten 不变量、实代数几何、Ricci 几何、时空度量研究者，核对物理荣休目录确认 Doron Gepner 的 Calabi–Yau 研究为历史任职，澄清粗几何与 Banach 空间等相邻词。Boaz Klartag 两校目前公开任职合并为同一个学者 ID。Tsachik Gelander 校内目录与 2022 年起 Northwestern 主聘的职位范围待确认。物理学院其他理论组及科研职级、部分资深人员的独立荣休标记仍需核查，保留校级待核。 补核学院 50 张现任、25 荣休、28 Staff Scientist 分栏和复杂系统、凝聚态与 MQI 的具名研究。补入曲率材料、形状度量、共形光学和量子几何。确认 Tamar Flash 荣休及 Binghai Yan 2025 起转宾州州立大学，移任任职属地按两校写入。Tsachik Gelander 在本校当前一般 Faculty 列名的具体现聘状态仍与另一校现职的时间线待核。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/17 个登记来源，0 条任职或方向待核。 已收录 21 位学者，个人主页 19、CV 6、指标 3。 2026-11-30 完成校级公开名册对账。数学与计算机学院 65 张教师卡、3 科研、27 博后、5 位访问及研究方向表，物理全院现任 50、荣休 25、职员科学家 28、粒子与天体 31 位教授、9 科研、25 博后，另查复杂系统、凝聚态、MQI 理论研究。本次补核化学院 86 个人卡、17 个理论方向 23 位及化学物理系具名研究组。补入流形负曲率、平面域共形构造、曲率弹性及三角曲面几何，处理化学物理荣休。Tsachik Gelander 机构科研档明确列 Professor (Full)（https://weizmann.elsevierpure.com/en/persons/tsachik-gelander/），Northwestern 现任正式档（https://www.math.northwestern.edu/people/faculty/tsachik-gelander.html）合并同一学者。已区分机构现任与访问和历史署名，已知的研究方向和角色审查均已有具名证据。",
       "rosterLinks": [
+        [
+          "Chemical and Biological Physics · research groups",
+          "https://www.weizmann.ac.il/chembiophys/research"
+        ],
         [
           "Mathematics and Computer Science · faculty",
           "https://www.weizmann.ac.il/math/people"
@@ -2804,6 +2808,14 @@
         [
           "Mathematics and Computer Science · visiting scientists",
           "https://www.weizmann.ac.il/math/people"
+        ],
+        [
+          "Chemistry · all faculty member cards",
+          "https://www.weizmann.ac.il/chemistry/people/faculty-members"
+        ],
+        [
+          "Chemistry · Theory and Computations",
+          "https://www.weizmann.ac.il/chemistry/research-areas/theory-and-computations"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -3119,7 +3131,7 @@
     {
       "id": "northwestern",
       "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，20 条任职或方向待核。 已收录 8 位学者，个人主页 7、CV 5、指标 2。",
+      "coverageNote": "已解析 1/1 个登记来源，19 条任职或方向待核。 已收录 9 位学者，个人主页 7、CV 5、指标 3。 2026-11-30 Gelander 的现任及负曲率研究已核，两校保留同一学者 ID。",
       "rosterLinks": [
         [
           "数学系 Core Faculty",
@@ -111845,6 +111857,53 @@
       "recordStatus": "directory"
     },
     {
+      "id": "eran-bouchbinder",
+      "name": "Eran Bouchbinder",
+      "aliases": [
+        "Prof. Eran Bouchbinder"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Chemical and Biological Physics",
+          "title": "Professor (Full)",
+          "url": "https://weizmann.elsevierpure.com/en/persons/eran-bouchbinder/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.weizmann.ac.il/chembiophys/bouchbinder/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "本人研究组和机构档无可核实的公开具名履历下载。公开学会链接在此次直连无响应。",
+      "publicationsUrl": "https://www.weizmann.ac.il/chembiophys/bouchbinder/list-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对具名研究组、机构档及代表作；保留发表列表。当前批次无已经核实的作者级统计。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Stress field around arbitrarily shaped cracks in two-dimensional elastic materials",
+          "year": 2004,
+          "url": "https://doi.org/10.1103/PhysRevE.69.026127"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of planar domains and constructive conformal maps for arbitrarily shaped boundaries in continuum mechanics",
+          "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.69.026127"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "gal-binyamini",
       "name": "Gal Binyamini",
       "aliases": [],
@@ -112040,6 +112099,69 @@
       "recordStatus": "directory"
     },
     {
+      "id": "nir-gov",
+      "name": "Nir Gov",
+      "aliases": [
+        "Nir S. Gov",
+        "Prof. Nir Gov"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Chemical and Biological Physics",
+          "title": "Professor (Full)",
+          "url": "https://weizmann.elsevierpure.com/en/persons/nir-gov/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.weizmann.ac.il/chembiophys/gov/",
+      "homepageStatus": null,
+      "cvUrl": "https://postdocisrael.com/wp-content/uploads/listing-uploads/cv/2023/02/CV_Gov_2022.pdf",
+      "cvType": "公开具名 CV PDF，2022 年版",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.weizmann.ac.il/chembiophys/gov/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "查到与机构具名 ORCID 和署名 DOI 相符的 OpenAlex 作者档，保留作品口径和累计引用。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5077179422",
+          "url": "https://openalex.org/A5077179422",
+          "orcid": "https://orcid.org/0000-0001-7774-1139",
+          "authorApiUrl": "https://api.openalex.org/authors/A5077179422",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5077179422,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-30",
+          "articles": 197,
+          "works": 277,
+          "citations": 11670,
+          "hIndex": 60,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Coupling anisotropic curvature and nematic order: mechanisms of membrane shape remodeling",
+          "url": "https://doi.org/10.1039/d5sm00620a"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved membranes, anisotropic curvature and nematic order on triangulated surfaces",
+          "url": "https://arxiv.org/abs/2506.14347"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ofer-aharony",
       "name": "Ofer Aharony",
       "aliases": [],
@@ -112115,6 +112237,76 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sam-a-safran",
+      "name": "Sam A. Safran",
+      "aliases": [
+        "Samuel Safran",
+        "Sam Safran",
+        "Samuel A. Safran"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Chemical and Biological Physics",
+          "title": "Professor (Full)",
+          "url": "https://weizmann.elsevierpure.com/en/persons/sam-a-safran/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.weizmann.ac.il/chembiophys/SafranGroup/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.weizmann.ac.il/chembiophys/SafranGroup/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "查到与机构具名 ORCID 和署名 DOI 相符的 OpenAlex 作者档，保留作品口径和累计引用。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5053211414",
+          "url": "https://openalex.org/A5053211414",
+          "orcid": "https://orcid.org/0000-0002-0798-1492",
+          "authorApiUrl": "https://api.openalex.org/authors/A5053211414",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5053211414,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-30",
+          "articles": 276,
+          "works": 369,
+          "citations": 22509,
+          "hIndex": 80,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Curvature elasticity models of microemulsions",
+          "year": 1996,
+          "url": "https://doi.org/10.1002/bbpc.19961000311"
+        },
+        {
+          "title": "Curvature elasticity of diblock copolymer monolayers",
+          "year": 1991,
+          "url": "https://doi.org/10.1063/1.460334"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of interfaces, theory of curvature elasticity, spontaneous and Gaussian curvature of fluid surfaces",
+          "url": "https://weizmann.esploro.exlibrisgroup.com/esploro/outputs/journalArticle/Curvature-elasticity-models-of-microemulsions/993262592403596"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -112195,6 +112387,74 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tsachik-gelander",
+      "name": "Tsachik Gelander",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "weizmann",
+          "department": "Department of Mathematics",
+          "title": "Professor (Full)",
+          "url": "https://weizmann.elsevierpure.com/en/persons/tsachik-gelander/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        },
+        {
+          "schoolId": "northwestern",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://www.math.northwestern.edu/people/faculty/tsachik-gelander.html",
+          "checkedAt": "2026-11-30",
+          "type": "secondary"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://weizmann.elsevierpure.com/en/persons/tsachik-gelander/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "查到与机构具名 ORCID 和署名 DOI 相符的 OpenAlex 作者档，保留作品口径和累计引用。",
+      "metrics": [
+        {
+          "source": "OpenAlex",
+          "authorId": "A5062916788",
+          "url": "https://openalex.org/A5062916788",
+          "orcid": "https://orcid.org/0000-0003-4669-8582",
+          "authorApiUrl": "https://api.openalex.org/authors/A5062916788",
+          "articleApiUrl": "https://api.openalex.org/works?filter=authorships.author.id:A5062916788,type:article&per_page=1&select=id",
+          "checkedAt": "2026-11-30",
+          "articles": 51,
+          "works": 78,
+          "citations": 1898,
+          "hIndex": 24,
+          "articleScope": "OpenAlex type:article",
+          "citationScope": "OpenAlex 作者档案累计引用"
+        }
+      ],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Homology and homotopy complexity in negative curvature",
+          "url": "https://arxiv.org/abs/1612.04871"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of hyperbolic manifolds and negatively curved spaces",
+          "url": "https://arxiv.org/abs/1612.04871"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
