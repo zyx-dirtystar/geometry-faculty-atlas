@@ -2022,6 +2022,26 @@
       "note": "意文现行荣休卡片共 6 张，较早荣休授予资料需核当前状态。"
     },
     {
+      "id": "bologna-fabit-b141",
+      "school": "bologna",
+      "url": "https://fabit.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=1&pagesize=400&order=asc&sort=Cognome",
+      "label": "FABIT · Current Faculty (both pages)",
+      "status": "reference",
+      "count": 119,
+      "checked_at": "2026-11-29",
+      "note": "官方分页 100 + 19，现任 119 条。对照 MUR 和药学与生物技术系几何组，两位确认在任数学教师已沿用。"
+    },
+    {
+      "id": "bologna-fabit-geo-b141",
+      "school": "bologna",
+      "url": "https://fabit.unibo.it/en/research/research-groups/geometry-for-physical-and-biological-applications",
+      "label": "FABIT · Geometry for physical and biological applications",
+      "status": "reference",
+      "count": 3,
+      "checked_at": "2026-11-29",
+      "note": "部门专题列三位具名研究人员，对照各自目前正式主聘院系。Fioresi 当前为正教授，专题页介绍仍用旧副教授头衔。"
+    },
+    {
       "id": "bologna-full-audit-source",
       "school": "bologna",
       "url": "https://math.unibo.it/en/research/research-groups/commutative-algebra-and-classical-algebraic-geometry",
@@ -2030,6 +2050,26 @@
       "count": 0,
       "checked_at": "2026-11-23",
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
+    },
+    {
+      "id": "bologna-grav-b141",
+      "school": "bologna",
+      "url": "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/gravitazione-e-cosmologia",
+      "label": "DIFA · Gravitation and Cosmology",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-29",
+      "note": "专题名单附正式任职或名录属别。合作者、教学合同、博士生和正式受聘者逐类处理。"
+    },
+    {
+      "id": "bologna-infn-b141",
+      "school": "bologna",
+      "url": "https://www.bo.infn.it/gruppo4/en/people/",
+      "label": "INFN Bologna · Theoretical Physics staff",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-29",
+      "note": "合作机构人员官方表区分大学与 INFN 的雇佣关系，核出两位只有博洛尼亚兼课或关联关系的理论研究人员。"
     },
     {
       "id": "bologna-math-commutative-algebra-and-classical-algebraic-geometry-b140",
@@ -2210,6 +2250,56 @@
       "count": 96,
       "checked_at": "2026-11-29",
       "note": "官方人员表 pagesize=200 一页返回完整 96 位研究教职，逐人与 30 个官方研究组和 MUR 学科档对照。既有证据吻合者沿用。"
+    },
+    {
+      "id": "bologna-physics-b141",
+      "school": "bologna",
+      "url": "https://fisica-astronomia.unibo.it/it/dipartimento/organizzazione-persone/docenti-e-ricercatori?pagenumber=1&pagesize=400&order=asc&sort=Cognome",
+      "label": "DIFA · Current Faculty (both pages)",
+      "status": "reference",
+      "count": 161,
+      "checked_at": "2026-11-29",
+      "note": "官方分页 100 + 61，现任 161 条。与理论物理组、弦论、量子场、引力方向及 INFN 具名分类互查。"
+    },
+    {
+      "id": "bologna-qft-b141",
+      "school": "bologna",
+      "url": "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/teoria-dei-campi-e-delle-stringhe",
+      "label": "DIFA · Quantum Field Theory",
+      "status": "reference",
+      "count": 1,
+      "checked_at": "2026-11-29",
+      "note": "专题名单附正式任职或名录属别。合作者、教学合同、博士生和正式受聘者逐类处理。"
+    },
+    {
+      "id": "bologna-stat-b141",
+      "school": "bologna",
+      "url": "https://stat.unibo.it/it/dipartimento/organizzazione/docenti-e-ricercatori?pagenumber=1&pagesize=100&order=asc&sort=Cognome",
+      "label": "Statistical Sciences · Current Faculty",
+      "status": "reference",
+      "count": 89,
+      "checked_at": "2026-11-29",
+      "note": "官方现任目录 89 条。MUR 数学分析匹配两位，另通过院系和研究词项查统计几何候选。"
+    },
+    {
+      "id": "bologna-strings-b141",
+      "school": "bologna",
+      "url": "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/particelle-stringhe-e-brane",
+      "label": "DIFA · String Theory",
+      "status": "reference",
+      "count": 5,
+      "checked_at": "2026-11-29",
+      "note": "专题名单附正式任职或名录属别。合作者、教学合同、博士生和正式受聘者逐类处理。"
+    },
+    {
+      "id": "bologna-theory-b141",
+      "school": "bologna",
+      "url": "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica",
+      "label": "DIFA · Theoretical Physics",
+      "status": "reference",
+      "count": 46,
+      "checked_at": "2026-11-29",
+      "note": "专题名单附正式任职或名录属别。合作者、教学合同、博士生和正式受聘者逐类处理。"
     },
     {
       "id": "bologna-varieties-geometry-team",

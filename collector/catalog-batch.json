@@ -9791,7 +9791,7 @@
     {
       "id": "bologna",
       "coverage": "sample",
-      "coverageNote": "已解析 20/33 个登记来源，0 条任职或方向待核。 已收录 41 位学者，个人主页 20、CV 38、指标 6。 数学系官方完整在任名册 96 条，与 30 个官方研究组交叉，包括代数与几何、次黎曼几何、几何测度及曲率、几何建模和复分析。MUR 补核 01/MATH-02 29 人与 MATH-03/A 31 人，识别药学与生物技术系的两位现任几何教员。物理、数据与统计、工程和分校区的交叉名册待补核。",
+      "coverageNote": "已解析 20/42 个登记来源，0 条任职或方向待核。 已收录 47 位学者，个人主页 20、CV 44、指标 6。 数学系官方完整 96 条，结合 30 个研究组、MUR 01/MATH-02 29 人及 MATH-03/A 31 人。物理天文两页 161、药学与生物技术两页 119、统计系 89 条，交叉复核理论物理、弦论、引力、INFN 及药学几何专题组。相关工程、计算机、建筑与分校区仍须校级归属核查。",
       "rosterLinks": [
         [
           "Mathematics · Geometry area of research",
@@ -9846,8 +9846,24 @@
           "https://matematica.unibo.it/it/dipartimento/organizzazione-e-persone/professori-emeriti"
         ],
         [
+          "FABIT · Current Faculty (both pages)",
+          "https://fabit.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=1&pagesize=400&order=asc&sort=Cognome"
+        ],
+        [
+          "FABIT · Geometry for physical and biological applications",
+          "https://fabit.unibo.it/en/research/research-groups/geometry-for-physical-and-biological-applications"
+        ],
+        [
           "Commutative Algebra and classical algebraic Geometry — Mathematics",
           "https://math.unibo.it/en/research/research-groups/commutative-algebra-and-classical-algebraic-geometry"
+        ],
+        [
+          "DIFA · Gravitation and Cosmology",
+          "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/gravitazione-e-cosmologia"
+        ],
+        [
+          "INFN Bologna · Theoretical Physics staff",
+          "https://www.bo.infn.it/gruppo4/en/people/"
         ],
         [
           "Mathematics research group · Commutative Algebra And Classical Algebraic Geometry",
@@ -9920,6 +9936,26 @@
         [
           "Department of Mathematics · Current staff (96 rows)",
           "https://matematica.unibo.it/it/dipartimento/organizzazione-e-persone/docenti-e-ricercatori?pagenumber=1&pagesize=200&order=asc&sort=Cognome"
+        ],
+        [
+          "DIFA · Current Faculty (both pages)",
+          "https://fisica-astronomia.unibo.it/it/dipartimento/organizzazione-persone/docenti-e-ricercatori?pagenumber=1&pagesize=400&order=asc&sort=Cognome"
+        ],
+        [
+          "DIFA · Quantum Field Theory",
+          "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/teoria-dei-campi-e-delle-stringhe"
+        ],
+        [
+          "Statistical Sciences · Current Faculty",
+          "https://stat.unibo.it/it/dipartimento/organizzazione/docenti-e-ricercatori?pagenumber=1&pagesize=100&order=asc&sort=Cognome"
+        ],
+        [
+          "DIFA · String Theory",
+          "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica/particelle-stringhe-e-brane"
+        ],
+        [
+          "DIFA · Theoretical Physics",
+          "https://fisica-astronomia.unibo.it/it/ricerca/ambiti-di-ricerca/fisica-teorica"
         ],
         [
           "Geometria delle varietà",
@@ -18145,6 +18181,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "elisa-ercolessi",
+      "name": "Elisa Ercolessi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Physics and Astronomy \"Augusto Righi\"",
+          "title": "Professoressa ordinaria",
+          "url": "https://www.unibo.it/sitoweb/elisa.ercolessi/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/elisa.ercolessi/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/elisa.ercolessi/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the geometry of mixed states and the Fisher information tensor",
+          "url": "https://arxiv.org/abs/1501.00054"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Fisher information geometry, coadjoint orbits and symplectic geometry of quantum states",
+          "url": "https://arxiv.org/abs/1501.00054"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "emanuele-latini",
       "name": "Emanuele Latini",
       "aliases": [],
@@ -18372,6 +18452,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "fiorenzo-bastianelli",
+      "name": "Fiorenzo Bastianelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Physics and Astronomy \"Augusto Righi\"",
+          "title": "Professore associato confermato",
+          "url": "https://www.unibo.it/sitoweb/fiorenzo.bastianelli/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/fiorenzo.bastianelli/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/fiorenzo.bastianelli/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Path integral calculation of heat kernel traces with first order operator insertions",
+          "url": "https://arxiv.org/abs/2005.08737"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, spectral geometry, heat kernel invariants and path integration on curved manifolds",
+          "url": "https://arxiv.org/abs/2005.08737"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "francesco-uguzzoni",
       "name": "Francesco Uguzzoni",
       "aliases": [],
@@ -18534,6 +18658,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "ilaria-brivio",
+      "name": "Ilaria Brivio",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Physics and Astronomy \"Augusto Righi\"",
+          "title": "Professoressa associata",
+          "url": "https://www.unibo.it/sitoweb/ilaria.brivio/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/ilaria.brivio/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/ilaria.brivio/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Jet Bundle Geometry of Scalar Field Theories",
+          "url": "https://arxiv.org/abs/2308.00017"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, field-space Riemannian geometry, jet bundles and geometric formulations of effective field theory",
+          "url": "https://arxiv.org/abs/2308.00017"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "jacopo-gandini",
       "name": "Jacopo Gandini",
       "aliases": [],
@@ -18606,6 +18774,51 @@
         {
           "text": "Algebraic geometry, degenerations of abelian varieties, curves and Calabi–Yau varieties",
           "url": "https://www.unibo.it/sitoweb/larshalvard.halle/download/HALLECV-FEB2024.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ling-lin",
+      "name": "Ling Lin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Physics and Astronomy \"Augusto Righi\"",
+          "title": "Professore associato",
+          "url": "https://www.unibo.it/sitoweb/ling.lin/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/ling.lin/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/ling.lin/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Phases of 5d SCFTs from M-/F-theory on non-flat fibrations",
+          "url": "https://link.springer.com/article/10.1007/JHEP05%282019%29187"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Complex geometry, elliptically fibered Calabi–Yau varieties, singular fibrations and resolutions",
+          "url": "https://link.springer.com/article/10.1007/JHEP05%282019%29187"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -19025,6 +19238,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "michele-cicoli",
+      "name": "Michele Cicoli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Physics and Astronomy \"Augusto Righi\"",
+          "title": "Professore ordinario",
+          "url": "https://www.unibo.it/sitoweb/michele.cicoli/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/michele.cicoli/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/michele.cicoli/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Moduli Stabilisation for Chiral Global Models",
+          "url": "https://arxiv.org/abs/1110.3333"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Complex geometry, toric Calabi–Yau constructions, K3 fibrations and orientifolds",
+          "url": "https://arxiv.org/abs/1110.3333"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "nicola-arcozzi",
       "name": "Nicola Arcozzi",
       "aliases": [],
@@ -19225,6 +19483,51 @@
         {
           "text": "Algebraic geometry, toric and abelian arrangements, configuration spaces and their cohomology",
           "url": "https://www.unibo.it/sitoweb/roberto.pagaria/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-zucchini",
+      "name": "Roberto Zucchini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bologna",
+          "department": "Department of Physics and Astronomy \"Augusto Righi\"",
+          "title": "Professore associato confermato",
+          "url": "https://www.unibo.it/sitoweb/roberto.zucchini/en",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.unibo.it/sitoweb/roberto.zucchini/cv-en",
+      "cvType": "公开网络 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.unibo.it/sitoweb/roberto.zucchini/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Generalized complex geometry, generalized branes and the Hitchin sigma model",
+          "url": "https://doi.org/10.1088/1126-6708/2005/03/022"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and Complex geometry, generalized complex geometry, sigma models and principal 2-bundles",
+          "url": "https://doi.org/10.1088/1126-6708/2005/03/022"
         }
       ],
       "checkedAt": "2026-11-29",
