@@ -12475,7 +12475,7 @@
     {
       "id": "copenhagen",
       "coverage": "sample",
-      "coverageNote": "已解析 2/13 个登记来源，32 条任职或方向待核。 已收录 26 位学者，个人主页 15、CV 12、指标 0。 2026-11-30 复核代数与几何分部公布的 16 位常任及 2 位访问，交叉 GeoTop 与当前任命档。补代数几何、实代数组合、双曲测地线、算术几何和模空间教师。Schlichtkrull 与 Petersen 的现任科研档列荣休，Galatius 的 2026 本人 CV 显示哥本哈根教授岗于 2025 年结束，Colding 和 Esnault 属访问。主名册英、丹文目前都提示无法从人员系统加载，已在浏览器确认，学校科研机构目录返回 403。继续用其它数学各分部、GeoTop、计算机图形与应用几何、Niels Bohr 物理与重力组逐一核实，已保存 NBIA 正式与初级师资 27 和 17 条作交叉入口。 2026-11-30 经公开索引恢复数学正式教师表 53 条、计算机科研人员表 285 条，其中计算机 74 条为所列教职范围。 补统计的实代数反应网络、计算机的黎曼与实代数几何、Niels Bohr 时空与 Newton–Cartan 几何。 Kock 的旧副教授聘用已结束，Clausen 转 IHES，Lauritzen 荣休，Orselli 为本校联属，Hauberg 正聘在 DTU。Vítor Cardoso 的里斯本正式兼聘已并到同一 ID。 继续逐人筛完剩余数学、计算机与物理正职，并交叉中心和兄弟院系。",
+      "coverageNote": "已解析 2/14 个登记来源，0 条任职或方向待核。 已收录 31 位学者，个人主页 15、CV 12、指标 0。 2026-11-30 复核代数与几何分部公布的 16 位常任及 2 位访问，交叉 GeoTop 与当前任命档。补代数几何、实代数组合、双曲测地线、算术几何和模空间教师。Schlichtkrull 与 Petersen 的现任科研档列荣休，Galatius 的 2026 本人 CV 显示哥本哈根教授岗于 2025 年结束，Colding 和 Esnault 属访问。主名册英、丹文目前都提示无法从人员系统加载，已在浏览器确认，学校科研机构目录返回 403。继续用其它数学各分部、GeoTop、计算机图形与应用几何、Niels Bohr 物理与重力组逐一核实，已保存 NBIA 正式与初级师资 27 和 17 条作交叉入口。 2026-11-30 经公开索引恢复数学正式教师表 53 条、计算机科研人员表 285 条，其中计算机 74 条为所列教职范围。 补统计的实代数反应网络、计算机的黎曼与实代数几何、Niels Bohr 时空与 Newton–Cartan 几何。 Kock 的旧副教授聘用已结束，Clausen 转 IHES，Lauritzen 荣休，Orselli 为本校联属，Hauberg 正聘在 DTU。Vítor Cardoso 的里斯本正式兼聘已并到同一 ID。 继续逐人筛完剩余数学、计算机与物理正职，并交叉中心和兄弟院系。 2026-11-30 数学正式教师表余下 33 条逐项有研究或任职结论，查清两位荣休或联属的旧名录冲突。 新补 Christandl、Danielsen、Fournais，另补计算机 Darkner 与理论引力 Macedo。 记录 Niels Bohr 理论物理组公开索引原表 81 条，并继续核完该组与计算机余下跨院教师。",
       "rosterLinks": [
         [
           "GeoTop · Staff and Research Interests",
@@ -12512,6 +12512,10 @@
         [
           "Mathematical Sciences · Faculty (public indexed table)",
           "https://www.math.ku.dk/english/staff/faculty/"
+        ],
+        [
+          "Niels Bohr Institute · Theoretical Physics (public indexed table)",
+          "https://nbi.ku.dk/english/staff/theoretical-particle-physics-and-cosmology/"
         ],
         [
           "Niels Bohr International Academy · Faculty",
@@ -27790,6 +27794,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "matthias-christandl",
+      "name": "Matthias Christandl",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/matthias-christandl/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/matthias-christandl/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the partially symmetric rank of tensor products of W-states and other symmetric tensors",
+          "year": 2019,
+          "url": "https://researchprofiles.ku.dk/da/publications/on-the-partially-symmetric-rank-of-tensor-products-of-w-states-an/"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of tensor secants and Segre–Veronese varieties, tensor rank and border rank",
+          "url": "https://researchprofiles.ku.dk/da/publications/on-the-partially-symmetric-rank-of-tensor-products-of-w-states-an/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "mikkel-abrahamsen",
       "name": "Mikkel Abrahamsen",
       "aliases": [],
@@ -28058,6 +28107,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "rodrigo-panosso-macedo",
+      "name": "Rodrigo Panosso Macedo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Niels Bohr Institute",
+          "title": "Assistant Professor of Gravitational Physics",
+          "url": "https://researchprofiles.ku.dk/en/persons/rodrigo-panosso-macedo/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/rodrigo-panosso-macedo/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Hyperboloidal approach for static spherically symmetric spacetimes: a didactical introduction and applications in black-hole physics",
+          "year": 2024,
+          "url": "https://doi.org/10.1098/rsta.2023.0046"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Lorentzian differential geometry, hyperboloidal spacetime foliations, conformal compactifications and black-hole perturbations",
+          "url": "https://doi.org/10.1098/rsta.2023.0046"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ryomei-iwasa",
       "name": "Ryomei Iwasa",
       "aliases": [],
@@ -28147,6 +28241,143 @@
         {
           "text": "Differential geometry and statistics of Riemannian shape manifolds, exact geodesic analysis, Jacobi fields and manifold diffusions",
           "url": "https://doi.org/10.1007/s10444-013-9308-1"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sune-darkner",
+      "name": "Sune Darkner",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Computer Science",
+          "title": "Professor of Computer Science",
+          "url": "https://researchprofiles.ku.dk/en/persons/sune-darkner/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/sune-darkner/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Non-rigid registration of 2D manifolds in 3D Euclidian space",
+          "year": 2008,
+          "url": "https://orbit.dtu.dk/files/5049566/phd204.pdf",
+          "type": "原作全文"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of embedded surfaces, diffeomorphic registration, local deformation and metric-independent representations",
+          "url": "https://orbit.dtu.dk/files/5049566/phd204.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "sren-fournais",
+      "name": "Søren Fournais",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Professor of Mathematics",
+          "url": "https://researchprofiles.ku.dk/en/persons/s%C3%B8ren-fournais/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://researchprofiles.ku.dk/en/persons/s%C3%B8ren-fournais/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Effective operators on an attractive magnetic edge",
+          "year": 2023,
+          "url": "https://doi.org/10.5802/jep.236"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and spectral analysis of curved magnetic interfaces, curvature-dependent effective Hamiltonians and Dirac spectra",
+          "url": "https://doi.org/10.5802/jep.236"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "thomas-hjortgaard-danielsen",
+      "name": "Thomas Hjortgaard Danielsen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "copenhagen",
+          "department": "Department of Mathematical Sciences",
+          "title": "Teaching Associate Professor of Mathematics",
+          "url": "https://www.math.ku.dk/english/news/new-names/danielsen-and-kristensen-teaching-associate-professors/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Decomposition Theorems for Triple Spaces",
+          "year": 2013,
+          "url": "https://arxiv.org/abs/1301.0489",
+          "type": "预印本"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and harmonic analysis of homogeneous triple spaces, polar decompositions and invariant differential operators",
+          "url": "https://arxiv.org/abs/1301.0489"
         }
       ],
       "checkedAt": "2026-11-30",
