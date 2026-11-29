@@ -10311,11 +10311,19 @@
     {
       "id": "leiden",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，6 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 2、指标 1。 已读代数／算术几何旧研究组页，并与现行校方个人页核对部分任职。旧组页的职级和完整性不可用于现任认定，其他研究组和全院人员表待核。",
+      "coverageNote": "已解析 1/6 个登记来源，1 条任职或方向待核。 已收录 13 位学者，个人主页 13、CV 8、指标 1。  已复用 David Holmes、Robin de Jong 两条现任记录，核对当前代数几何、数论和非交换几何具名入口及理论物理组。已补公开任职、研究依据、主页和直接可访问的 CV。区分旧组离岗、学生及去世。数学研究所官方英语 Staff、荷兰语 Medewerkers 和学校人员搜索均无法访问，Analysis and Dynamical Systems 的分组页面保留过时职级。Martin Lübke 的任职阶段未从旧组和新名单核实，另需补审理论物理、计算机和可能的跨院课题组。",
       "rosterLinks": [
+        [
+          "Mathematical Institute · 当前代数几何与数论教师具名证据",
+          "https://pub.math.leidenuniv.nl/~strengtc/calendar/"
+        ],
         [
           "莱顿大学几何组（历史名录须核任职）",
           "https://websites.math.leidenuniv.nl/geom/geometry_pages/"
+        ],
+        [
+          "Instituut-Lorentz · Current Scientific Staff",
+          "https://lorentz.leidenuniv.nl/people_current.html"
         ],
         [
           "数学研究所个人主页（仅单人线索）",
@@ -40916,6 +40924,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "ana-achucarro",
+      "name": "Ana Achúcarro",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Instituut-Lorentz for Theoretical Physics",
+          "title": "Professor of Astroparticle Physics and Quantum Field Theory",
+          "url": "https://research.academictransfer.com/delegates/ana-achucarro/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://wwwhome.lorentz.leidenuniv.nl/~achucar/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved field spaces, field-space metrics and angular isometries in multifield inflation",
+          "url": "https://arxiv.org/abs/1907.02020"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "david-holmes",
       "name": "David Holmes",
       "aliases": [],
@@ -40952,6 +40999,319 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "emre-sertoz",
+      "name": "Emre Sertöz",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor (tenured)",
+          "url": "https://emresertoz.com/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://emresertoz.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://emresertoz.com/wp-content/uploads/2024/11/cv_2024_11-1.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of moduli of curves and periods of algebraic varieties, computational algebraic geometry",
+          "url": "https://emresertoz.com/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "eugenia-rosu",
+      "name": "Eugenia Rosu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor",
+          "url": "https://sites.google.com/view/eugeniarosu/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/eugeniarosu/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/eugeniarosu/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of Shimura varieties and arithmetic aspects of automorphic representations",
+          "url": "https://sites.google.com/view/eugeniarosu/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "francesca-arici",
+      "name": "Francesca Arici",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Associate Professor",
+          "url": "https://fraarici.github.io/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://fraarici.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.sissamedialab.it/sites/default/files/societa-trasparente/03-consulenti-e-collaboratori/curriculum%20vitae/2025_arici_cv.pdf",
+      "cvType": "SISSA Medialab 发布具名 PDF CV（旧版本）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and algebraic geometry of complex analytic varieties and Veronese embeddings, noncommutative geometry",
+          "url": "https://arxiv.org/abs/2610.09836"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jan-b-vonk",
+      "name": "Jan B. Vonk",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Professor of Mathematics",
+          "url": "https://pub.math.leidenuniv.nl/~vonkjb/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~vonkjb/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~vonkjb/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of modular curves and arithmetic intersections, Chabauty–Kim methods",
+          "url": "https://pub.math.leidenuniv.nl/~vonkjb/publications.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luca-giomi",
+      "name": "Luca Giomi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Instituut-Lorentz for Theoretical Physics",
+          "title": "Associate Professor",
+          "url": "https://homes.lorentz.leidenuniv.nl/~giomi/people.htm",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://homes.lorentz.leidenuniv.nl/~giomi/",
+      "homepageStatus": null,
+      "cvUrl": "https://homes.lorentz.leidenuniv.nl/~giomi/files/giomicv.pdf",
+      "cvType": "本人研究所站 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://homes.lorentz.leidenuniv.nl/~giomi/publications.htm",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved surfaces, Gaussian curvature, defects and active soft matter",
+          "url": "https://arxiv.org/abs/0812.3064"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marco-streng",
+      "name": "Marco Streng",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Associate Professor",
+          "url": "https://pub.math.leidenuniv.nl/~strengtc/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~strengtc/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~strengtc/research.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of algebraic curves, abelian varieties and complex multiplication",
+          "url": "https://pub.math.leidenuniv.nl/~strengtc/research.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marton-hablicsek",
+      "name": "Márton Hablicsek",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor (tenured)",
+          "url": "https://sites.google.com/site/mhablicsek/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/mhablicsek/",
+      "homepageStatus": null,
+      "cvUrl": "https://psl.design.upenn.edu/wp-content/uploads/2023/01/cv.pdf",
+      "cvType": "学术合作单位公开具名 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, derived algebraic geometry, logarithmic geometry and intersections",
+          "url": "https://psl.design.upenn.edu/marton-hablicsek/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "peter-bruin",
+      "name": "Peter Bruin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Associate Professor",
+          "url": "https://pub.math.leidenuniv.nl/~bruinpj/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~bruinpj/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~bruinpj/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of elliptic curves, modular curves and finite group schemes",
+          "url": "https://pub.math.leidenuniv.nl/~bruinpj/moduli.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -41011,6 +41371,85 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ronald-van-luijk",
+      "name": "Ronald van Luijk",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Full Professor",
+          "url": "https://pub.math.leidenuniv.nl/~luijkrmvan/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pub.math.leidenuniv.nl/~luijkrmvan/",
+      "homepageStatus": null,
+      "cvUrl": "https://pub.math.leidenuniv.nl/~luijkrmvan/docs/cv.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://pub.math.leidenuniv.nl/~luijkrmvan/papers.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of K3 surfaces, del Pezzo surfaces and rational points",
+          "url": "https://pub.math.leidenuniv.nl/~luijkrmvan/papers.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yajnaseni-dutta",
+      "name": "Yajnaseni Dutta",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "leiden",
+          "department": "Mathematical Institute",
+          "title": "Assistant Professor (tenured)",
+          "url": "https://ydutta.github.io/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://ydutta.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://pub.math.leidenuniv.nl/~duttay/pdfs/d-cv.pdf",
+      "cvType": "数学研究所个人站 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry, birational geometry, hyperkähler varieties, Hodge theory",
+          "url": "https://ydutta.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
