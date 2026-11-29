@@ -4018,8 +4018,8 @@
     },
     {
       "id": "pisa",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/8 个登记来源，1 条任职或方向待核。 已收录 39 位学者，个人主页 34、CV 25、指标 0。 数学系公开人事 523 条含历年合同，按内部职级与聘期筛选；对照几何、代数、分析与数学物理，核证三个领域。物理系 98 名教研和 7 名荣休，对照中央 92 条教职目录及理论组；并核计算机全系、土木与工业工程 109 名教职及 2 名荣休。识别黑洞时空、度量仿射几何、光锥及曲率弹性方向；补核数学几何分析。Michele Grassi 旧页与现职名单缺名仍待校核；信息工程及剩余跨学科边界需继续。",
+      "coverage": "verified",
+      "coverageNote": "已解析 1/11 个登记来源，0 条任职或方向待核。 已收录 45 位学者，个人主页 40、CV 30、指标 0。 按数学系 523 条正式人事档筛有效聘期，对照几何、代数、分析和数学物理。物理、计算机、土木与工业工程教职与荣休全表交叉核查。核完信息工程正式 113 名、荣休 4 名及外部成员全部页，交叉 Enrico Piaggio、Pisa 理论组及跨校 Ennio De Giorgi。现行名册确认转校、退休和博士后范围；仅 2006/07 年旧页的 Michele Grassi 无现任证据，离任去向未公开。",
       "rosterLinks": [
         [
           "University directory · Physics academic staff",
@@ -4044,6 +4044,18 @@
         [
           "数学系 Geometria · People",
           "https://people.dm.unipi.it/geom/peoplelist.html"
+        ],
+        [
+          "Information Engineering · Emeritus Professor",
+          "https://www.dii.unipi.it/people?field_user_category_tid=12"
+        ],
+        [
+          "Information Engineering · External Faculty Member",
+          "https://www.dii.unipi.it/people?field_user_category_tid=13"
+        ],
+        [
+          "Information Engineering · Faculty Member",
+          "https://www.dii.unipi.it/people?field_user_category_tid=11"
         ],
         [
           "Department of Mathematics · 官方职级及聘期目录",
@@ -59615,6 +59627,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrea-bandini",
+      "name": "Andrea Bandini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/andrea-bandini-129902-en/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/site/banand207/home",
+      "homepageStatus": null,
+      "cvUrl": "https://www.mat.unical.it/~bandini/EnglishCV.pdf",
+      "cvType": "卡拉布里亚大学托管的公开 PDF 旧 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of elliptic curves over global function fields, torsion and Selmer groups",
+          "url": "https://arxiv.org/abs/0804.1425"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-di-lorenzo",
       "name": "Andrea Di Lorenzo",
       "aliases": [],
@@ -59734,6 +59785,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "antonio-bicchi",
+      "name": "Antonio Bicchi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Information Engineering",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/antonio-bicchi-5510/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.centropiaggio.unipi.it/user/2",
+      "homepageStatus": null,
+      "cvUrl": "https://www.centropiaggio.unipi.it/sites/default/files/cv_full_bicchi_0.pdf",
+      "cvType": "学校研究中心官网公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of nonholonomic rolling on regular surfaces, surface curvature and contact kinematics",
+          "url": "https://arpi.unipi.it/handle/11568/164132"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "bozhidar-velichkov",
       "name": "Bozhidar Velichkov",
       "aliases": [],
@@ -59806,6 +59896,84 @@
         {
           "text": "Differential geometry of hyperbolic three- and four-manifolds and their totally geodesic submanifolds",
           "url": "https://web.dm.unipi.it/martelli/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "cyrill-muratov",
+      "name": "Cyrill Muratov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.dm.unipi.it/en/staff-list/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://pagine.dm.unipi.it/muratov/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of curvature-driven interfaces, geometric evolution and isoperimetry",
+          "url": "https://arxiv.org/abs/2210.00585"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "dario-trevisan",
+      "name": "Dario Trevisan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/dario-trevisan-109588/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://web.dm.unipi.it/trevisan/en/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.dm.unipi.it/trevisan/en/cv-eng.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of optimal transport on Riemannian manifolds, heat diffusion and Riemannian volume",
+          "url": "https://arxiv.org/abs/2410.21981"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -59962,6 +60130,45 @@
         {
           "text": "Differential geometry of minimal surfaces, prescribed curvature, and mean curvature regularity of minimal boundaries",
           "url": "https://cvgmt.sns.it/document/7203/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "enrico-sbarra",
+      "name": "Enrico Sbarra",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Researcher",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/enrico-sbarra-13825/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://people.dm.unipi.it/sbarra/",
+      "homepageStatus": null,
+      "cvUrl": "https://people.dm.unipi.it/sbarra/pdfs/Other/CV_Sbarra-201611.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and commutative algebra, jet schemes, determinantal ideals, Gröbner bases and Hilbert functions",
+          "url": "https://people.dm.unipi.it/sbarra/pages/Other/ifc_about_vitae.html"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -60901,6 +61108,45 @@
         {
           "text": "Differential geometry of contact manifolds and symplectic fillings, Stein structures and low-dimensional manifolds",
           "url": "https://arxiv.org/abs/math/0312354"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "patrizio-frosini",
+      "name": "Patrizio Frosini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Computer Science",
+          "title": "Associate Professor",
+          "url": "https://www.unipi.it/ateneo/organizzazione/persone/patrizio-frosini-198939/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dm.unibo.it/~frosini/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unipi.it/ateneo/organizzazione/persone/patrizio-frosini-198939/",
+      "cvType": "校方个人档中的具名 HTML CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and topology of smooth closed surfaces and shape spaces, invariant pseudodistances and persistent topology",
+          "url": "https://www.dm.unibo.it/~frosini/pdf/Natural_pseudodistances_between_closed_surfaces.pdf"
         }
       ],
       "checkedAt": "2026-11-29",
