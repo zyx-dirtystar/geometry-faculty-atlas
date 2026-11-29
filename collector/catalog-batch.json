@@ -1775,7 +1775,7 @@
     {
       "id": "toronto",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，32 条任职或方向待核。 已收录 4 位学者，个人主页 3、CV 2、指标 3。 Mississauga 校区数学教师目录已提取；主站跨校区全院目录出现访问验证，已补可验证的个别校区记录。",
+      "coverageNote": "已解析 1/5 个登记来源，32 条任职或方向待核。 已收录 5 位学者，个人主页 4、CV 3、指标 3。 Mississauga 校区数学教师目录已提取；主站跨校区全院目录出现访问验证，已补可验证的个别校区记录。",
       "rosterLinks": [
         [
           "数学系 About the Department（旧站）",
@@ -5039,7 +5039,7 @@
     {
       "id": "sapienza",
       "coverage": "sample",
-      "coverageNote": "已解析 2/9 个登记来源，2 条任职或方向待核。 已收录 28 位学者，个人主页 20、CV 21、指标 1。 数学系统一人员页 177 条含 89 教师；与 MUR 现任 89 条和 2026-09-01 系务会名录交叉。代数几何、微分几何、变分与曲率团队已核出申请范围内教员，沿用既有 3 位。Viaggi 由比萨大学现行人事及 MUR 确认为历史 Sapienza。Salvati Manni 和 Arbarello 的旧研究组人事待补证。工程基础科学、物理及其他交叉院系仍在复核。",
+      "coverageNote": "已解析 2/12 个登记来源，2 条任职或方向待核。 已收录 39 位学者，个人主页 26、CV 31、指标 1。 数学系统一人员页 177 条含 89 教师，与 MUR 现任 89 条和 2026-09-01 系务会核对。再核对工程基础科学系（MUR 69、校方两份公开名册）和物理系（MUR 126，交叉理论组和重力组），补几何分析、非交换几何、有限域上的代数簇及黑洞时空度量。Viaggi 和 Gualtieri 为比萨现任，Provenzano 为卡利亚里现任，Arbarello 本人履历确认历史 Sapienza。Salvati Manni 和 Savo 为有不同发布日期的人事证据，列待核。记录 Tiozzo 多伦多在聘休假。计算机、建筑和工程几何、统计仍需对账。",
       "rosterLinks": [
         [
           "Dipartimento di Matematica · Research group in differential geometry",
@@ -5072,6 +5072,18 @@
         [
           "MUR · Active Department of Mathematics Faculty (89 records)",
           "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Current Physics Faculty (126 records)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Current SBAI Faculty (69 records)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "SBAI · Official Teaching Personnel (75 records)",
+          "https://www.sbai.uniroma1.it/personale-docente"
         ],
         [
           "Dipartimento di Matematica Guido Castelnuovo · Persone",
@@ -74487,6 +74499,89 @@
       "recordStatus": "directory"
     },
     {
+      "id": "angela-pistoia",
+      "name": "Angela Pistoia",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Full Professor",
+          "url": "https://research.uniroma1.it/researcher/fc1f4e1691285ca3140bf5b1dbd61e35f8e55be0f7981dbeb401f46c",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/uniroma1.it/angelapistoia/home-page",
+      "homepageStatus": null,
+      "cvUrl": "https://www.altamatematica.it/wp-content/uploads/2019/09/CV-PISTOIA.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, conformal geometry, Yamabe-type problems and nonlinear geometric PDEs",
+          "url": "https://sites.google.com/uniroma1.it/angelapistoia/home-page/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "anna-chiara-lai",
+      "name": "Anna Chiara Lai",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Associate Professor",
+          "url": "https://research.uniroma1.it/researcher/a15ca807b488a6177c101d4a0889db290d7f46137dc1243c5c65256e",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.sbai.uniroma1.it/~anna.lai/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.sbai.uniroma1.it/sites/default/files/cv_LAI_2021_3.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Non-holonomic equations for the normal extremals in geometric control theory",
+          "url": "https://doi.org/10.1016/j.geomphys.2021.104395"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, sub-Riemannian and sub-Finsler geometry, Lie groups and geometric control",
+          "url": "https://doi.org/10.1016/j.geomphys.2021.104395"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "annalisa-malusa",
       "name": "Annalisa Malusa",
       "aliases": [],
@@ -74599,6 +74694,50 @@
         {
           "text": "Algebraic geometry and Complex geometry, deformation theory, complex manifolds and derived geometric structures",
           "url": "https://www.mat.uniroma1.it/it/research-group-algebraic-geometry-and-related-areas"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "domenico-monaco",
+      "name": "Domenico Monaco",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://phd.uniroma1.it/web/DOMENICO-MONACO_nC4500_IT.aspx",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/dmonaco",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Symmetry and localization in periodic crystals: triviality of Bloch bundles with a fermionic time-reversal symmetry",
+          "url": "https://iris.uniroma1.it/handle/11573/660650"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Bloch vector bundles, Berry connection and geometric invariants of periodic quantum systems",
+          "url": "https://iris.uniroma1.it/handle/11573/660650"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -74755,10 +74894,10 @@
       "tags": [],
       "homepage": "https://sites.google.com/view/fabio-bernasconi/",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
-      "publicationsUrl": "https://sites.google.com/view/fabio-bernasconi/research",
+      "cvUrl": "https://drive.google.com/file/d/1ox2TLwH5fv_bk-rkLCBJ-XHJfQf1Q-Xf/view",
+      "cvType": "本人主页直链的公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.uniroma1.it/cris/rp/rp347955",
       "publicationCounts": [],
       "opportunities": [],
       "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
@@ -74769,6 +74908,45 @@
         {
           "text": "Algebraic geometry, birational geometry, positive characteristic, Fano varieties and the minimal model program",
           "url": "https://sites.google.com/view/fabio-bernasconi/research"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "federico-caucci",
+      "name": "Federico Caucci",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Tenure-track Assistant Professor (RTT)",
+          "url": "https://research.uniroma1.it/researcher/49d1980ca7b7eccbfba31a51a1992aa0275efe2a4721d6fd71ba6fc9",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://federicocaucci.weebly.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://federicocaucci.weebly.com/uploads/1/3/1/6/131690381/cv_short.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, abelian varieties, syzygies, theta divisors and Fourier–Mukai methods",
+          "url": "https://federicocaucci.weebly.com/"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -74939,6 +75117,89 @@
       "recordStatus": "directory"
     },
     {
+      "id": "gianluca-panati",
+      "name": "Gianluca Panati",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Mathematics",
+          "title": "Full Professor",
+          "url": "https://iris.uniroma1.it/handle/11573/660650",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Symmetry and localization in periodic crystals: triviality of Bloch bundles with a fermionic time-reversal symmetry",
+          "url": "https://iris.uniroma1.it/handle/11573/660650"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Bloch vector bundles, Berry connection and geometric invariants of periodic quantum systems",
+          "url": "https://iris.uniroma1.it/handle/11573/660650"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giovanni-cerulli-irelli",
+      "name": "Giovanni Cerulli Irelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Associate Professor",
+          "url": "https://research.uniroma1.it/researcher/4d902789d7be92611ce1b710223cd5e95cc6ad2cef9c367ce71689cf",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.sbai.uniroma1.it/~giovanni.cerulliirelli/",
+      "homepageStatus": null,
+      "cvUrl": "https://corsidilaurea.uniroma1.it/it/lecturer/4d902789d7be92611ce1b710223cd5e95cc6ad2cef9c367ce71689cf",
+      "cvType": "校方网页履历",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, quiver Grassmannians, representation varieties and cluster algebras",
+          "url": "https://research.uniroma1.it/researcher/4d902789d7be92611ce1b710223cd5e95cc6ad2cef9c367ce71689cf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "giulio-tiozzo",
       "name": "Giulio Tiozzo",
       "aliases": [],
@@ -74950,6 +75211,14 @@
           "url": "https://research.uniroma1.it/researcher/33b485f38f83b317f13c82ffc50130f4d49d0a0122dc057866bb1ebc",
           "type": "primary",
           "checkedAt": "2026-11-29"
+        },
+        {
+          "schoolId": "toronto",
+          "department": "Department of Mathematics / University of Toronto Scarborough",
+          "title": "Professor (on leave 2025–2027)",
+          "url": "https://www.mathematics.utoronto.ca/people/directories/all-faculty/giulio-tiozzo",
+          "checkedAt": "2026-11-29",
+          "type": "secondary"
         }
       ],
       "fields": [
@@ -74959,10 +75228,10 @@
       "tags": [],
       "homepage": "https://sites.google.com/uniroma1.it/giuliotiozzo/didattica",
       "homepageStatus": null,
-      "cvUrl": "https://www.math.utoronto.ca/tiozzo/docs/CV_Tiozzo.pdf",
+      "cvUrl": "https://www.math.toronto.edu/tiozzo/docs/CV_Tiozzo.pdf",
       "cvType": "公开 PDF 简历",
       "cvStatus": null,
-      "publicationsUrl": "https://www.math.toronto.edu/tiozzo/",
+      "publicationsUrl": "https://www.math.utoronto.ca/tiozzo/papers.html",
       "publicationCounts": [],
       "opportunities": [],
       "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
@@ -75056,6 +75325,50 @@
         {
           "text": "Algebraic geometry, spherical and wonderful varieties, algebraic groups and equivariant geometry",
           "url": "https://research.uniroma1.it/researcher/2b183f68dd46c2d90527cf6a1ea89bcd253b8c2e96fe07f692b2b9dc"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "isabella-ianni",
+      "name": "Isabella Ianni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Associate Professor",
+          "url": "https://research.uniroma1.it/researcher/54fc88c1ce32238d5730f2e5baae3ea342f57ad1689d52689f984c1a",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.sbai.uniroma1.it/sites/default/files/curriculumENGwebSite.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.uniroma1.it/cris/rp/rp45337",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Prescribed Gauss curvature problem on singular surfaces",
+          "url": "https://iris.uniroma1.it/handle/11573/1085818"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, prescribed Gaussian curvature, conical surfaces and geometric elliptic equations",
+          "url": "https://iris.uniroma1.it/handle/11573/1085818"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -75328,6 +75641,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "massimo-grossi",
+      "name": "Massimo Grossi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Full Professor",
+          "url": "https://research.uniroma1.it/researcher/48d649727f540f8ed5a8fb08050fb2e9085e12af675c223f0a2ce30e",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://web.uniroma1.it/trasparenza/sites/default/files/CV_massimo_grossi_per_pubblicazione.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Prescribing Gaussian curvature on S²",
+          "url": "https://doi.org/10.1007/BF02392560"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, conformal metrics, prescribed Gaussian curvature and nonlinear geometric analysis",
+          "url": "https://doi.org/10.1007/BF02392560"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "paolo-bravi",
       "name": "Paolo Bravi",
       "aliases": [],
@@ -75367,6 +75724,54 @@
       "recordStatus": "directory"
     },
     {
+      "id": "paolo-pani",
+      "name": "Paolo Pani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Physics",
+          "title": "Full Professor",
+          "url": "https://gmunu.web.uniroma1.it/en/paolo-pani",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://gmunu.web.uniroma1.it/en/paolo-pani",
+      "homepageStatus": null,
+      "cvUrl": "https://www.dropbox.com/s/di8yxyc7f450ssx/CV_paolo_pani.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://phd.uniroma1.it/web/PAOLO-PANI_nC146_EN.aspx",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Challenging the hoop conjecture with spinning pancakes and baguettes",
+          "url": "https://arxiv.org/abs/2611.13266"
+        },
+        {
+          "title": "Black-hole metric in dynamical Chern–Simons gravity",
+          "url": "https://arxiv.org/abs/1703.01472"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Lorentzian geometry of black holes, relativistic metrics and horizon formation",
+          "url": "https://gmunu.web.uniroma1.it/en/paolo-pani"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "paolo-piazza",
       "name": "Paolo Piazza",
       "aliases": [],
@@ -75400,6 +75805,50 @@
         {
           "text": "Differential geometry, geometric index theory, elliptic operators, singular spaces and noncommutative geometry",
           "url": "https://www.mat.uniroma1.it/people/piazza/cv-paolopiazza.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "roberto-conti",
+      "name": "Roberto Conti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Full Professor",
+          "url": "https://research.uniroma1.it/researcher/ef58b5f948432ca5a1d0802fd5722f67513c56df16d845cdee17ee45",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://web.uniroma1.it/trasparenza/sites/default/files/006-cv_ai-fini-della-pubblicazione.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Isometries of Kellendonk–Savinien spectral triples and Connes metrics",
+          "url": "https://iris.uniroma1.it/handle/11573/1664510"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, noncommutative differential geometry, spectral triples, quantum metrics and isometries",
+          "url": "https://iris.uniroma1.it/handle/11573/1664510"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -75522,6 +75971,50 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "valentina-pepe",
+      "name": "Valentina Pepe",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sapienza",
+          "department": "Department of Basic and Applied Sciences for Engineering",
+          "title": "Associate Professor",
+          "url": "https://research.uniroma1.it/researcher/11ba014bee1687c27fe3ceae07af799d0e1ebbd954041d65bdd8bc32",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.sbai.uniroma1.it/sites/default/files/Short%20CV_0.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.uniroma1.it/cris/rp/rp51060",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "(d, σ)-Veronese variety and some applications",
+          "url": "https://arxiv.org/abs/2107.07366"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, algebraic varieties over finite fields, twisted Veronese varieties and finite incidence geometry",
+          "url": "https://arxiv.org/abs/2107.07366"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {

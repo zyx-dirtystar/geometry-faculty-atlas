@@ -16572,6 +16572,36 @@
       "note": "意大利教育部公开 Cerca Università → Docenti → Roma La Sapienza → situazione attuale。大学全学科 3430 返回记录，过滤 Matematica 得 89 正式教职；对照系人员表和 2026-09-01 系务会。"
     },
     {
+      "id": "sapienza-mur-physics-b144",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Current Physics Faculty (126 records)",
+      "status": "reference",
+      "count": 126,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale，按部门字段完整提取。对照校方教学／研究材料和各候选的具名论文。"
+    },
+    {
+      "id": "sapienza-mur-sbai-b144",
+      "school": "sapienza",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Current SBAI Faculty (69 records)",
+      "status": "reference",
+      "count": 69,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Docenti → Roma La Sapienza → situazione attuale，按部门字段完整提取。对照校方教学／研究材料和各候选的具名论文。"
+    },
+    {
+      "id": "sapienza-official-sbai-b144",
+      "school": "sapienza",
+      "url": "https://www.sbai.uniroma1.it/personale-docente",
+      "label": "SBAI · Official Teaching Personnel (75 records)",
+      "status": "reference",
+      "count": 75,
+      "checked_at": "2026-11-29",
+      "note": "校方公开教员表，含教学与研究职级和学科。与新域名名册和 MUR 的 69 项交叉；旧名册夹有已转任、已调整职级与截至核查时未确认任职者。"
+    },
+    {
       "id": "sapienza-people",
       "school": "sapienza",
       "url": "https://www.mat.uniroma1.it/it/persone",
