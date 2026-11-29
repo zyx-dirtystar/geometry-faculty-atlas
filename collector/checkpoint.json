@@ -6302,6 +6302,16 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "heidelberg-geodyn-update-b90",
+      "school": "heidelberg",
+      "url": "https://geometry-dynamics.mathi.uni-heidelberg.de/news",
+      "label": "GeoDyn · Current leadership and appointments",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "公开索引读取具名变更及 2026-07-01 新领导层。研究站完整人员页和直接读取遇证书错误，按当期教学、辛几何组、学院 A–Z、HEGL 和定期新闻交叉补充。"
+    },
+    {
       "id": "heidelberg-geometry26",
       "school": "heidelberg",
       "url": "https://www.math.uni-heidelberg.de/en/sections/geometry-and-topology",
@@ -6352,6 +6362,16 @@
       "note": "逐条核录网页 Research Groups 五位负责人。"
     },
     {
+      "id": "heidelberg-physics-b90",
+      "school": "heidelberg",
+      "url": "https://www.thphys.uni-heidelberg.de/index.php?lang=e&n1=people&n2=professors",
+      "label": "Institute for Theoretical Physics · Professors and Staff",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "核读理论物理研究组与现任人员目录，交叉数学物理与时空几何的代表研究及实际聘任。"
+    },
+    {
       "id": "heidelberg-sections26",
       "school": "heidelberg",
       "url": "https://www.math.uni-heidelberg.de/en/sections",
@@ -6380,6 +6400,26 @@
       "count": 3,
       "checked_at": "2026-11-25",
       "note": "逐条核录网页 Research Groups 三位负责人。"
+    },
+    {
+      "id": "heidelberg-structures-b90",
+      "school": "heidelberg",
+      "url": "https://structures.uni-heidelberg.de/team.php?view=list",
+      "label": "STRUCTURES · Faculty and Senior Scientific Staff",
+      "status": "reference",
+      "count": 0,
+      "checked_at": "2026-11-29",
+      "note": "核对正式 Faculty、Senior Scientific Staff 与 External members 的所属单位。数学与理论物理用具名任职及论文核直接几何贡献。"
+    },
+    {
+      "id": "heidelberg-symplectic-b90",
+      "school": "heidelberg",
+      "url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+      "label": "Institute for Mathematics · Symplectic Geometry & Dynamics",
+      "status": "parsed",
+      "count": 6,
+      "checked_at": "2026-11-29",
+      "note": "数学所最新组页列 6 个姓名，含教职、研究员工和学生。结合 2027 活动和具名职称用同校和外校任职来源复核。"
     },
     {
       "id": "heriot-watt-27-empg",
@@ -156397,6 +156437,102 @@
         "source_kind": "department",
         "source_url": "https://www.math.uni-heidelberg.de/en/sections/mathematical-statistics-and-probability-theory",
         "checked_at": "2026-11-25"
+      }
+    },
+    {
+      "source": "heidelberg-symplectic-b90",
+      "person_key": "agustinmoreno",
+      "school": "heidelberg",
+      "record": {
+        "name": "Agustin Moreno",
+        "title": "Junior Professor",
+        "research": "Symplectic and contact geometry",
+        "profile": "https://www.agustin-moreno.com/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heidelberg-symplectic-b90",
+      "person_key": "francescoruscelli",
+      "school": "heidelberg",
+      "record": {
+        "name": "Francesco Ruscelli",
+        "title": "",
+        "research": "",
+        "profile": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heidelberg-symplectic-b90",
+      "person_key": "kevinwiegand",
+      "school": "heidelberg",
+      "record": {
+        "name": "Kevin Wiegand",
+        "title": "Akademischer Mitarbeiter",
+        "research": "Symplectic geometry",
+        "profile": "https://geometry-dynamics.mathi.uni-heidelberg.de/de/mitglieder-1/dr-kevin-wiegand",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heidelberg-symplectic-b90",
+      "person_key": "linadeschamps",
+      "school": "heidelberg",
+      "record": {
+        "name": "Lina Deschamps",
+        "title": "",
+        "research": "",
+        "profile": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heidelberg-symplectic-b90",
+      "person_key": "peteralbers",
+      "school": "heidelberg",
+      "record": {
+        "name": "Peter Albers",
+        "title": "Professor",
+        "research": "Symplectic geometry",
+        "profile": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "checked_at": "2026-11-29"
+      }
+    },
+    {
+      "source": "heidelberg-symplectic-b90",
+      "person_key": "tomstalljohann",
+      "school": "heidelberg",
+      "record": {
+        "name": "Tom Stalljohann",
+        "title": "",
+        "research": "",
+        "profile": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "homepage": "",
+        "topics": [],
+        "source_kind": "research",
+        "source_url": "https://www.mathi.uni-heidelberg.de/~palbers/ag-sympgeo/",
+        "checked_at": "2026-11-29"
       }
     },
     {
@@ -597260,20 +597396,6 @@
         "cv": "https://www.unibo.it/sitoweb/antonella.grassi3/cv",
         "publications": "",
         "orcid": "0000-0002-4669-7961",
-        "checked_at": "2026-11-24"
-      },
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.unibo.it/sitoweb/beatrice.pozzetti",
-      "cache_id": "profile-dc3982a8918099ac",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "",
-        "cv": "https://www.unibo.it/sitoweb/beatrice.pozzetti/cv",
-        "publications": "",
-        "orcid": "0000-0002-9238-1087",
         "checked_at": "2026-11-24"
       },
       "checked_at": "2026-11-24"
