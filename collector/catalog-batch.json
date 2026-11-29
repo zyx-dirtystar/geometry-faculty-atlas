@@ -3359,11 +3359,23 @@
     {
       "id": "penn-state",
       "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，16 条任职或方向待核。 已收录 22 位学者，个人主页 12、CV 6、指标 1。  2026-11-29 在核对教员跨校转任时从物理具名表补入 Binghai Yan，2025 起现任正教授，数学及其他跨院名册仍待核全。 数学系本批比对当期 132 人目录、几何与拓扑研究索引、代数和数论组及动力几何中心。补入 12 位数学教授或助理教授及 3 位物理教授，核实引力学者 Abhay Ashtekar 荣休和 Snir Ben Ovadia 已转校。动力学、数学物理和工程中的范围边界仍需逐人筛查，物理全系及其他潜在课题组的对账尚在进行。",
+      "coverageNote": "已解析 1/11 个登记来源，4 条任职或方向待核。 已收录 33 位学者，个人主页 18、CV 9、指标 1。  2026-11-29 在核对教员跨校转任时从物理具名表补入 Binghai Yan，2025 起现任正教授，数学及其他跨院名册仍待核全。 数学系本批比对当期 132 人目录、几何与拓扑研究索引、代数和数论组及动力几何中心。补入 12 位数学教授或助理教授及 3 位物理教授，核实引力学者 Abhay Ashtekar 荣休和 Snir Ben Ovadia 已转校。动力学、数学物理和工程中的范围边界仍需逐人筛查，物理全系及其他潜在课题组的对账尚在进行。 补查物理 80 人、天文 59 人、统计 60 人、数学研究生导师 74 人和三份工程教员名册，复核争议方向及本校不同校区。补入算术几何、辛和复几何、相对论与几何力学。Dong Chen 的院系在职名单与本人未注明日期的职称仍待核；另外三条原数学名额的主题依据尚待补齐，校级状态仍为工作名单。",
       "rosterLinks": [
+        [
+          "天文与天体物理系 · 校方具名人员名录",
+          "https://science.psu.edu/people?person_type=47&department=11&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All"
+        ],
+        [
+          "计算机科学与工程 · 校方具名教员名录",
+          "https://www.eecs.psu.edu/departments/cse-faculty-list.aspx"
+        ],
         [
           "University Park 数学系",
           "https://science.psu.edu/math"
+        ],
+        [
+          "工程科学与力学 · 校方具名教员名录",
+          "https://www.esm.psu.edu/department/faculty-list.aspx"
         ],
         [
           "数学系 Faculty Directory",
@@ -3374,8 +3386,24 @@
           "https://science.psu.edu/physics/research/gravitational-physics-and-cosmology"
         ],
         [
+          "机械工程 · 校方具名教员名录",
+          "https://www.me.psu.edu/department/faculty-list.aspx"
+        ],
+        [
+          "物理系 · 校方具名人员名录",
+          "https://science.psu.edu/people?person_type=47&department=16&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All"
+        ],
+        [
           "数学系 · Geometry and Topology 研究索引及具名档",
           "https://science.psu.edu/math/research/research-areas"
+        ],
+        [
+          "数学系研究生导师 · 校方具名人员名录",
+          "https://science.psu.edu/people/graduate-faculty?department=15"
+        ],
+        [
+          "统计系 · 校方具名人员名录",
+          "https://science.psu.edu/people?person_type=47&department=17&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -57273,6 +57301,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "baxi-chong",
+      "name": "Baxi Chong",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mechanical Engineering",
+          "title": "Assistant Professor of Mechanical Engineering",
+          "url": "https://www.me.psu.edu/department/directory-detail-g.aspx?q=bqc5667",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.psu.edu/libr/team/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of shape spaces, mechanical connections, curvature and geometric phase in locomotion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11181092/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "binghai-yan",
       "name": "Binghai Yan",
       "aliases": [],
@@ -57306,6 +57373,84 @@
         {
           "text": "Differential geometry of Bloch states and Berry curvature, quantum metric and geometric transport in quantum materials",
           "url": "https://doi.org/10.1103/PhysRevLett.132.026301"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "boris-kalinin",
+      "name": "Boris Kalinin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://science.psu.edu/math/people/bvk102",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://borisk102.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://borisk102.github.io/CV.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of invariant conformal and Riemannian structures in smooth dynamics and Anosov rigidity",
+          "url": "https://arxiv.org/abs/0709.3790"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "david-radice",
+      "name": "David Radice",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Physics",
+          "title": "Associate Professor of Physics and Astronomy and Astrophysics",
+          "url": "https://science.psu.edu/physics/people/dur566",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.science.psu.edu/dur566/",
+      "homepageStatus": null,
+      "cvUrl": "https://personal.science.psu.edu/dur566/downloads/cv.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian spacetime metrics and coordinate mappings in numerical relativity",
+          "url": "https://arxiv.org/abs/2611.12857"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -57384,6 +57529,45 @@
         {
           "text": "Differential geometry of spacetime and quantum geometry of curvature, areas and volumes in loop gravity",
           "url": "https://ebianchi.org/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "federico-rodriguez-hertz",
+      "name": "Federico Rodriguez Hertz",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Anatole Katok Chair Professor",
+          "url": "https://science.psu.edu/math/people/fjr11",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pure.psu.edu/en/persons/federico-juan-rodriguez-hertz/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and smooth dynamics of negatively curved surfaces, horocyclic foliations and rigidity",
+          "url": "https://arxiv.org/abs/2304.13384"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -57469,6 +57653,84 @@
         {
           "text": "Algebraic geometry of the Grassmannian and its positive cells in scattering amplitudes",
           "url": "https://arxiv.org/abs/1212.5605"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jairo-bochi",
+      "name": "Jairo Bochi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://science.psu.edu/math/people/jzd5895",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.science.psu.edu/jzd5895/",
+      "homepageStatus": null,
+      "cvUrl": "https://personal.science.psu.edu/jzd5895/docs/cv_eng.pdf",
+      "cvType": "本人主页 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of the manifold of ellipses and invariant metric structures in smooth dynamics",
+          "url": "https://www.mat.uc.cl/~jairo.bochi/docs/footprint.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jason-morton",
+      "name": "Jason Morton",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor of Mathematics",
+          "url": "https://www.cafe.psu.edu/people/faculty.aspx",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of conditional independence models, Gröbner bases, and tropical geometry",
+          "url": "https://arxiv.org/abs/0808.1149"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -57860,6 +58122,85 @@
       "recordStatus": "directory"
     },
     {
+      "id": "mihran-papikian",
+      "name": "Mihran Papikian",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://science.psu.edu/math/people/mup17",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/mpapikian",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.google.com/view/mpapikian/research",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic and algebraic geometry of Drinfeld modular curves and varieties, elliptic curves and Jacobians",
+          "url": "https://link.springer.com/book/10.1007/978-3-031-19707-9"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "murat-gunaydin",
+      "name": "Murat Günaydin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Physics",
+          "title": "Professor of Physics",
+          "url": "https://science.psu.edu/physics/people/gxt",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of special Kähler manifolds and differential geometry of symmetric scalar manifolds in supergravity",
+          "url": "https://arxiv.org/abs/hep-th/0606209"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "peter-hintz",
       "name": "Peter Hintz",
       "aliases": [],
@@ -57978,6 +58319,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "radu-roiban",
+      "name": "Radu Roiban",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Physics",
+          "title": "Professor of Physics",
+          "url": "https://science.psu.edu/physics/people/rsr10",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and algebraic geometry of twistor space and algebraic curves in scattering amplitudes",
+          "url": "https://arxiv.org/abs/hep-th/0403190"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "sergei-tabachnikov",
       "name": "Sergei Tabachnikov",
       "aliases": [],
@@ -58011,6 +58392,45 @@
         {
           "text": "Differential geometry of projective, symplectic and contact structures, geometric billiards and discrete geometry",
           "url": "https://science.psu.edu/math/people/sot2"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "shabnam-akhtari",
+      "name": "Shabnam Akhtari",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://science.psu.edu/math/people/sma6998",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.psu.edu/akhtari/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://sites.psu.edu/akhtari/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Arithmetic and algebraic geometry of integral points on families of elliptic curves, Diophantine equations, and geometry of numbers",
+          "url": "https://archive.numdam.org/articles/10.5802/jtnb.905/"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -58094,6 +58514,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yuri-zarhin",
+      "name": "Yuri Zarhin",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "penn-state",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://pure.psu.edu/en/persons/yuriy-g-zarkhin/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://pure.psu.edu/en/persons/yuriy-g-zarkhin/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of abelian varieties, hyperelliptic Jacobians and endomorphisms",
+          "url": "https://pure.psu.edu/en/projects/arithmetic-and-geometry-abelian-varieties/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {

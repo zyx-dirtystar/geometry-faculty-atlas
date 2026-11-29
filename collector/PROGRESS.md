@@ -1,8 +1,8 @@
 # 几何学者库进度
 
 更新日期 2026-11-29。QS 2026 数学 200 所，软科 GRAS 2026 数学 100 所，两榜合并去重 222 所。已登记来源 222 所，至少有一个已解析来源 222 所。
-目录去重后共 22074 条学者与学校记录，来源外的任职或研究交叉需要继续复核。
-网页收录 1596 位，覆盖 220 所。有个人主页 971 位、公开 CV 492 位、发表列表 721 位、代表作 565 位、机构或作者计数 250 位、OpenAlex 指标 425 位、Google Scholar 指标 32 位。
+目录去重后共 22083 条学者与学校记录，来源外的任职或研究交叉需要继续复核。
+网页收录 1607 位，覆盖 220 所。有个人主页 977 位、公开 CV 495 位、发表列表 725 位、代表作 565 位、机构或作者计数 250 位、OpenAlex 指标 425 位、Google Scholar 指标 32 位。
 有 6727 个个人页面的可读访问记录。校级全名单对账完成 36 所。
 
 ## 公开 CV 链接复核
@@ -86,7 +86,7 @@
 | 国际高级研究学院（的里雅斯特） | — | 51-75 | 工作名单 | [Mathematics Area · Geometry and Mathematical Physics](https://www.math.sissa.it/content/geometry-and-mathematical-physics/index.html) | 4 | 1 / 1 / 0 | 10 |
 | 瑞典皇家理工学院 | =62 | 51-75 | 工作名单 | [Algebra, Combinatorics, Geometry & Topology Staff](https://www.kth.se/directory/s/sf/sfh?l=en) · [Algebraic Geometry and Commutative Algebra](https://www.kth.se/math/act/alggeo) · [Department of Mathematics Members](https://www.kth.se/math/people/members-1.863703) | 5 | 3 / 3 / 1 | 63 |
 | 新加坡国立大学 | =8 | 51-75 | 工作名单 | [数学系 Regular Faculty](https://www.math.nus.edu.sg/people/regular-faculty/) · [Regular Faculty · School alternative](https://www.math.nus.edu.sg/people/regular-faculty/?keyword=matwf) | 8 | 1 / 2 / 0 | 8 |
-| 宾夕法尼亚州立大学大学公园分校 | =86 | 51-75 | 工作名单 | [University Park 数学系](https://science.psu.edu/math) · [数学系 Faculty Directory](https://science.psu.edu/people?person_type=47&department=15&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All) · [物理系与 IGC · 理论和引力具名研究人员](https://science.psu.edu/physics/research/gravitational-physics-and-cosmology) · [数学系 · Geometry and Topology 研究索引及具名档](https://science.psu.edu/math/research/research-areas) | 22 | 12 / 6 / 1 | 16 |
+| 宾夕法尼亚州立大学大学公园分校 | =86 | 51-75 | 工作名单 | [天文与天体物理系 · 校方具名人员名录](https://science.psu.edu/people?person_type=47&department=11&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All) · [计算机科学与工程 · 校方具名教员名录](https://www.eecs.psu.edu/departments/cse-faculty-list.aspx) · [University Park 数学系](https://science.psu.edu/math) · [工程科学与力学 · 校方具名教员名录](https://www.esm.psu.edu/department/faculty-list.aspx) · [数学系 Faculty Directory](https://science.psu.edu/people?person_type=47&department=15&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All) · [物理系与 IGC · 理论和引力具名研究人员](https://science.psu.edu/physics/research/gravitational-physics-and-cosmology) · [机械工程 · 校方具名教员名录](https://www.me.psu.edu/department/faculty-list.aspx) · [物理系 · 校方具名人员名录](https://science.psu.edu/people?person_type=47&department=16&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All) · [数学系 · Geometry and Topology 研究索引及具名档](https://science.psu.edu/math/research/research-areas) · [数学系研究生导师 · 校方具名人员名录](https://science.psu.edu/people/graduate-faculty?department=15) · [统计系 · 校方具名人员名录](https://science.psu.edu/people?person_type=47&department=17&unit=All&items_per_page=200&taxonomy_entity_index_tid_depth_1=All&field_offices_and_centers=All) | 33 | 18 / 9 / 1 | 4 |
 | 比萨高等师范学校 | =141 | 51-75 | 工作名单 | [Algebraic geometry and number theory](https://www.sns.it/en/algebraic-geometry-number-theory) · [Mathematics and Computer Science](https://www.sns.it/en/gruppo-di-ricerca/mathematics-and-computer-science) · [Mathematics](https://www.sns.it/en/mathematics) · [Scienze · Matematica](https://www.sns.it/it/la-normale-scuola-calendario/matematica) | 1 | 1 / 1 / 0 | 5 |
 | 特拉维夫大学 | — | 51-75 | 工作名单 | [Pure Mathematics Research](https://en-exact-sciences.tau.ac.il/math/pure-mathematics-research) · [Pure Mathematics Faculty](https://en-exact-sciences.tau.ac.il/math/pure-mathematics-faculty) · [Research fields in Pure Mathematics](https://en-exact-sciences.tau.ac.il/math/pure-mathematics-research-fields) | 3 | 3 / 0 / 0 | 24 |
 | 德克萨斯农工大学 | 69 | 51-75 | 工作名单 | [College Station 数学系 Faculty Directory](https://artsci.tamu.edu/mathematics/contact/faculty.html) · [Mathematics Directory · 公开名册数据](https://artsci.tamu.edu/mathematics/contact/profiles/dept-profile-data.json) · [数学系 Geometry and Topology](https://artsci.tamu.edu/mathematics/research/geometry-and-topology/index.html) · [数学系 Faculty and Staff Profiles](https://artsci.tamu.edu/mathematics/contact/profiles/index.html) | 6 | 1 / 3 / 0 | 41 |
@@ -291,7 +291,7 @@
 - 中南大学。已提取校级教师门户公开的五页数学与统计学院名录。名录中的职位按门户原标签保存，未公开方向的教师留待核。
 - 佐治亚理工学院。已交叉比对 School of Mathematics Faculty 目录和 Faculty Research Interests。仅方向或仅任职可确认的人员仍在复核队列。
 - 瑞典皇家理工学院。已解析 Department of Mathematics Members 与代数几何／交换代数组。研究组的合并标签待按个人细分，历史或访问身份保留。
-- 宾夕法尼亚州立大学大学公园分校。 2026-11-29 在核对教员跨校转任时从物理具名表补入 Binghai Yan，2025 起现任正教授，数学及其他跨院名册仍待核全。 数学系本批比对当期 132 人目录、几何与拓扑研究索引、代数和数论组及动力几何中心。补入 12 位数学教授或助理教授及 3 位物理教授，核实引力学者 Abhay Ashtekar 荣休和 Snir Ben Ovadia 已转校。动力学、数学物理和工程中的范围边界仍需逐人筛查，物理全系及其他潜在课题组的对账尚在进行。
+- 宾夕法尼亚州立大学大学公园分校。 2026-11-29 在核对教员跨校转任时从物理具名表补入 Binghai Yan，2025 起现任正教授，数学及其他跨院名册仍待核全。 数学系本批比对当期 132 人目录、几何与拓扑研究索引、代数和数论组及动力几何中心。补入 12 位数学教授或助理教授及 3 位物理教授，核实引力学者 Abhay Ashtekar 荣休和 Snir Ben Ovadia 已转校。动力学、数学物理和工程中的范围边界仍需逐人筛查，物理全系及其他潜在课题组的对账尚在进行。 补查物理 80 人、天文 59 人、统计 60 人、数学研究生导师 74 人和三份工程教员名册，复核争议方向及本校不同校区。补入算术几何、辛和复几何、相对论与几何力学。Dong Chen 的院系在职名单与本人未注明日期的职称仍待核；另外三条原数学名额的主题依据尚待补齐，校级状态仍为工作名单。
 - 比萨高等师范学校。已核录数学与计算机科学研究组中代数几何与数论小组人员，交叉核实教授与方向。几何分析研究组和比萨跨单位人员范围待对账。
 - 特拉维夫大学。已比对纯数学教师和研究方向表，以及校级个人简介。荣休、合聘和旧版页面的时间差仍待核。
 - 曼彻斯特大学。数学系官方按职务分列 143 条当前学术岗位、16 条荣休、8 条访问。读取 Analysis and Geometry、Algebra、Logic、Number Theory、Dynamical Systems 官方主题及校级研究门户。每位主聘与专题组实际研究范围仍需核。 五个具名组名册分别为 Analysis and Geometry 5, Algebra 30, Logic 13, Number Theory 12, Dynamical Systems 12。
