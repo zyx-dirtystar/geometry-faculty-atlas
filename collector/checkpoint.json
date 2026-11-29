@@ -14492,6 +14492,46 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "polimi-dabc-geometry-b148",
+      "school": "polimi",
+      "url": "https://www.dabc.polimi.it/en/staff",
+      "label": "DABC · Applied surface geometry and digital reconstruction",
+      "status": "reference",
+      "count": 4,
+      "checked_at": "2026-11-29",
+      "note": "校方具名资料与现任 MUR 核对；根据曲面、测地距离或几何方法的具名成果判断。"
+    },
+    {
+      "id": "polimi-deib-comp-b148",
+      "school": "polimi",
+      "url": "https://www.deib.polimi.it/eng/computer-science-and-engineering/staff-list",
+      "label": "DEIB · Computer Science and Engineering current faculty cross-check",
+      "status": "reference",
+      "count": 86,
+      "checked_at": "2026-11-29",
+      "note": "完整读取研究领域人员页，正式研究教员与全 DEIB 299 个 MUR 岗位交叉；此转录保留可直接姓名匹配的交集。"
+    },
+    {
+      "id": "polimi-deib-control-b148",
+      "school": "polimi",
+      "url": "https://www.deib.polimi.it/eng/systems-and-control/staff-list",
+      "label": "DEIB · Systems and Control current faculty cross-check",
+      "status": "reference",
+      "count": 38,
+      "checked_at": "2026-11-29",
+      "note": "完整读取研究领域人员页，正式研究教员与全 DEIB 299 个 MUR 岗位交叉；此转录保留可直接姓名匹配的交集。"
+    },
+    {
+      "id": "polimi-design-visco-b148",
+      "school": "polimi",
+      "url": "https://dipartimentodesign.polimi.it/en/research-groups/visco",
+      "label": "Department of Design · VisCo (7 named people)",
+      "status": "reference",
+      "count": 7,
+      "checked_at": "2026-11-29",
+      "note": "校方具名资料与现任 MUR 核对；根据曲面、测地距离或几何方法的具名成果判断。"
+    },
+    {
       "id": "polimi-faculty",
       "school": "polimi",
       "url": "https://www.mate.polimi.it/pagina-personale?id_qualifica=1&lg=en",
@@ -14582,6 +14622,96 @@
       "note": "完整具名专题组人员，与三档当前任职名册和 MUR 分别比对。"
     },
     {
+      "id": "polimi-mur-dabc-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Architecture, Built Environment and Construction Engineering (193 current teaching and research positions)",
+      "status": "reference",
+      "count": 193,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-daisa-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Aerospace Science and Technology (66 current teaching and research positions)",
+      "status": "reference",
+      "count": 66,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-dastu-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Architecture and Urban Studies (195 current teaching and research positions)",
+      "status": "reference",
+      "count": 195,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-dcmc-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Chemistry, Materials and Chemical Engineering (147 current teaching and research positions)",
+      "status": "reference",
+      "count": 147,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-deib-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Electronics, Information and Bioengineering (299 current teaching and research positions)",
+      "status": "reference",
+      "count": 299,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-design-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Design (131 current teaching and research positions)",
+      "status": "reference",
+      "count": 131,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-dica-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Civil and Environmental Engineering (116 current teaching and research positions)",
+      "status": "reference",
+      "count": 116,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-energy-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Energy (145 current teaching and research positions)",
+      "status": "reference",
+      "count": 145,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
+      "id": "polimi-mur-management-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Management, Economics and Industrial Engineering (158 current teaching and research positions)",
+      "status": "reference",
+      "count": 158,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
+    },
+    {
       "id": "polimi-mur-math-b146",
       "school": "polimi",
       "url": "https://cercauniversita.mur.gov.it/",
@@ -14590,6 +14720,16 @@
       "count": 121,
       "checked_at": "2026-11-29",
       "note": "Cerca Università → Docenti → Politecnico di Milano → situazione attuale；全校 1807，数学 121。匹配 3 份学校现任正式教员表。"
+    },
+    {
+      "id": "polimi-mur-mecc-b148",
+      "school": "polimi",
+      "url": "https://cercauniversita.mur.gov.it/",
+      "label": "MUR · Department of Mechanical Engineering (154 current teaching and research positions)",
+      "status": "reference",
+      "count": 154,
+      "checked_at": "2026-11-29",
+      "note": "教育部 Cerca Università → Docenti → Politecnico di Milano → situazione attuale 中完整分部门核录；与校方人员、研究组或具名发表对照核选。"
     },
     {
       "id": "polimi-mur-physics-b147",

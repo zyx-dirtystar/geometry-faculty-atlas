@@ -4986,8 +4986,8 @@
     },
     {
       "id": "polimi",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/13 个登记来源，0 条任职或方向待核。 已收录 29 位学者，个人主页 20、CV 14、指标 0。 数学 121 人的 MUR 名册与院系 37 位正教授、64 位副教授、20 位助理教授/研究员三表完整核对，几何代数 18、数学分析 41、两数学物理组 8/9、数值、统计、随机、量化金融及荣休分栏作方向交叉。核对物理 MUR 82，补液晶膜曲率。记录 Borrelli、Riccobelli 和 Torelli 的新任职及旧名册遗留。建筑、设计、结构、计算机和工程应用方向待对账。",
+      "coverage": "verified",
+      "coverageNote": "已解析 2/27 个登记来源，0 条任职或方向待核。 已收录 35 位学者，个人主页 25、CV 19、指标 0。 校级 MUR 当前全 1807 记录。数学 121 及三职级全表、几何组 18、数学分析 41、数学物理 8/9 与其他研究组分开核对。物理 82、DABC 193、DAStU 195、设计 131、DEIB 299、土木环境 116、机械 154、航空航天 66、能源 145、管理 158、材料化工 147 已逐系扫查。对照校区表、校方 DABC/DAStU、VisCo、DEIB 计算及控制和机器人组、土木工程、机械与外部访客，具名成果复核建筑曲面、测地距离及参数化。赴外校现任、客座和短期合同按实际岗位作记录。",
       "rosterLinks": [
         [
           "Department of Mathematics · Research groups",
@@ -4996,6 +4996,22 @@
         [
           "Geometry, Algebra and their applications",
           "https://www.geometry-algebra.polimi.it/en/"
+        ],
+        [
+          "DABC · Applied surface geometry and digital reconstruction",
+          "https://www.dabc.polimi.it/en/staff"
+        ],
+        [
+          "DEIB · Computer Science and Engineering current faculty cross-check",
+          "https://www.deib.polimi.it/eng/computer-science-and-engineering/staff-list"
+        ],
+        [
+          "DEIB · Systems and Control current faculty cross-check",
+          "https://www.deib.polimi.it/eng/systems-and-control/staff-list"
+        ],
+        [
+          "Department of Design · VisCo (7 named people)",
+          "https://dipartimentodesign.polimi.it/en/research-groups/visco"
         ],
         [
           "Dipartimento di Matematica · Professori ordinari",
@@ -5034,7 +5050,47 @@
           "https://www.mate.polimi.it/gruppi-di-ricerca/?id=16&lg=en"
         ],
         [
+          "MUR · Department of Architecture, Built Environment and Construction Engineering (193 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Aerospace Science and Technology (66 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Architecture and Urban Studies (195 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Chemistry, Materials and Chemical Engineering (147 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Electronics, Information and Bioengineering (299 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Design (131 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Civil and Environmental Engineering (116 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Energy (145 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Management, Economics and Industrial Engineering (158 current teaching and research positions)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
           "MUR · Current Mathematics Faculty (121 names)",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Department of Mechanical Engineering (154 current teaching and research positions)",
           "https://cercauniversita.mur.gov.it/"
         ],
         [
@@ -68481,6 +68537,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "bianca-maria-colosimo",
+      "name": "Bianca Maria Colosimo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Mechanical Engineering",
+          "title": "Full Professor",
+          "url": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/RicercaPerDocentiPublic.do?aa=2026&evn_prodotti=EVENTO&lang=EN&k_doc=45866",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.ic.polimi.it/publications/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Geodesic Gaussian Processes for the Parametric Reconstruction of a Free-Form Surface",
+          "url": "https://doi.org/10.1080/00401706.2013.879075"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geodesic distances on free-form surfaces and intrinsic surface reconstruction",
+          "url": "https://doi.org/10.1080/00401706.2013.879075"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "dario-monticelli",
       "name": "Dario Monticelli",
       "aliases": [],
@@ -68691,6 +68791,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "fabrizio-banfi",
+      "name": "Fabrizio Banfi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Architecture, Built Environment and Construction Engineering",
+          "title": "Associate Professor",
+          "url": "https://www.dabc.polimi.it/en/staff/fabrizio.banfi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dabc.polimi.it/en/staff/fabrizio.banfi",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Creation of Parametric BIM Objects from Point Clouds Using Nurbs",
+          "url": "https://doi.org/10.1111/phor.12122"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric reconstruction and parametric modelling of curved architectural surfaces",
+          "url": "https://doi.org/10.1111/phor.12122"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "gabriele-grillo",
       "name": "Gabriele Grillo",
       "aliases": [],
@@ -68729,6 +68873,94 @@
         {
           "text": "Differential geometry, geometric analysis on Cartan–Hadamard manifolds, nonlinear diffusion and curvature-dependent estimates",
           "url": "https://doi.org/10.3934/dcds.2022104"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "gabriele-milani",
+      "name": "Gabriele Milani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Architecture, Built Environment and Construction Engineering",
+          "title": "Full Professor",
+          "url": "https://www.dabc.polimi.it/en/staff/gabriele.milani",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dabc.polimi.it/en/staff/gabriele.milani",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "NURBS solid modeling for the three-dimensional limit analysis of curved rigid block structures",
+          "url": "https://re.public.polimi.it/handle/11311/1226384"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, computational geometry of curved structures, NURBS parametrizations and shell geometry",
+          "url": "https://re.public.polimi.it/handle/11311/1226384"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "giorgio-buratti",
+      "name": "Giorgio Buratti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Design",
+          "title": "Fixed-term University Researcher (RTD-A)",
+          "url": "https://dipartimentodesign.polimi.it/en/staff/giorgio.buratti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://dipartimentodesign.polimi.it/en/staff/giorgio.buratti",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp17492",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Superfici complesse e trasformazioni parametriche: Algorithmic Aided Design",
+          "url": "https://re.public.polimi.it/handle/11311/762130"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, parametric geometry and transformations of complex curves and surfaces",
+          "url": "https://re.public.polimi.it/handle/11311/762130"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -68795,9 +69027,9 @@
       "tags": [],
       "homepage": "https://sites.google.com/view/giuliameglioli/home",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=31972921&jaf_currentWFID=main",
+      "cvType": "校方公开 PDF CV（2026-07-21）",
+      "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
       "opportunities": [],
@@ -68853,6 +69085,50 @@
         {
           "text": "Differential geometry, geometric inequalities, shape optimization and curvature of convex sets",
           "url": "https://cvgmt.sns.it/person/213/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luigi-barazzetti",
+      "name": "Luigi Barazzetti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Architecture, Built Environment and Construction Engineering",
+          "title": "Associate Professor",
+          "url": "https://www.dabc.polimi.it/en/staff/luigi.barazzetti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dabc.polimi.it/en/staff/luigi.barazzetti",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=14910139&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Flattening complex architectural surfaces: Photogrammetric 3D models converted into 2D maps",
+          "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W4-2024-33-2024"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, computational surface geometry, flattening nondevelopable surfaces and distortion control",
+          "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W4-2024-33-2024"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -68986,6 +69262,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "mattia-previtali",
+      "name": "Mattia Previtali",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "polimi",
+          "department": "Department of Architecture, Built Environment and Construction Engineering",
+          "title": "Associate Professor",
+          "url": "https://www.dabc.polimi.it/en/staff/mattia.previtali",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dabc.polimi.it/en/staff/mattia.previtali",
+      "homepageStatus": null,
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=3358033&jaf_currentWFID=main",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Flattening complex architectural surfaces: Photogrammetric 3D models converted into 2D maps",
+          "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W4-2024-33-2024"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, computational surface geometry, flattening nondevelopable surfaces and distortion control",
+          "url": "https://doi.org/10.5194/isprs-archives-XLVIII-2-W4-2024-33-2024"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "michele-correggi",
       "name": "Michele Correggi",
       "aliases": [],
@@ -69005,9 +69325,9 @@
       "tags": [],
       "homepage": "https://sites.google.com/view/michele-correggi",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=16384216&jaf_currentWFID=main",
+      "cvType": "校方公开 PDF CV",
+      "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
       "opportunities": [],
@@ -69127,11 +69447,18 @@
       "tags": [],
       "homepage": "https://www.fisi.polimi.it/en/staff/paolo.biscari",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
+      "cvUrl": "https://onlineservices.polimi.it/manifesti/manifesti/controller/ricerche/Cv.do?evn_downloadcv=evento&id_cv=494301&jaf_currentWFID=main",
+      "cvType": "校方公开 PDF CV",
+      "cvStatus": null,
       "publicationsUrl": "https://re.public.polimi.it/cris/rp/rp06815",
-      "publicationCounts": [],
+      "publicationCounts": [
+        {
+          "value": 55,
+          "url": "https://re.public.polimi.it/cris/rp/rp06815?type=article",
+          "scope": "同一 RE.PUBLIC 具名作者档的 Contributo in rivista 分栏 55 条；按机构条目计，书、书章、会议成果另列。",
+          "checkedAt": "2026-11-29"
+        }
+      ],
       "opportunities": [],
       "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
       "metrics": [],
