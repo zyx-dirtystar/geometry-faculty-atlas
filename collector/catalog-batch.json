@@ -5667,11 +5667,19 @@
     {
       "id": "ntu-singapore",
       "coverage": "sample",
-      "coverageNote": "已解析 1/13 个登记来源，0 条任职或方向待核。 已收录 13 位学者，个人主页 13、CV 4、指标 0。 2026-11-29 核对数学 70 名册记录及 53 科研岗位、物理 64 名册记录、NIE 20 学术人事卡及 8 职员、计算与数据科学学院 121 卡、机械航空教师和关键词目录、机器人研究中心、CEQM、CQT 和 IAS 访问表。现任新增覆盖模曲线、几何表示、曲面曲率、几何力学、量子态度量及酉群几何；纠正 Wang Li-Lian 的复几何误收，确认 Bernhard Schmidt 为有限几何和组合设计。Math Lecturer Leonard Huang 的官方兴趣列多种几何；目前作品集中于算子代数，需确认是否有三方向的独立研究。物理软物质膜曲率与跨院工程独立研究岗位仍待对照。论文计量沿用现成、身份明确的来源，当前研究页中的发表列表仅作方向和入口记录。",
+      "coverageNote": "已解析 1/20 个登记来源，0 条任职或方向待核。 已收录 16 位学者，个人主页 16、CV 6、指标 0。 2026-11-30 沿用先前数学 70 名册记录及 53 科研岗位、物理 64 名册记录、NIE 26 卡、计算与数据科学学院 121 卡、机械航空教师及关键词、机器人研究中心、CEQM、CQT 和 IAS。新增核对材料 56、化工与生物技术 86、土木环境 66、生科 70、电机 130、计算学院交叉委任 5 和机械航空研究人员 99 条。补隐式曲面、高斯曲率和光学纤维丛，核实 Leonard Tristan Huang 的具名算子代数成果以及 K. Jimmy Hsia 于 2026-08-01 全职转赴东部理工大学。继续追查高级讲师兼 PI 的职级边界、几何力学合作论文现任署名、亚洲环境学院与新加坡三维打印中心。",
       "rosterLinks": [
         [
           "Computing and Data Science · faculty",
           "https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds"
+        ],
+        [
+          "Chemistry, Chemical Engineering and Biotechnology · faculty",
+          "https://www.ntu.edu.sg/cceb/cceb-people/faculty-staff"
+        ],
+        [
+          "Civil and Environmental Engineering · faculty",
+          "https://www.ntu.edu.sg/cee/about-us/our-people/faculty"
         ],
         [
           "Emergent Quantum Materials · principal investigators",
@@ -5686,6 +5694,14 @@
           "https://www.cqt.sg/research/basic-science/"
         ],
         [
+          "Computing and Data Science · cross-appointed faculty",
+          "https://www.ntu.edu.sg/computing/our-faculty/cross-appointments"
+        ],
+        [
+          "Electrical and Electronic Engineering · faculty",
+          "https://www.ntu.edu.sg/eee/about-us/our-people"
+        ],
+        [
           "Institute of Advanced Studies · dated visiting faculty",
           "https://www.ntu.edu.sg/ias/our-people/visiting-professors"
         ],
@@ -5698,8 +5714,16 @@
           "https://www.ntu.edu.sg/mae/about-us/our-people/administrative-staff"
         ],
         [
+          "Mechanical and Aerospace Engineering · research staff",
+          "https://www.ntu.edu.sg/mae/about-us/our-people/research-staff"
+        ],
+        [
           "Mathematical Sciences · full, joint, adjunct and visiting faculty",
           "https://www.ntu.edu.sg/spms/about-us/mathematics/people/faculty"
+        ],
+        [
+          "Materials Science and Engineering · faculty and affiliations",
+          "https://www.ntu.edu.sg/mse/about-us/our-people/faculty-staff"
         ],
         [
           "NIE · Mathematics and Mathematics Education people",
@@ -5720,6 +5744,10 @@
         [
           "Robotics Research Centre · groups and faculty PIs",
           "https://www.ntu.edu.sg/rrc/robotics-research-centre-groups"
+        ],
+        [
+          "Biological Sciences · leadership and academic categories",
+          "https://www.ntu.edu.sg/sbs/about-us/our-people"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -54488,6 +54516,58 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alexei-sourin",
+      "name": "Alexei Sourin",
+      "aliases": [
+        "Sourin Alexei",
+        "Alexey Sorin",
+        "Sourin, Alexei"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "College of Computing and Data Science",
+          "title": "Associate Professor",
+          "url": "https://personal.ntu.edu.sg/assourin/MyCV.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://personal.ntu.edu.sg/assourin/research.htm",
+      "homepageStatus": null,
+      "cvUrl": "https://personal.ntu.edu.sg/assourin/MyCV.html",
+      "cvType": "本人公开 HTML CV，2026 年 5 月",
+      "cvStatus": null,
+      "publicationsUrl": "https://www3.ntu.edu.sg/home/ASSourin/Pub.pdf",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Function representation in geometric modeling: concepts, implementation and applications",
+          "url": "https://doi.org/10.1007/BF02464333"
+        },
+        {
+          "title": "Detail-Preserving 3D Shape Modeling from Raw Volumetric Dataset via Hessian-Constrained Local Implicit Surfaces Optimization",
+          "url": "https://doi.org/10.1109/CW.2016.12"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry in function-based geometric modeling, implicit surfaces, and Hessian-constrained surface reconstruction",
+          "url": "https://researchconnect.suny.edu/en/publications/detail-preserving-3d-shape-modeling-from-raw-volumetric-dataset-v/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "bo-yang",
       "name": "Bo Yang",
       "aliases": [
@@ -54989,6 +55069,100 @@
         }
       ],
       "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yifan-wang",
+      "name": "Yifan Wang",
+      "aliases": [
+        "Wang Yifan",
+        "Wang, Yifan"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "School of Mechanical and Aerospace Engineering",
+          "title": "Associate Professor",
+          "url": "https://dr.ntu.edu.sg/entities/person/Wang-Yifan",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.yifanwangntu.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.yifanwangntu.com/publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Conforming nanoparticle sheets to surfaces with Gaussian curvature",
+          "url": "https://authors.library.caltech.edu/records/c82pa-7mg54"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of elastic sheets on surfaces with Gaussian curvature, compatibility of planar and curved metrics, and programmable shape morphing",
+          "url": "https://authors.library.caltech.edu/records/c82pa-7mg54"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yijie-shen",
+      "name": "Yijie Shen",
+      "aliases": [
+        "Shen Yijie",
+        "Shen, Yijie"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "ntu-singapore",
+          "department": "Division of Physics and Applied Physics · School of Electrical and Electronic Engineering",
+          "title": "Nanyang Assistant Professor",
+          "url": "https://www.ntu.edu.sg/eee/about-us/our-people",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://shen-lab.mystrikingly.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://shen-lab.mystrikingly.com/#about",
+      "cvType": "本人实验室主页公开教育及任职历程",
+      "cvStatus": null,
+      "publicationsUrl": "https://shen-lab.mystrikingly.com/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已查本校教师档、本人主页或公开履历及具名发表列表；当前入口未核到可直接采用的作者级论文计数或累计引用。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Scalar optical hopfions",
+          "url": "https://link.springer.com/article/10.1186/s43593-022-00030-2"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of optical state spaces, the Hopf fibration and its geometric adaptation to scalar light, and generalized Poincaré sphere representations",
+          "url": "https://link.springer.com/article/10.1186/s43593-022-00030-2"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
