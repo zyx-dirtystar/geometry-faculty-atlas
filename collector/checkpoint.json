@@ -15762,6 +15762,36 @@
       "note": "已保存网页，目录为动态列表或结构尚未对账。"
     },
     {
+      "id": "sns-pisa-board-math-b121",
+      "school": "sns-pisa",
+      "url": "https://www.sns.it/en/mathematics",
+      "label": "Mathematics · 校内博士委员会",
+      "status": "reference",
+      "count": 10,
+      "checked_at": "2026-11-29",
+      "note": "用于检查研究范围、校内职务和外部委员会成员。"
+    },
+    {
+      "id": "sns-pisa-board-phy-b121",
+      "school": "sns-pisa",
+      "url": "https://www.sns.it/en/physics",
+      "label": "Physics · 校内博士委员会",
+      "status": "reference",
+      "count": 9,
+      "checked_at": "2026-11-29",
+      "note": "用于检查研究范围、校内职务和外部委员会成员。"
+    },
+    {
+      "id": "sns-pisa-crm-b121",
+      "school": "sns-pisa",
+      "url": "https://crmdegiorgi.sns.it/people/",
+      "label": "Ennio De Giorgi · 跨校中心人员",
+      "status": "reference",
+      "count": 56,
+      "checked_at": "2026-11-29",
+      "note": "核对研究人员、理事会及短期项目。中心 2024–2028 Junior Visitor 招聘明确为博士后，跨校理事按各自主聘归属。"
+    },
+    {
       "id": "sns-pisa-mathematics",
       "school": "sns-pisa",
       "url": "https://www.sns.it/it/la-normale-scuola-calendario/matematica",
@@ -15770,6 +15800,56 @@
       "count": 3,
       "checked_at": "2026-11-23",
       "note": ""
+    },
+    {
+      "id": "sns-pisa-rank-750-b121",
+      "school": "sns-pisa",
+      "url": "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A750",
+      "label": "Faculty of Sciences · Associate Professor",
+      "status": "reference",
+      "count": 19,
+      "checked_at": "2026-11-29",
+      "note": "理学院官方人员搜索，锁定该职级，已读完全部分页并交叉相关研究和项目。"
+    },
+    {
+      "id": "sns-pisa-rank-752-b121",
+      "school": "sns-pisa",
+      "url": "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A752",
+      "label": "Faculty of Sciences · Full Professor",
+      "status": "reference",
+      "count": 14,
+      "checked_at": "2026-11-29",
+      "note": "理学院官方人员搜索，锁定该职级，已读完全部分页并交叉相关研究和项目。"
+    },
+    {
+      "id": "sns-pisa-rank-754-b121",
+      "school": "sns-pisa",
+      "url": "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A754",
+      "label": "Faculty of Sciences · Researcher",
+      "status": "reference",
+      "count": 2,
+      "checked_at": "2026-11-29",
+      "note": "理学院官方人员搜索，锁定该职级，已读完全部分页并交叉相关研究和项目。"
+    },
+    {
+      "id": "sns-pisa-rank-757-b121",
+      "school": "sns-pisa",
+      "url": "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A757",
+      "label": "Faculty of Sciences · Fixed-term researcher",
+      "status": "reference",
+      "count": 11,
+      "checked_at": "2026-11-29",
+      "note": "理学院官方人员搜索，锁定该职级，已读完全部分页并交叉相关研究和项目。"
+    },
+    {
+      "id": "sns-pisa-theory-b121",
+      "school": "sns-pisa",
+      "url": "https://www.heptheory.sns.it/people",
+      "label": "SNS Theoretical Physics · Scientific Staff",
+      "status": "reference",
+      "count": 6,
+      "checked_at": "2026-11-29",
+      "note": "当前组页面区分正式教授、荣休、外部关联及博士后。Sagnotti 本人注明 2025-11 退休。"
     },
     {
       "id": "snu-adjunct-31",
@@ -568907,13 +568987,6 @@
       "checked_at": "2026-11-24"
     },
     {
-      "url": "https://www.kth.se/profile/mpernice?l=en",
-      "cache_id": "profile-ddc3f1bad6317420",
-      "status": "source_error",
-      "record": null,
-      "checked_at": "2026-11-24"
-    },
-    {
       "url": "https://www.kth.se/profile/msandb",
       "cache_id": "profile-e59e07911de69f32",
       "status": "source_error",
@@ -595304,39 +595377,6 @@
       "url": "https://www.seresearch.qmul.ac.uk/cgag/people/gmogull/",
       "cache_id": "profile-94a827ec030265bc",
       "status": "parsed",
-      "record": null,
-      "checked_at": "2026-11-24"
-    },
-    {
-      "url": "https://www.sns.it/it/persona/andrea-carlo-giuseppe-mennucci",
-      "cache_id": "profile-16a6523dd5a32f68",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "http://dida.sns.it/dida2/Members/mennucci/",
-        "cv": "https://www.sns.it/it/vita-collegiale",
-        "publications": "",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.sns.it/it/persona/andrea-malchiodi",
-      "cache_id": "profile-2399dd43101efc97",
-      "status": "parsed",
-      "record": {
-        "research": "",
-        "homepage": "https://sites.google.com/a/sns.it/andrea-malchiodi/home",
-        "cv": "https://www.sns.it/it/vita-collegiale",
-        "publications": "",
-        "checked_at": "2026-11-23"
-      },
-      "checked_at": "2026-11-23"
-    },
-    {
-      "url": "https://www.sns.it/it/persona/matteo-bizzarri",
-      "cache_id": "profile-a3b8bf780a64548d",
-      "status": "source_error",
       "record": null,
       "checked_at": "2026-11-24"
     },

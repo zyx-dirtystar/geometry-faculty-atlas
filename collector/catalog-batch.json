@@ -3375,7 +3375,7 @@
     {
       "id": "kth",
       "coverage": "sample",
-      "coverageNote": "已解析 2/3 个登记来源，63 条任职或方向待核。 已收录 5 位学者，个人主页 3、CV 3、指标 1。 已解析 Department of Mathematics Members 与代数几何／交换代数组。研究组的合并标签待按个人细分，历史或访问身份保留。",
+      "coverageNote": "已解析 2/3 个登记来源，62 条任职或方向待核。 已收录 5 位学者，个人主页 3、CV 3、指标 1。 已解析 Department of Mathematics Members 与代数几何／交换代数组。研究组的合并标签待按个人细分，历史或访问身份保留。",
       "rosterLinks": [
         [
           "Algebra, Combinatorics, Geometry & Topology Staff",
@@ -3462,8 +3462,8 @@
     },
     {
       "id": "sns-pisa",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/4 个登记来源，5 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 0。 已核录数学与计算机科学研究组中代数几何与数论小组人员，交叉核实教授与方向。几何分析研究组和比萨跨单位人员范围待对账。",
+      "coverage": "verified",
+      "coverageNote": "已解析 2/12 个登记来源，0 条任职或方向待核。 已收录 10 位学者，个人主页 5、CV 5、指标 0。 理学院官方全分页名册核对正教授 14、副教授 19、固定期研究员 11、常任研究员 2 位。交叉数学和物理博士委员会、几何分析、代数几何与数论、理论物理、Pisa 跨校 Ennio De Giorgi 中心，区分校内聘任、外校关联、博士后与荣休。新公开的几何两正教授流动招聘仅见初审文件，当前名册无新增上任者。",
       "rosterLinks": [
         [
           "Algebraic geometry and number theory",
@@ -3478,8 +3478,40 @@
           "https://www.sns.it/en/mathematics"
         ],
         [
+          "Mathematics · 校内博士委员会",
+          "https://www.sns.it/en/mathematics"
+        ],
+        [
+          "Physics · 校内博士委员会",
+          "https://www.sns.it/en/physics"
+        ],
+        [
+          "Ennio De Giorgi · 跨校中心人员",
+          "https://crmdegiorgi.sns.it/people/"
+        ],
+        [
           "Scienze · Matematica",
           "https://www.sns.it/it/la-normale-scuola-calendario/matematica"
+        ],
+        [
+          "Faculty of Sciences · Associate Professor",
+          "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A750"
+        ],
+        [
+          "Faculty of Sciences · Full Professor",
+          "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A752"
+        ],
+        [
+          "Faculty of Sciences · Researcher",
+          "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A754"
+        ],
+        [
+          "Faculty of Sciences · Fixed-term researcher",
+          "https://www.sns.it/en/es-ricerca-persone?m%5B0%5D=classe%3A8695&m%5B1%5D=ruolo_corso%3A757"
+        ],
+        [
+          "SNS Theoretical Physics · Scientific Staff",
+          "https://www.heptheory.sns.it/people"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -3987,7 +4019,7 @@
     {
       "id": "pisa",
       "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，13 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 0。 已查看数学系 Geometry 页面及研究生研究方向说明，覆盖复／微分、代数与算术等研究组。用校级个人档案确认部分任职，其他人仍待与本校当前人员列表对账。",
+      "coverageNote": "已解析 1/3 个登记来源，13 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 2、指标 0。 已查看数学系 Geometry 页面及研究生研究方向说明，覆盖复／微分、代数与算术等研究组。用校级个人档案确认部分任职，其他人仍待与本校当前人员列表对账。",
       "rosterLinks": [
         [
           "Dipartimento di Matematica · Docenti",
@@ -59565,6 +59597,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "giulio-bresciani",
+      "name": "Giulio Bresciani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "pisa",
+          "department": "Department of Mathematics",
+          "title": "Tenure-Track Assistant Professor",
+          "url": "https://www.dm.unipi.it/en/giulio-bresciani-wins-the-2026-fubini-prize/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/bresciani/home",
+      "homepageStatus": null,
+      "cvUrl": "https://drive.google.com/file/d/136xEJki8dNSVEPHSgNXunO7f-RLK_Dfu/view?usp=sharing",
+      "cvType": "本人主页链接的公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry of fundamental groups, stacks and rational points",
+          "url": "https://sites.google.com/view/bresciani/home"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "fumiaki-suzuki",
       "name": "Fumiaki Suzuki",
       "aliases": [],
@@ -69309,6 +69380,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "andrea-carlo-giuseppe-mennucci",
+      "name": "Andrea Carlo Giuseppe Mennucci",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.sns.it/en/persona/andrea-carlo-giuseppe-mennucci",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "校方个人档与 CvGMT 均链接旧 dida.sns.it 个人目录，访问时域名不可用。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://ricerca.sns.it/simple-search?filtername=author&filtertype=contains&filterquery=Andrea+Carlo+Giuseppe+Mennucci&rpp=20&sort_by=dc.date.issued_dt&order=desc",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Riemannian metrics on spaces of immersed curves, geodesics and shape analysis",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1155/2021/6974292"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "andrea-malchiodi",
+      "name": "Andrea Malchiodi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.sns.it/en/persona/andrea-malchiodi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/a/sns.it/andrea-malchiodi/home",
+      "homepageStatus": null,
+      "cvUrl": "https://www.altamatematica.it/sites/default/files/malchiodi_cv.pdf",
+      "cvType": "意大利高等数学研究所公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/a/sns.it/andrea-malchiodi/home/list-of-publications",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, conformal metrics and curvature, geometric PDEs and geometric variational problems",
+          "url": "https://arxiv.org/abs/1906.08188"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "angelo-vistoli",
       "name": "Angelo Vistoli",
       "aliases": [],
@@ -69347,6 +69496,280 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "enrico-trincherini",
+      "name": "Enrico Trincherini",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Physics",
+          "title": "Associate Professor",
+          "url": "https://www.sns.it/en/persona/enrico-trincherini",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gravitational effective metrics, black-hole causal structures and propagation on Lorentzian spacetimes",
+          "url": "https://arxiv.org/abs/2605.00089"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "guilherme-leite-pimentel",
+      "name": "Guilherme Leite Pimentel",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Physics",
+          "title": "Associate Professor",
+          "url": "https://www.sns.it/en/persona/guilherme-leite-pimentel",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://www.guilhermepimentel.com/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of cosmological integrals, arrangements and positive geometry in curved-spacetime quantum field theory",
+          "url": "https://arxiv.org/abs/2410.14757"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "luigi-ambrosio",
+      "name": "Luigi Ambrosio",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.sns.it/en/persona/luigi-ambrosio",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://cvgmt.sns.it/person/3/",
+      "homepageStatus": null,
+      "cvUrl": "https://normalenews.sns.it/upload/2019/03/Curriculum_vitae_Luigi_Ambrosio.pdf",
+      "cvType": "学校公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis on metric measure spaces, synthetic Ricci curvature and optimal transport",
+          "url": "https://arxiv.org/abs/1109.0222"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "milo-viviani",
+      "name": "Milo Viviani",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Tenure-Track Assistant Professor",
+          "url": "https://www.sns.it/en/persona/milo-viviani",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://miloviviani.wordpress.com/",
+      "homepageStatus": null,
+      "cvUrl": "https://miloviviani.wordpress.com/wp-content/uploads/2026/02/cv_math.pdf",
+      "cvType": "本人公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lie groups, Lie–Poisson structures, symplectic geometric integration, and diffeomorphism groups",
+          "url": "https://arxiv.org/abs/2509.20620"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "renata-scognamillo",
+      "name": "Renata Scognamillo",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Researcher",
+          "url": "https://www.sns.it/it/persona/renata-scognamillo",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry of Hitchin systems, spectral covers and integrable systems for reductive groups",
+          "url": "https://ricerca.sns.it/handle/11384/3939"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "stefano-marmi",
+      "name": "Stefano Marmi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.sns.it/it/persona/stefano-marmi",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "个人档链接 homepage.sns.it/marmi，直接访问 SSL 断开且网页缓存无法打开。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://ricerca.sns.it/simple-search?filtername=author&filtertype=contains&filterquery=Stefano+Marmi&rpp=20&sort_by=dc.date.issued_dt&order=desc",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry of translation surfaces and their moduli, interval exchange maps and Teichmüller dynamics",
+          "url": "https://arxiv.org/abs/1003.1191"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "umberto-zannier",
+      "name": "Umberto Zannier",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sns-pisa",
+          "department": "Faculty of Sciences · Mathematics",
+          "title": "Full Professor",
+          "url": "https://www.sns.it/it/persona/umberto-zannier",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www.sns.it/sites/default/files/umbertozanniercv2023.pdf",
+      "cvType": "学校公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://ricerca.sns.it/simple-search?filtername=author&filtertype=contains&filterquery=Umberto+Zannier&rpp=20&sort_by=dc.date.issued_dt&order=desc",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry, unlikely intersections in algebraic groups, curves and abelian varieties",
+          "url": "https://press.princeton.edu/books/ebook/9781400842711/some-problems-of-unlikely-intersections-in-arithmetic-and-geometry"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
