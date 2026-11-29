@@ -4139,8 +4139,24 @@
     {
       "id": "turin",
       "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，1 条任职或方向待核。 已收录 31 位学者，个人主页 17、CV 9、指标 0。 2026-11-30 接续原代数几何方向和个人记录。获意大利 MUR (ateneo 31) 现任 2341 位，其中数学 77，与本校 UNIFIND 121 条中的正式岗位逐一吻合。本批核对几何正式分类及 Hilbert 概形，沿用 Novelli 和 Radeschi 的既有 ID。旧 AG 人员及几何分析／数学物理拟收仍逐人解决，其他院系未完成。Campusnet 主名册在部分入口超时，已采用可读校级名册和具名人员档。只附可快速见到且标明范围的指标。 追加几何分析、数学物理和算术几何的曲率、纤维丛、极小图、Poisson、Sasaki–Einstein、Shimura 曲线和环面子簇研究。和帕多瓦、米兰比可卡、都灵理工、UPO 的具名岗位交叉校验旧组历史成员。剩余旧组和全校其他相关系继续核查。 旧代数联组逐人回证，Lea Terracini 的计算机系现职与环面簇论文纳入。MUR 历史快照确认 Albano 和 Chen 在 2025 年底仍任副教授；当前两份完整名单均不列，确切离任或新聘未公开，保留待核。补查算术曲线、谱结点几何和调和映射自由边界。继续核查其他相关人员及院系。",
+      "coverageNote": "已解析 1/11 个登记来源，1 条任职或方向待核。 已收录 39 位学者，个人主页 18、CV 10、指标 0。 2026-11-30 接续原代数几何方向和个人记录。获意大利 MUR (ateneo 31) 现任 2341 位，其中数学 77，与本校 UNIFIND 121 条中的正式岗位逐一吻合。本批核对几何正式分类及 Hilbert 概形，沿用 Novelli 和 Radeschi 的既有 ID。旧 AG 人员及几何分析／数学物理拟收仍逐人解决，其他院系未完成。Campusnet 主名册在部分入口超时，已采用可读校级名册和具名人员档。只附可快速见到且标明范围的指标。 追加几何分析、数学物理和算术几何的曲率、纤维丛、极小图、Poisson、Sasaki–Einstein、Shimura 曲线和环面子簇研究。和帕多瓦、米兰比可卡、都灵理工、UPO 的具名岗位交叉校验旧组历史成员。剩余旧组和全校其他相关系继续核查。 旧代数联组逐人回证，Lea Terracini 的计算机系现职与环面簇论文纳入。MUR 历史快照确认 Albano 和 Chen 在 2025 年底仍任副教授；当前两份完整名单均不列，确切离任或新聘未公开，保留待核。补查算术曲线、谱结点几何和调和映射自由边界。继续核查其他相关人员及院系。 补核数学物理、曲率和几何测度，登记物理 96／219、计算机 83／207、化学 102／221 两份名册全量比对。四名物理理论作者的瞬子模空间或 K3 丛具名证据已核。院系其余相关领域和校外联合人事仍需筛查。",
       "rosterLinks": [
+        [
+          "MUR · Chimica",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "UNIFIND · Chimica",
+          "https://unifind.unito.it/resource/orgunit/105091?language=it_IT"
+        ],
+        [
+          "MUR · Informatica",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "UNIFIND · Informatica",
+          "https://unifind.unito.it/resource/orgunit/105101?language=it_IT"
+        ],
         [
           "Dipartimento di Matematica Giuseppe Peano · Docenti",
           "https://www.dipmatematica.unito.it/do/docenti.pl/Search?format=8&max=5000&rs=1%3Btitle%3DRicevimento+studenti"
@@ -4148,6 +4164,14 @@
         [
           "MUR · Università degli Studi di Torino · Matematica",
           "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Fisica",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "UNIFIND · Fisica",
+          "https://unifind.unito.it/resource/orgunit/105099?language=it_IT"
         ],
         [
           "Algebra e Geometria Algebrica",
@@ -94039,6 +94063,58 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alessandro-iacopetti",
+      "name": "Alessandro Iacopetti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/167949?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp13332",
+      "publicationCounts": [
+        {
+          "value": 20,
+          "url": "https://unifind.unito.it/resource/person/167949?language=it_IT",
+          "scope": "UniTO UNIFIND · 学者档 Pubblicazioni 所统计的全部成果记录",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "A Sharp Gradient Estimate and W^{2,q} Regularity for the Prescribed Mean Curvature Equation in the Lorentz–Minkowski Space",
+          "year": 2023,
+          "url": "https://unifind.unito.it/resource/item/667009"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of prescribed mean-curvature hypersurfaces, spacelike graphs in Lorentz–Minkowski space and geometric variational analysis",
+          "url": "https://unifind.unito.it/resource/item/667009"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-ferraguti",
       "name": "Andrea Ferraguti",
       "aliases": [],
@@ -94243,6 +94319,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "antonio-pittelli",
+      "name": "Antonio Pittelli",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Ricercatori a tempo determinato L.79/2022",
+          "url": "https://unifind.unito.it/resource/person/401469?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.strings.to.infn.it/personal/pittelli/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Twisted index on hyperbolic four-manifolds",
+          "year": 2024,
+          "url": "https://link.springer.com/article/10.1007/s11005-024-01788-x"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of supersymmetric gauge theories, equivariant index theory on hyperbolic manifolds and orbifolds",
+          "url": "https://www.strings.to.infn.it/personal/pittelli/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "carla-novelli",
       "name": "Carla Novelli",
       "aliases": [],
@@ -94289,6 +94410,50 @@
         {
           "text": "Algebraic geometry of Fano manifolds, extremal rays, rational curves and projective varieties",
           "url": "https://unifind.unito.it/resource/item/781478"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "carlo-angelantonj",
+      "name": "Carlo Angelantonj",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Fisica",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/19311?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Threshold corrections in heterotic flux compactifications",
+          "url": "https://arxiv.org/abs/1611.09442"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of non-Kähler torus bundles over K3 surfaces, elliptic genera, complex gauge bundles and string compactifications",
+          "url": "https://arxiv.org/abs/1611.09442"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -94443,6 +94608,50 @@
         {
           "text": "Differential geometry of Sasaki–Einstein manifolds and complex geometry of Ricci-flat Kähler cones, toric constructions and volume minimisation",
           "url": "https://www.mathphysturin.unito.it/people/martelli"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "davide-zucco",
+      "name": "Davide Zucco",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/91432?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://cvgmt.sns.it/person/1266/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Ahlfors regularity of continua that minimize maxitive set functions",
+          "url": "https://arxiv.org/abs/2403.09251"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric measure theory of optimal continua, Ahlfors regularity, geometric variation and shape optimization",
+          "url": "https://arxiv.org/abs/2403.09251"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -94641,6 +94850,51 @@
       "recordStatus": "directory"
     },
     {
+      "id": "giovanni-ortenzi",
+      "name": "Giovanni Ortenzi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Matematica Giuseppe Peano",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/443849?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp220099?type=all",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the Geometry of Extended Self-Similar Solutions of the Airy Shallow Water Equations",
+          "year": 2019,
+          "url": "https://arxiv.org/abs/1907.10920"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of bi-Hamiltonian structures and Poisson quasi-Nijenhuis manifolds, algebraic curves in Sato Grassmannian strata",
+          "url": "https://iris.unito.it/cris/rp/rp220099?type=all"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "guido-magnano",
       "name": "Guido Magnano",
       "aliases": [],
@@ -94730,6 +94984,50 @@
         {
           "text": "Algebraic geometry of elliptic curves and Drinfeld modules over function fields, arithmetic geometry and Iwasawa theory",
           "url": "https://www.sciencedirect.com/science/article/pii/S0723086908000194"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "igor-pesando",
+      "name": "Igor Pesando",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Fisica",
+          "title": "Professore Associato",
+          "url": "https://unifind.unito.it/resource/person/2727?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "N=1/2 gauge theory and its instanton moduli space from open strings in R-R background",
+          "url": "https://arxiv.org/abs/hep-th/0402160"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gauge instantons, deformed ADHM moduli spaces and D-branes on toroidal orbifolds",
+          "url": "https://arxiv.org/abs/hep-th/0402160"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -94976,6 +95274,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "marco-billo",
+      "name": "Marco Billò",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Fisica",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/1855?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://jobs.dsi.infn.it/borseassegni/pdf/getfile.php?filename=22172_cv_commissari_2734.pdf",
+      "cvType": "INFN 具名公开 PDF CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp12787",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "N=1/2 gauge theory and its instanton moduli space from open strings in R-R background",
+          "url": "https://arxiv.org/abs/hep-th/0402160"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of gauge instanton moduli spaces, deformed ADHM constructions and localization, local Calabi–Yau geometry",
+          "url": "https://arxiv.org/abs/hep-th/0402160"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "marco-radeschi",
       "name": "Marco Radeschi",
       "aliases": [],
@@ -95016,6 +95358,50 @@
         {
           "text": "Differential geometry of singular Riemannian foliations, isoparametric submanifolds and comparison geometry",
           "url": "https://sites.google.com/view/marco-radeschi/research"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "marialuisa-frau",
+      "name": "Marialuisa Frau",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "turin",
+          "department": "Dipartimento di Fisica",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unito.it/resource/person/2396?language=it_IT",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://iris.unito.it/cris/rp/rp17774",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "核对现任和作者身份，采用可直接读到、范围明确的当前资料。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "N=1/2 gauge theory and its instanton moduli space from open strings in R-R background",
+          "url": "https://arxiv.org/abs/hep-th/0402160"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of instanton moduli spaces, equivariant localization and gauge geometry on complex orbifolds",
+          "url": "https://arxiv.org/abs/hep-th/0402160"
         }
       ],
       "checkedAt": "2026-11-30",
