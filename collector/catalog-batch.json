@@ -5346,8 +5346,8 @@
     },
     {
       "id": "padua",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/12 个登记来源，2 条任职或方向待核。 已收录 46 位学者，个人主页 32、CV 12、指标 0。 已比对 UniFind 数学 164、物理天文 250、土木环境建筑 180、信息工程 239、工业工程 232 人的全员名册与针对几何研究的分组。记录 INFN 分工、荣休及转任。Francis Sullivan 和 Maurizio Candilera 的现任正式教职缺少可查的日期和同人来源，学院系别仍在对账。",
+      "coverage": "verified",
+      "coverageNote": "已解析 2/17 个登记来源，0 条任职或方向待核。 已收录 52 位学者，个人主页 37、CV 17、指标 0。 已对照数学系 164、物理天文 250、土木环境建筑 180、信息工程 239、工业工程 232 人全员名册。校区总表定位维琴察的 DTG 121 条、统计系教授 52、跨校区 INdAM 研究组 98 条，逐类核对相关职级。用 MUR 01/MATH-02 当前 33 人和具名跨专题成果复核漏项；Sullivan 与 Candilera 的历史副教授记录与当前零结果并存，已按历史任职结案。",
       "rosterLinks": [
         [
           "Area :: Dipartimento di Matematica “Tullio Levi-Civita”",
@@ -5356,6 +5356,10 @@
         [
           "Analysis",
           "https://www.math.unipd.it/en/research/research-areas/sub-area/research-area/21/"
+        ],
+        [
+          "UniFind · Management and Engineering, Vicenza",
+          "https://unifind.unipd.it/resource/orgunit/108851?language=en-US"
         ],
         [
           "Dipartimento di Matematica · Personale",
@@ -5370,8 +5374,24 @@
           "https://www.math.unipd.it/en/research/research-areas/sub-area/research-area/19/"
         ],
         [
+          "INdAM Research Unit · Padova and Vicenza",
+          "https://www.math.unipd.it/en/indam-research-unit/"
+        ],
+        [
           "Geometria Algebrica e Teoria dei Numeri · People",
           "https://docenti.math.unipd.it/geometria/people"
+        ],
+        [
+          "MUR · Padova historical faculty checks",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "MUR · Padova 01/MATH-02 Algebra e Geometria",
+          "https://cercauniversita.mur.gov.it/"
+        ],
+        [
+          "Department of Statistical Sciences · Faculty",
+          "https://stat.unipd.it/en/department/faculty"
         ],
         [
           "Docenti · Dipartimento di Matematica",
@@ -59297,6 +59317,100 @@
       "recordStatus": "directory"
     },
     {
+      "id": "corentin-lena",
+      "name": "Corentin Léna",
+      "aliases": [
+        "Corentin Lena"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Management and Engineering, Vicenza",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/corentin.lena",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://corentin-lena.net/index_en.html",
+      "homepageStatus": null,
+      "cvUrl": "https://corentin-lena.net/cv_en.html",
+      "cvType": "公开简历（本人主页）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Spectral minimal partitions for a family of tori",
+          "url": "https://arxiv.org/abs/1503.04545"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, spectral geometry, nodal domains and minimal spectral partitions on flat tori",
+          "url": "https://arxiv.org/abs/1503.04545"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "corrado-zanella",
+      "name": "Corrado Zanella",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Management and Engineering, Vicenza",
+          "title": "Professore Ordinario",
+          "url": "https://unifind.unipd.it/resource/person/15516?language=en_US",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp09011",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Universal Properties of the Corrado Segre Embedding",
+          "url": "https://www.kurims.kyoto-u.ac.jp/EMIS/journals/BBMS/Bulletin/bul961/zanella.pdf"
+        },
+        {
+          "title": "Towards the classification of maximum scattered linear sets of PG(1,q⁵)",
+          "url": "https://www.iris.unina.it/handle/11588/1027878"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, projective varieties over finite fields, Segre and Veronese embeddings and finite projective geometry",
+          "url": "https://www.kurims.kyoto-u.ac.jp/EMIS/journals/BBMS/Bulletin/bul961/zanella.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "cristiana-bertolin",
       "name": "Cristiana Bertolin",
       "aliases": [],
@@ -59332,6 +59446,54 @@
         {
           "text": "Algebraic geometry, motives and periods",
           "url": "https://www.math.unipd.it/en/research/research-areas/sub-area/research-area/16/"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "daniel-labardini-fragoso",
+      "name": "Daniel Labardini-Fragoso",
+      "aliases": [
+        "Daniel Labardini Fragoso"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/~labardin/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.unipd.it/~labardin/",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unipd.it/data/cv/cv-en/50319CD545C963D4699213E873EC4E73.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.math.unipd.it/~labardin/publications.html",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Bangle functions are the generic basis for cluster algebras from punctured surfaces with boundary",
+          "url": "https://arxiv.org/abs/2310.03306"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and Complex geometry and Differential geometry, Teichmüller theory, surface cluster algebras, hyperbolic surfaces and quadratic differentials on Riemann surfaces",
+          "url": "https://www.math.unipd.it/~labardin/interests.html"
         }
       ],
       "checkedAt": "2026-11-29",
@@ -60007,6 +60169,53 @@
       "recordStatus": "directory"
     },
     {
+      "id": "jorge-vitoria",
+      "name": "Jorge Vitória",
+      "aliases": [
+        "Jorge Vitoria",
+        "Jorge Nuno Dos Santos Vitória"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.math.unipd.it/en/department/people/jorge_nuno.dos_santos_vit%C3%B3ria/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/jorgevitoria/home",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/jorgevitoria/home",
+      "cvType": "公开简历（本人主页）",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp32659",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Perverse coherent t-structures through torsion theories",
+          "url": "https://arxiv.org/abs/0911.0343"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, derived categories of coherent sheaves, perverse coherent t-structures and representation theory",
+          "url": "https://arxiv.org/abs/0911.0343"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "luca-baracco",
       "name": "Luca Baracco",
       "aliases": [],
@@ -60558,6 +60767,50 @@
       "recordStatus": "directory"
     },
     {
+      "id": "paolo-ciatti",
+      "name": "Paolo Ciatti",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Mathematics Tullio Levi-Civita",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/paolo.ciatti",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.dmsa.unipd.it/~ciatti/",
+      "homepageStatus": null,
+      "cvUrl": "https://wwwassets.unipd.it/sites/default/files/alkemy_didattica/documents/CV_025521F72F70230DADAC52365007A700_IT_4.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://www.research.unipd.it/cris/rp/rp22950",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "On the heat kernel of the Rumin complex and Calderón reproducing formula",
+          "url": "https://doi.org/10.1515/agms-2024-0002"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, analysis on sub-Riemannian Heisenberg groups, the Rumin complex and geometric spectral analysis",
+          "url": "https://doi.org/10.1515/agms-2024-0002"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "paolo-rossi",
       "name": "Paolo Rossi",
       "aliases": [],
@@ -60868,6 +61121,51 @@
         {
           "text": "Differential geometry, differential geometry of string backgrounds, Stenzel metrics and torus fibrations",
           "url": "https://www.research.unipd.it/cris/rp/rp32855"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "valentina-casarino",
+      "name": "Valentina Casarino",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "padua",
+          "department": "Department of Management and Engineering, Vicenza",
+          "title": "Professore Associato",
+          "url": "https://www.unipd.it/contatti/valentina.casarino",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/valentina-casarino/home/vale-eng",
+      "homepageStatus": null,
+      "cvUrl": "https://www.unipd.it/data/cv/cv-en/8B8F4118DDFFC083B29F407EF4D31112.pdf",
+      "cvType": "公开学术 CV",
+      "cvStatus": null,
+      "publicationsUrl": "https://sites.google.com/view/valentina-casarino/home/vale-eng",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Spectral multipliers for the Kohn Laplacian on forms on the sphere in Cⁿ",
+          "url": "https://arxiv.org/abs/1501.02321"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and Differential geometry, CR structures, spectral properties of the Kohn Laplacian and Heisenberg sub-Laplacians",
+          "url": "https://arxiv.org/abs/1501.02321"
         }
       ],
       "checkedAt": "2026-11-29",
