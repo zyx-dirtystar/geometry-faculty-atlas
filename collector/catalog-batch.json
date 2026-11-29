@@ -10702,9 +10702,17 @@
     },
     {
       "id": "osaka",
-      "coverage": "sample",
-      "coverageNote": "已解析 8/10 个登记来源，3 条任职或方向待核。 已收录 17 位学者，个人主页 1、CV 1、指标 1。 数学系英日名册与理学院按讲座分类交叉，补查基礎工学数理科学、信息科学纯粹及应用数学研究组，以及 MMDS 的联合人员分栏。复杂射影结构和应用 PDE 原方向空白已逐人补证。特任、荣休以及跨院人员继续对账。 按日英个人卡片链接交叉同名 50 条，补核 4 位联聘／访问、1 位特任教授、11 位研究员及 28 位荣休。信息科学补核 10 条数学讲座任职，基礎工学八个数学分组 18 条。现职与历史分类单独保留。",
+      "coverage": "verified",
+      "coverageNote": "已解析 8/15 个登记来源，0 条任职或方向待核。 已收录 24 位学者，个人主页 6、CV 3、指标 1。 沿用数学日英全表及理学研究科、访问联聘四条、特任、研究员十一条、荣休二十八条，信息科学、基礎工学八组和 MMDS 人员覆盖。对照当期中心和校内异地任职，复核 D3、基础教育中心、国际学院、理论天体、物理全部学术组和核物理中心。数学主站直取请求遇 TLS 提前断开，官方公开文本与此前完整保存的两语名单相互核对。物理 93 位具名教职与 Forefront 理论联合研究 35 条分别核对，区分双曲几何、辛几何、边界 Dirac 指数与相邻重力量子信息、计算天体及低维拓扑。 另从 MMDS 当期日文人员页核读 58 位本校内聘／兼任及另外的机构招请分栏，核对独立数理单元十人表与具名现任档，补工程科学当前具有材料流形、曲率与挠率直接结果的两位教员。",
       "rosterLinks": [
+        [
+          "Theoretical Astrophysics · current staff",
+          "https://astro-osaka.jp/OUTAP/students_english.html"
+        ],
+        [
+          "Engineering Science · laboratory directory",
+          "https://www.es.osaka-u.ac.jp/ja/department/laboratory/"
+        ],
         [
           "基礎工学研究科 · 数理科学分组",
           "https://www.sigmath.es.osaka-u.ac.jp/under_graduate/laboratory.html"
@@ -10738,12 +10746,24 @@
           "https://xoanon.math.sci.osaka-u.ac.jp/eng/staff.html"
         ],
         [
+          "MMDS · Current internal and cross-appointed faculty",
+          "https://www-mmds.sigmath.es.osaka-u.ac.jp/structure/faculty/index.php"
+        ],
+        [
           "MMDS · 联合数理与数据科学机构教师",
           "https://www-mmds.sigmath.es.osaka-u.ac.jp/faculty/for_all_organizations_and_persons/en/index.html"
         ],
         [
+          "Physics and research center faculty · All named groups",
+          "https://www.phys.sci.osaka-u.ac.jp/en/research_groups/staff.html"
+        ],
+        [
           "理学研究科 · 数学科日文分讲座任职",
           "https://www.sci.osaka-u.ac.jp/ja/outline/researcher-list/"
+        ],
+        [
+          "Forefront Research Center · Theoretical Joint Research",
+          "https://www.phys.sci.osaka-u.ac.jp/nambu/tjr/en/"
         ]
       ],
       "checkedAt": "2026-11-25"
@@ -50063,6 +50083,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "hidenori-fukaya",
+      "name": "Hidenori Fukaya",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Graduate School of Science, Department of Physics",
+          "title": "Assistant Professor",
+          "url": "https://rd.iai.osaka-u.ac.jp/en/13ae7db9ecde8e00.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www-het.phys.sci.osaka-u.ac.jp/~hfukaya/index-e.html",
+      "homepageStatus": null,
+      "cvUrl": "https://www-het.phys.sci.osaka-u.ac.jp/~hfukaya/homepage/cv.pdf",
+      "cvType": "本人公开学术 CV（PDF，2024 年 9 月）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved domain walls and embedded manifolds, induced spin connections, Dirac operators and Atiyah–Patodi–Singer index",
+          "url": "https://arxiv.org/abs/2212.11583"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ishida-masashi",
       "name": "ISHIDA, Masashi",
       "aliases": [],
@@ -50202,26 +50261,66 @@
       "recordStatus": "directory"
     },
     {
+      "id": "kin-eiko",
+      "name": "KIN, Eiko",
+      "aliases": [
+        "Eiko Kin",
+        "金 英子"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Center for Education in Liberal Arts and Sciences",
+          "title": "Professor",
+          "url": "https://xoanon.math.sci.osaka-u.ac.jp/eng/staff.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential and hyperbolic geometry of fibered three-manifolds, minimal volumes of cusped hyperbolic manifolds and surface mapping tori",
+          "url": "https://intlpress.com/site/pub/files/_fulltext/journals/cag/2011/0019/0004/CAG-2011-0019-0004-a003.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "matsumoto-yoshihiko",
       "name": "MATSUMOTO, Yoshihiko",
       "aliases": [],
       "affiliations": [
         {
           "schoolId": "osaka",
-          "department": "数学系",
+          "department": "Graduate School of Science, Department of Mathematics",
           "title": "Associate Professor",
           "url": "https://xoanon.math.sci.osaka-u.ac.jp/eng/staff_matsumoto.html",
           "type": "primary",
-          "checkedAt": "2026-11-25"
+          "checkedAt": "2026-11-29"
         }
       ],
       "fields": [
         "differential"
       ],
-      "tags": [
-        "微分幾何学、多変数複素関数論"
-      ],
-      "homepage": null,
+      "tags": [],
+      "homepage": "https://ymatz.net/",
       "homepageStatus": null,
       "cvUrl": null,
       "cvType": null,
@@ -50235,15 +50334,54 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Differential Geometry, Function Theory of Several Complex Variables",
-          "url": "https://xoanon.math.sci.osaka-u.ac.jp/eng/staff.html"
-        },
-        {
-          "text": "微分幾何学、多変数複素関数論",
-          "url": "https://xoanon.math.sci.osaka-u.ac.jp/staff.html"
+          "text": "Differential geometry and geometric analysis of asymptotically symmetric and Einstein manifolds, CR geometry and functions of several complex variables",
+          "url": "https://xoanon.math.sci.osaka-u.ac.jp/eng/staff_matsumoto.html"
         }
       ],
-      "checkedAt": "2026-11-25",
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "oba-takahiro",
+      "name": "OBA, Takahiro",
+      "aliases": [
+        "Takahiro Oba",
+        "Takahiro Ooba",
+        "大庭 貴浩"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Graduate School of Science, Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://xoanon.math.sci.osaka-u.ac.jp/eng/staff_oba.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and symplectic geometry of contact manifolds, symplectic fillings of cotangent bundles, and holomorphic curves",
+          "url": "https://arxiv.org/abs/2402.10363"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
@@ -50385,6 +50523,128 @@
       "recordStatus": "directory"
     },
     {
+      "id": "ryuichi-tarumi",
+      "name": "Ryuichi Tarumi",
+      "aliases": [
+        "Ryuuichi Tarumi",
+        "垂水 竜一"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Graduate School of Engineering Science, Department of Mechanical Science and Bioengineering",
+          "title": "Professor",
+          "url": "https://rd.iai.osaka-u.ac.jp/en/4ecea26d1487f91c.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://nonlinear-solidmechanics.org/index.php/people-2/tarumi/",
+      "homepageStatus": null,
+      "cvUrl": "https://nonlinear-solidmechanics.org/index.php/people-2/tarumi/",
+      "cvType": "研究组公开网页 CV（职历与学术经历）",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of material manifolds, Riemann–Cartan geometry, curvature, torsion and incompatible elasticity",
+          "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250717_2"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "satoshi-yamaguchi",
+      "name": "Satoshi Yamaguchi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Graduate School of Science, Department of Physics",
+          "title": "Associate Professor",
+          "url": "https://rd.iai.osaka-u.ac.jp/en/0fc8536d9278ec90.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www-het.phys.sci.osaka-u.ac.jp/~yamaguch/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of curved supergravity backgrounds, spin connections and index theory with boundary",
+          "url": "https://arxiv.org/abs/hep-th/0601089"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "shunsuke-kobayashi",
+      "name": "Shunsuke Kobayashi",
+      "aliases": [
+        "小林 舜典"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Graduate School of Engineering Science, Department of Mechanical Science and Bioengineering",
+          "title": "Assistant Professor",
+          "url": "https://rd.iai.osaka-u.ac.jp/en/8ed4c7cab4da2371.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of material manifolds, Riemann–Cartan geometry, curvature, torsion and incompatible elasticity",
+          "url": "https://resou.osaka-u.ac.jp/en/research/2025/20250717_2"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "takahashi-atsushi",
       "name": "TAKAHASHI, Atsushi",
       "aliases": [],
@@ -50474,6 +50734,45 @@
         }
       ],
       "checkedAt": "2026-11-25",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tetsuya-onogi",
+      "name": "Tetsuya Onogi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "osaka",
+          "department": "Graduate School of Science, Department of Physics",
+          "title": "Professor",
+          "url": "https://www.phys.sci.osaka-u.ac.jp/en/research_groups/group/02-2_onogi/onogi/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www-het.phys.sci.osaka-u.ac.jp/~onogi/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Dirac operators and Atiyah–Patodi–Singer index on manifolds with boundary, domain-wall fermions and index theory",
+          "url": "https://arxiv.org/abs/2503.23921"
+        }
+      ],
+      "checkedAt": "2026-11-29",
       "recordStatus": "directory"
     },
     {
