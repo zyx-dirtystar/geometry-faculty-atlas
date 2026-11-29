@@ -11434,12 +11434,16 @@
     },
     {
       "id": "waseda",
-      "coverage": "sample",
-      "coverageNote": "已解析 9/11 个登记来源，0 条任职或方向待核。 已收录 16 位学者，个人主页 11、CV 1、指标 0。 核对数学系日文页，补录数学应用数理研究科 60 条、数学教育系 14 条、应用数理 13 条及数物科学拠点现任与荣休 19 条。教授组名与个人专长分开。联合研究点的访问、研究员工和各个交叉人员专长继续核对。 数物科学拠点余下分栏补核 1 位研究员、6 位有结束时间的联合任职、12 位历史访问与 19 位历史成员。 跨校核对独立早稻田高等研究所 2026-09 人事档，补 Alexander Henry Stokes 的有理曲面、吹起和差分方程几何成果。 2026-11-29 沿用系数学、数学教育、数物中心和应用数理的完整旧名册，复对当期日英教师、2026 指导手册和高等研究所在任入口。补录七人，覆盖复几何、双曲几何、有理点、奇异簇、Dirac 结构、Hessenberg 簇和仿射几何。区分已荣休的 Guest、动力系统及通讯。跨院和较新的校级科研项目尚有范围待核。",
+      "coverage": "verified",
+      "coverageNote": "已解析 9/15 个登记来源，0 条任职或方向待核。 已收录 20 位学者，个人主页 13、CV 2、指标 0。 核对数学系日文页，补录数学应用数理研究科 60 条、数学教育系 14 条、应用数理 13 条及数物科学拠点现任与荣休 19 条。教授组名与个人专长分开。 数物科学拠点余下分栏补核 1 位研究员、6 位有结束时间的联合任职、12 位历史访问与 19 位历史成员。 跨校核对独立早稻田高等研究所 2026-09 人事档，补 Alexander Henry Stokes 的有理曲面、吹起和差分方程几何成果。 2026-11-29 沿用系数学、数学教育、数物中心和应用数理的完整旧名册，复对当期日英教师、2026 指导手册和高等研究所在任入口。补录七人，覆盖复几何、双曲几何、有理点、奇异簇、Dirac 结构、Hessenberg 簇和仿射几何。区分已荣休的 Guest、动力系统及通讯。 2026-11-29 补核物理 14 张、应用物理 15 张具名日文卡，英文物理教师表各研究分组，基础理工跨院教师名册、专业方向及 WIAS 五表 119 条。数理科学研究所站直接读取失败，校方公开主任及三研究方向分别与现行数学应用数理指导和数物中心已具名名册交叉。早稻田研究所前任表与青森大学当期具名公告确认 Okawa 已离任。补证曲面叶状结构、轨形复几何、调和映射流和球对称时空度量的现任教授及相邻方向。",
       "rosterLinks": [
         [
           "基幹理工学部 · 应用数理学科",
           "https://www.apmath.sci.waseda.ac.jp/en/staff/"
+        ],
+        [
+          "Department of Applied Physics · current Japanese faculty and laboratories",
+          "https://www.phys.waseda.ac.jp/st_department/st_applied_physics/"
         ],
         [
           "教育学部 · 数学教室専任教員",
@@ -11456,6 +11460,10 @@
         [
           "基幹理工学研究科 · 数学及应用数理教员",
           "https://www.math.sci.waseda.ac.jp/math/gsdpstaff/"
+        ],
+        [
+          "Research Institute for Science and Engineering · Institute for Mathematical Science",
+          "https://www.waseda.jp/fsci/wise/initiatives/math/"
         ],
         [
           "数学系或所属学院人员入口",
@@ -11480,6 +11488,14 @@
         [
           "数物系科学拠点 · 教员",
           "https://www.waseda.jp/fsci/mathphys/member/professor"
+        ],
+        [
+          "Department of Physics · current Japanese faculty and laboratories",
+          "https://www.phys.waseda.ac.jp/st_department/st_physics/"
+        ],
+        [
+          "Waseda Institute for Advanced Study · current and affiliated groups",
+          "https://www.waseda.jp/inst/wias/en/research/researcher/"
         ]
       ],
       "checkedAt": "2026-11-25"
@@ -88237,6 +88253,132 @@
       "recordStatus": "directory"
     },
     {
+      "id": "catherine-oikonomides",
+      "name": "Catherine Oikonomides",
+      "aliases": [
+        "OIKONOMIDES Catherine"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Pure and Applied Mathematics",
+          "title": "Associate Professor (non-tenure-track)",
+          "url": "https://w-rdb.waseda.jp/html/100004882_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of foliated manifolds, transverse fundamental classes of linear foliations on torus bundles, and noncommutative geometry",
+          "url": "https://www.math.nagoya-u.ac.jp/en/research/conference/2011/nagoya.html"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "hiroyuki-abe",
+      "name": "Hiroyuki Abe",
+      "aliases": [
+        "安倍 博之",
+        "ABE, Hiroyuki"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Physics, School of Advanced Science and Engineering",
+          "title": "Professor",
+          "url": "https://www.phys.waseda.ac.jp/staff/abe_hiroyuki/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "complex",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and differential geometry of compact toroidal orbifolds, holomorphic theta sections and spinor zero modes",
+          "url": "https://arxiv.org/abs/0806.4748"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "shinji-tsujikawa",
+      "name": "Shinji Tsujikawa",
+      "aliases": [
+        "辻川 信二",
+        "TSUJIKAWA, Shinji"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Physics, School of Advanced Science and Engineering",
+          "title": "Professor",
+          "url": "https://w-rdb.waseda.jp/html/100000057_en.html",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://tsujikawa.w.waseda.jp/Tsujikawae.html",
+      "homepageStatus": null,
+      "cvUrl": "https://tsujikawa.w.waseda.jp/cve.html",
+      "cvType": "本人公开网页 CV",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "2026-11-29 打开本人主页公开的 Google Scholar 档案 https://scholar.google.com/citations?hl=en&user=EUAH7uIAAAAJ，返回 HTTP 403，暂未取得可核现成数据。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of Lorentzian spacetimes, static spherically symmetric black-hole metrics, regularity and horizon structure",
+          "url": "https://arxiv.org/abs/1705.09662"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
       "id": "takeshi-ikeda",
       "name": "Takeshi Ikeda",
       "aliases": [
@@ -88520,6 +88662,48 @@
         {
           "text": "Complex geometry and differential geometry of hyperbolic manifolds and polyhedra, Kleinian groups and circle packings",
           "url": "https://ykomori.w.waseda.jp/Aichi2024-komori.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-29",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-30620ce0cac1",
+      "name": "小澤 徹",
+      "aliases": [
+        "Tohru Ozawa",
+        "OZAWA, Tohru"
+      ],
+      "affiliations": [
+        {
+          "schoolId": "waseda",
+          "department": "Department of Applied Physics, School of Advanced Science and Engineering",
+          "title": "Professor",
+          "url": "https://www.phys.waseda.ac.jp/staff/ozawa_tohru/",
+          "type": "primary",
+          "checkedAt": "2026-11-29"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.ozawa.phys.waseda.ac.jp/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and geometric analysis of harmonic map heat flow, biharmonic flows, and regularity of geometric evolution equations",
+          "url": "https://doi.org/10.1002/mana.201200219"
         }
       ],
       "checkedAt": "2026-11-29",
