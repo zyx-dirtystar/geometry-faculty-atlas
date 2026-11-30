@@ -3250,24 +3250,40 @@
     },
     {
       "id": "northwestern",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，19 条任职或方向待核。 已收录 9 位学者，个人主页 7、CV 5、指标 3。 2026-11-30 Gelander 的现任及负曲率研究已核，两校保留同一学者 ID。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/2 个登记来源，18 条任职或方向待核。 已收录 10 位学者，个人主页 8、CV 6、指标 3。 2026-11-30 Gelander 的现任及负曲率研究已核，两校保留同一学者 ID。 对照正式数学教职和同页研究领域。已有代数、复与微分几何人员保留，补录 Witaszek 的正式教职及研究。",
       "rosterLinks": [
         [
           "数学系 Core Faculty",
           "https://www.math.northwestern.edu/people/faculty/"
+        ],
+        [
+          "Mathematics · Tenure-Line Faculty and research fields",
+          "https://www.math.northwestern.edu/people/faculty/tenure-line-faculty.html"
         ]
       ],
       "checkedAt": "2026-11-23"
     },
     {
       "id": "ucsd",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，38 条任职或方向待核。 已收录 8 位学者，个人主页 8、CV 1、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/7 个登记来源，36 条任职或方向待核。 已收录 10 位学者，个人主页 10、CV 3、指标 0。 核数学教授、代数几何、几何分析及多复变现任；个别组页仍列过去的成员时参考教师名册和荣休分栏。",
       "rosterLinks": [
+        [
+          "Mathematics · Algebraic Geometry",
+          "https://www.math.ucsd.edu/research/algebraic-geometry"
+        ],
+        [
+          "Mathematics · Complex Variables",
+          "https://math.ucsd.edu/research/complex-variables"
+        ],
         [
           "数学系 Faculty",
           "https://www.math.ucsd.edu/people/faculty"
+        ],
+        [
+          "Mathematics · Geometric Analysis",
+          "https://www.math.ucsd.edu/research/geometric-analysis"
         ],
         [
           "Algebraic Geometry",
@@ -4110,8 +4126,8 @@
     },
     {
       "id": "minnesota",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/5 个登记来源，7 条任职或方向待核。 已收录 7 位学者，个人主页 0、CV 0、指标 0。 已核对代数几何分组成员和荣休名单。完整数学学院名册的程序读取返回 403，公开在线版本可作补证。微分几何和几何分析任职、联合机构仍待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/6 个登记来源，2 条任职或方向待核。 已收录 13 位学者，个人主页 0、CV 1、指标 0。 已核对代数几何分组成员和荣休名单。完整数学学院名册的程序读取返回 403，公开在线版本可作补证。微分几何和几何分析任职、联合机构仍待核。 用学校可读副本对照正式教师、代数几何与微分几何分组。重复的角色待核按具名任职补证，荣休分栏直接沿用。",
       "rosterLinks": [
         [
           "School of Mathematics Faculty",
@@ -4132,6 +4148,10 @@
         [
           "Math Faculty and Postdoctoral Mentors",
           "https://cse.umn.edu/math/math-faculty-and-postdoctoral-mentors"
+        ],
+        [
+          "School of Mathematics · Faculty",
+          "https://cse.umn.edu/math/faculty"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -4914,16 +4934,28 @@
     },
     {
       "id": "cornell",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，20 条任职或方向待核。 已收录 4 位学者，个人主页 3、CV 2、指标 2。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/5 个登记来源，13 条任职或方向待核。 已收录 13 位学者，个人主页 10、CV 5、指标 2。 交叉数学系教师、几何、代数与代数几何组。队列保留 H.C. Wang 限期岗位和比较过的荣退休来源。",
       "rosterLinks": [
+        [
+          "Mathematics · Algebra and Algebraic Geometry research",
+          "https://math.cornell.edu/research/algebra"
+        ],
         [
           "数学系 Department Faculty",
           "https://math.cornell.edu/faculty"
         ],
         [
+          "Mathematics · Geometry group",
+          "https://math.cornell.edu/research/geometry"
+        ],
+        [
           "Geometry",
           "https://math.cornell.edu/research/geometry"
+        ],
+        [
+          "Mathematics · types of faculty appointments",
+          "https://math.cornell.edu/available-positions"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -30032,6 +30064,123 @@
       "recordStatus": "directory"
     },
     {
+      "id": "allen-knutson",
+      "name": "Allen Knutson",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.cornell.edu/allen-knutson",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://pi.math.cornell.edu/~allenk/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Schubert varieties, algebraic combinatorics and equivariant geometry",
+          "url": "https://math.cornell.edu/research/geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "benjamin-dozier",
+      "name": "Benjamin Dozier",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://math.cornell.edu/benjamin-dozier",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://benjamin-dozier.github.io",
+      "homepageStatus": null,
+      "cvUrl": "https://e.math.cornell.edu/people/bdozier/academic_cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry of Riemann surfaces, flat surfaces, moduli and Teichmüller dynamics",
+          "url": "https://math.cornell.edu/research/geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "daniel-halpern-leistner",
+      "name": "Daniel Halpern-Leistner",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://math.cornell.edu/daniel-halpern-leistner",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://pi.math.cornell.edu/~danielhl/CV_2020_07.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, derived algebraic geometry, moduli stacks and geometric invariant theory",
+          "url": "https://math.cornell.edu/research/algebra"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "daniel-stern",
       "name": "Daniel Stern",
       "aliases": [],
@@ -30110,6 +30259,242 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "david-zywina",
+      "name": "David Zywina",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://math.cornell.edu/david-zywina",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://davidzywina.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://davidzywina.github.io/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry, abelian varieties and Galois representations",
+          "url": "https://math.cornell.edu/david-zywina"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "rachel-webb",
+      "name": "Rachel Webb",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://math.cornell.edu/rachel-webb",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/rachel-webb",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, Gromov–Witten theory, moduli spaces and curve counting",
+          "url": "https://math.cornell.edu/research/algebra"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "reyer-sjamaar",
+      "name": "Reyer Sjamaar",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.cornell.edu/reyer-sjamaar",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/reyersjamaar/home",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic geometry and symplectic reduction",
+          "url": "https://math.cornell.edu/research/geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tara-holm",
+      "name": "Tara Holm",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.cornell.edu/tara-holm",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic geometry, Hamiltonian torus actions and equivariant invariants",
+          "url": "https://math.cornell.edu/research/geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "xiaodong-cao",
+      "name": "Xiaodong Cao",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.cornell.edu/xiaodong-cao",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "Differential geometry, geometric analysis and Ricci flow"
+      ],
+      "homepage": "https://pi.math.cornell.edu/~cao/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis and Ricci flow",
+          "url": "https://math.cornell.edu/research/geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "xin-zhou",
+      "name": "Xin Zhou",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cornell",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.cornell.edu/xin-zhou",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/cornell.edu/xinzhou",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis, minimal hypersurfaces and min-max methods",
+          "url": "https://math.cornell.edu/xin-zhou"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -56103,6 +56488,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "anar-akhmedov",
+      "name": "Anar Akhmedov",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "minnesota",
+          "department": "School of Mathematics",
+          "title": "Professor",
+          "url": "https://cse.umn.edu/math/anar-akhmedov",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and algebraic geometry, symplectic four-manifolds, contact topology and gauge theory",
+          "url": "https://cse.umn.edu/math/anar-akhmedov"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "christine-berkesch",
       "name": "Christine Berkesch",
       "aliases": [],
@@ -56182,6 +56607,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "erkao-bao",
+      "name": "Erkao Bao",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "minnesota",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://cse.umn.edu/math/erkao-bao",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic and contact geometry and holomorphic curves",
+          "url": "https://cse.umn.edu/math/erkao-bao"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -56308,6 +56772,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "jiaping-wang",
+      "name": "Jiaping Wang",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "minnesota",
+          "department": "School of Mathematics",
+          "title": "Professor",
+          "url": "https://cse.umn.edu/math/differential-geometry",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Riemannian geometry and partial differential equations",
+          "url": "https://cse.umn.edu/math/differential-geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "kai-wen-lan",
       "name": "Kai-Wen Lan",
       "aliases": [],
@@ -56346,6 +56849,123 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michelle-chu",
+      "name": "Michelle Chu",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "minnesota",
+          "department": "School of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://cse.umn.edu/math/differential-geometry",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, hyperbolic manifolds, arithmetic groups and low-dimensional topology",
+          "url": "https://cse.umn.edu/math/differential-geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "peter-olver",
+      "name": "Peter Olver",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "minnesota",
+          "department": "School of Mathematics",
+          "title": "Professor",
+          "url": "https://cse.umn.edu/math/differential-geometry",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://www-users.cse.umn.edu/~olver/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Lie group actions, differential invariants and symmetry of differential equations",
+          "url": "https://www-users.cse.umn.edu/~olver/t_/iowat.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "tian-jun-li",
+      "name": "Tian-Jun Li",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "minnesota",
+          "department": "School of Mathematics",
+          "title": "Professor",
+          "url": "https://cse.umn.edu/math/differential-geometry",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic geometry and symplectic topology of four-manifolds",
+          "url": "https://cse.umn.edu/math/differential-geometry"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -60631,6 +61251,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jakub-witaszek",
+      "name": "Jakub Witaszek",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "northwestern",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.math.northwestern.edu/people/faculty/tenure-line-faculty.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.math.northwestern.edu/jakub-witaszek/index.html",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.math.northwestern.edu/lro1793/cv_jakub_witaszek22.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, birational geometry in mixed and positive characteristic, and minimal models",
+          "url": "https://sites.math.northwestern.edu/jakub-witaszek/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -110642,6 +111301,84 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ming-xiao",
+      "name": "Ming Xiao",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "ucsd",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://www.math.ucsd.edu/people/profiles/ming-xiao",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.ucsd.edu/~m3xiao/",
+      "homepageStatus": null,
+      "cvUrl": "https://mathweb.ucsd.edu/~m3xiao/CV-Ming Xiao-2024.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, CR geometry, several complex variables and geometric partial differential equations",
+          "url": "https://www.math.ucsd.edu/people/profiles/ming-xiao"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "peter-ebenfelt",
+      "name": "Peter Ebenfelt",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "ucsd",
+          "department": "Department of Mathematics",
+          "title": "Distinguished Professor",
+          "url": "https://www.math.ucsd.edu/people/profiles/peter-ebenfelt",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.ucsd.edu/~pebenfel/",
+      "homepageStatus": null,
+      "cvUrl": "https://mathweb.ucsd.edu/~pebenfel/cv_current.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, CR geometry, several complex variables and partial differential equations",
+          "url": "https://www.math.ucsd.edu/news-events/news/archive"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
