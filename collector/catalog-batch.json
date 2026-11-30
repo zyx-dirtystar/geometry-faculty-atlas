@@ -11891,8 +11891,40 @@
     {
       "id": "dtu",
       "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，0 条任职或方向待核。 已收录 9 位学者，个人主页 8、CV 6、指标 1。 已提取 Section for Mathematics 的公开人员卡，核对研究门户中的微分几何和有限域代数曲线学者。其他数学研究组与跨院任职待对账。 从哥本哈根合作记录交叉确认 DTU 的 Hauberg、Feragen 与 Bærentzen，复核公开数学组及现任名单补 Markvorsen、Montanucci、Vedrana Andersen Dahl。完整跨院对账继续。 数学分部 12 张现任或荣休人员卡逐人有结论，补 Henriksen，确认 Gravesen 荣休。已保存 Visual Computing 官方名单，继续查该组及其它相关院系的公开人员。",
+      "coverageNote": "已解析 1/10 个登记来源，0 条任职或方向待核。 已收录 14 位学者，个人主页 12、CV 8、指标 1。 已提取 Section for Mathematics 的公开人员卡，核对研究门户中的微分几何和有限域代数曲线学者。其他数学研究组与跨院任职待对账。 从哥本哈根合作记录交叉确认 DTU 的 Hauberg、Feragen 与 Bærentzen，复核公开数学组及现任名单补 Markvorsen、Montanucci、Vedrana Andersen Dahl。完整跨院对账继续。 数学分部 12 张现任或荣休人员卡逐人有结论，补 Henriksen，确认 Gravesen 荣休。已保存 Visual Computing 官方名单，继续查该组及其它相关院系的公开人员。 核取 Compute 十个分部的官方分组入口，详存认知系统 49 条人员记录及相邻分部的具名研究人员卡。补 Peter Røgen、Georgios Arvanitidis、Lars Kai Hansen、Anders Bjorholm Dahl 和 Jeppe Revall Frisvad。明确记录 Visual Computing、科学计算、算法与认知系统教师的方向结论。物理 Faculty Plus 网页直读无人员正文，继续用分组和机构科研档交叉。",
       "rosterLinks": [
+        [
+          "DTU Compute · People of Cognitive Systems",
+          "https://cogsys.compute.dtu.dk/pocs/"
+        ],
+        [
+          "DTU Compute · AlgoLoG",
+          "https://www.compute.dtu.dk/Sections/AlgoLoG"
+        ],
+        [
+          "DTU Compute · CybSec",
+          "https://www.compute.dtu.dk/Sections/CybSec"
+        ],
+        [
+          "DTU Compute · DynSys",
+          "https://www.compute.dtu.dk/Sections/DynSys"
+        ],
+        [
+          "DTU Compute · EmSys",
+          "https://www.compute.dtu.dk/Sections/EmSys"
+        ],
+        [
+          "DTU Compute · scicomp",
+          "https://www.compute.dtu.dk/Sections/scicomp"
+        ],
+        [
+          "DTU Compute · SofSys",
+          "https://www.compute.dtu.dk/Sections/SofSys"
+        ],
+        [
+          "DTU Compute · Stat",
+          "https://www.compute.dtu.dk/Sections/Stat"
+        ],
         [
           "数学系或所属学院人员入口",
           "https://www.compute.dtu.dk/Sections/Math"
@@ -29432,6 +29464,52 @@
       "recordStatus": "directory"
     },
     {
+      "id": "anders-bjorholm-dahl",
+      "name": "Anders Bjorholm Dahl",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Professor of 3D Image Analysis and Head of Visual Computing",
+          "url": "https://www.dtu.dk/english/person/anders-bjorholm-dahl?id=32847&cpid=109388",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.imm.dtu.dk/~abda/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://orbit.dtu.dk/en/persons/anders-bjorholm-dahl/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Finding Space-Time Boundaries with Deformable Hypersurfaces",
+          "year": 2024,
+          "url": "https://doi.org/10.1007/s10851-024-01185-y",
+          "type": "期刊 DOI"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry and geometry processing, deformable hypersurfaces and shape representations",
+          "url": "https://doi.org/10.1007/s10851-024-01185-y"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "christian-henriksen",
       "name": "Christian Henriksen",
       "aliases": [],
@@ -29569,6 +29647,52 @@
       "recordStatus": "directory"
     },
     {
+      "id": "georgios-arvanitidis",
+      "name": "Georgios Arvanitidis",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Associate Professor of Cognitive Systems",
+          "url": "https://orbit.dtu.dk/en/persons/georgios-arvanitidis/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www2.compute.dtu.dk/~gear/",
+      "homepageStatus": null,
+      "cvUrl": "https://www2.compute.dtu.dk/~gear/profile.html",
+      "cvType": "本人网页履历",
+      "cvStatus": null,
+      "publicationsUrl": "https://www2.compute.dtu.dk/~gear/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Latent Space Oddity: On the Curvature of Deep Generative Models",
+          "year": 2018,
+          "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/197451790/iclr2018.pdf",
+          "type": "学校收录的发表全文"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of probabilistic manifolds, data-dependent curvature, geodesics and information geometry",
+          "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/197451790/iclr2018.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "j-andreas-brentzen",
       "name": "J. Andreas Bærentzen",
       "aliases": [],
@@ -29609,6 +29733,98 @@
         {
           "text": "Computational differential geometry, elastic curves, curvature-constrained splines and surface reconstruction",
           "url": "https://doi.org/10.1016/j.cad.2018.05.003"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jeppe-revall-frisvad",
+      "name": "Jeppe Revall Frisvad",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Associate Professor of Computer Graphics",
+          "url": "https://www.dtu.dk/english/person/jeppe-revall-frisvad?id=21367",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://people.compute.dtu.dk/jerf/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://people.compute.dtu.dk/jerf/papers/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Building an Orthonormal Basis from a 3D Unit Vector Without Normalization",
+          "year": 2012,
+          "url": "https://doi.org/10.1080/2165347X.2012.689606",
+          "type": "期刊 DOI"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of local orthonormal frames and surface rendering",
+          "url": "https://doi.org/10.1080/2165347X.2012.689606"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "lars-kai-hansen",
+      "name": "Lars Kai Hansen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Professor and Head of Cognitive Systems",
+          "url": "https://www.dtu.dk/english/person/lars-kai-hansen?cpid=109424&id=792",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://cogsys.imm.dtu.dk/staff/lkhansen/",
+      "homepageStatus": null,
+      "cvUrl": "https://cogsys.imm.dtu.dk/staff/lkhansen/Lars%20Kai%20Hansen%20short%20CV%20FEB%202021.pdf",
+      "cvType": "个人 PDF（较早版本）",
+      "cvStatus": null,
+      "publicationsUrl": "https://orbit.dtu.dk/en/persons/lars-kai-hansen/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Latent Space Oddity: On the Curvature of Deep Generative Models",
+          "year": 2018,
+          "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/197451790/iclr2018.pdf",
+          "type": "学校收录的发表全文"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of deep generative models, latent Riemannian metrics and geometric statistics",
+          "url": "https://backend.orbit.dtu.dk/ws/portalfiles/portal/197451790/iclr2018.pdf"
         }
       ],
       "checkedAt": "2026-11-30",
@@ -29721,6 +29937,52 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "peter-rgen",
+      "name": "Peter Røgen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Associate Professor of Scientific Computing",
+          "url": "https://orbit.dtu.dk/en/persons/peter-r%C3%B8gen/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://orbit.dtu.dk/en/persons/peter-r%C3%B8gen/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Embedding and knotting of flat compact surfaces in 3-space",
+          "year": 2001,
+          "url": "https://ems.press/journals/cmh/articles/507",
+          "type": "期刊原作"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry of compact surfaces, Gaussian curvature, geometric knot theory and shape analysis",
+          "url": "https://ems.press/journals/cmh/articles/507"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
