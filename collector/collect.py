@@ -674,6 +674,12 @@ def make_patch(seed, data, source_rows, scope_notes, school_reviews):
         available_sources = {row["id"] for row in successful}
         if review.get("complete") and reviewed_sources and reviewed_sources <= available_sources and not pending:
             state = "verified"
+        overview = review.get("overview", {})
+        overview_sources = set(overview.get("sources", []))
+        readable_sources = {row["id"] for row in sources if row["status"] == "parsed"
+                            or (row["status"] == "reference" and row["checked_at"])}
+        if state != "verified" and overview.get("checkedAt") and overview_sources and overview_sources <= readable_sources:
+            state = "overview"
         latest_check = max((item["checked_at"] or "" for item in successful), default="") or school.get("checkedAt")
         school_patches.append({"id":school_id, "coverage":state, "coverageNote":note,
                                "rosterLinks":refs,"checkedAt":latest_check})
@@ -871,6 +877,7 @@ def export(db, seed):
     gras_count = sum("gras" in school["ranks"] for school in seed["schools"])
     represented = len({a["schoolId"] for p in public_people for a in p["affiliations"]})
     completed_schools = sum(s["coverage"] == "verified" for s in patch["schools"])
+    overview_schools = sum(s["coverage"] in ("overview", "verified") for s in patch["schools"])
     school_states = {s["id"]: s["coverage"] for s in patch["schools"]}
     with (ROOT / "school-review.csv.tmp").open("w", encoding="utf-8-sig", newline="") as handle:
         rows = csv.writer(handle)
@@ -890,7 +897,7 @@ def export(db, seed):
             recorded = sum(any(a["schoolId"] == school_id for a in p["affiliations"]) for p in public_people)
             state = school_states.get(school_id, "limited")
             note = scope_notes.get(school_id, "")
-            if state != "verified":
+            if state not in ("verified", "overview"):
                 if not any(row["status"] == "parsed" for row in registered):
                     note += " 登记名录仍缺可提取的人员记录。"
                 if pending_count:
@@ -906,6 +913,7 @@ def export(db, seed):
         f"目录去重后共 {len(candidates)} 条学者与学校记录，来源外的任职或研究交叉需要继续复核。",
         f"网页收录 {len(public_people)} 位，覆盖 {represented} 所。有个人主页 {homepage_count} 位、公开 CV {cv_count} 位、发表列表 {publications} 位、代表作 {representative_papers} 位、机构或作者计数 {official_counts} 位、OpenAlex 指标 {metrics} 位、Google Scholar 指标 {scholar_metrics} 位。",
         f"有 {profile_count} 个个人页面的可读访问记录。校级全名单对账完成 {completed_schools} 所。",
+        f"已核核心概览 {overview_schools}/{scope_size} 所，含已有全校对账的学校。核心概览覆盖本校数学主目录及直接相关的研究组。",
         "",
     ]
     if cv_audit:
@@ -966,9 +974,8 @@ def export(db, seed):
         sl = [row for row in sources if row["school"] == school["id"]]
         pl = [p for p in candidates if p["school"] == school["id"]]
         listed = [person for person in public_people if any(a["schoolId"] == school["id"] for a in person["affiliations"])]
-        label = "校级已对账" if school_states.get(school["id"]) == "verified" else (
-            "工作名单" if listed or any(row["status"] == "parsed" for row in sl) else "来源待复核" if sl else "待发现来源"
-        )
+        labels = {"verified": "校级已对账", "overview": "核心概览已核", "sample": "工作名单"}
+        label = labels.get(school_states.get(school["id"]), "来源待复核" if sl else "待发现来源")
         links = " · ".join(f"[{r['label']}]({r['url']})" for r in sl)
         coverage = " / ".join(str(sum(bool(p.get(field)) for p in listed)) for field in ("homepage","cvUrl","metrics"))
         pending = sum(p["decision"] in ("topic_review","role_review","affiliation_review") for p in pl)
@@ -990,7 +997,7 @@ def export(db, seed):
                      "profilePages":profile_count,"newProfiles":len(public_people)-len(seed["people"]),"totalProfiles":len(public_people),
                      "homepageLinks":homepage_count,"cvLinks":cv_count,"publicationLinks":publications,
                      "officialCounts":official_counts,"representativePapers":representative_papers,
-                     "metrics":metrics,"completedSchools":completed_schools}),flush=True)
+                     "metrics":metrics,"completedSchools":completed_schools,"overviewSchools":overview_schools}),flush=True)
 
 
 def main():

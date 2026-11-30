@@ -2,7 +2,7 @@
 
 const byId = id => document.getElementById(id);
 const fieldNames = {complex:"复几何", differential:"微分几何", algebraic:"代数几何"};
-const coverageNames = {pending:"待采集", sample:"已有样本", verified:"目录已对账", limited:"来源受限"};
+const coverageNames = {pending:"待采集", sample:"已有样本", overview:"核心概览已核", verified:"目录已对账", limited:"来源受限"};
 const statusNames = {unmarked:"待评估", reading:"阅读论文中", planned:"准备联系", contacted:"已联系", replied:"已回复"};
 const number = new Intl.NumberFormat("zh-CN");
 const primaryRank = window.geometryRanking;
@@ -170,8 +170,8 @@ function loadCatalog(next) {
   byId("sampled-total").textContent = number.format(schoolCounts.size);
   byId("faculty-total").textContent = number.format(next.people.length);
   const reviewed = next.schools.filter(item => item.coverage === "verified").length;
-  const remaining = next.schools.length - reviewed;
-  byId("coverage-text").textContent = `${schoolCounts.size} 所院校有学者档案，${reviewed} 所完成全校名册对账，${remaining} 所仍待对账。`;
+  const overview = reviewed + next.schools.filter(item => item.coverage === "overview").length;
+  byId("coverage-text").textContent = `${schoolCounts.size} 所院校有学者档案，${overview}/${next.schools.length} 所核心概览已核（含 ${reviewed} 所完成全校名册对账）。`;
   const latest = next.people.map(person => person.checkedAt || "").sort().at(-1);
   if (latest) byId("footer-date").textContent = `资料更新至 ${latest}`;
   updateSavedCount();
