@@ -3578,12 +3578,16 @@
     },
     {
       "id": "nus",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，8 条任职或方向待核。 已收录 8 位学者，个人主页 1、CV 2、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/3 个登记来源，7 条任职或方向待核。 已收录 9 位学者，个人主页 2、CV 3、指标 0。 查数学系 Regular Faculty 具名方向和纯数学研究入口，沿用已匹配人员，加录辛几何新教师。",
       "rosterLinks": [
         [
           "数学系 Regular Faculty",
           "https://www.math.nus.edu.sg/people/regular-faculty/"
+        ],
+        [
+          "Department of Mathematics · Research in Pure Mathematics",
+          "https://www.math.nus.edu.sg/research/research-in-pure-mathematics/"
         ],
         [
           "Regular Faculty · School alternative",
@@ -6174,9 +6178,13 @@
     },
     {
       "id": "cuhk",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，27 条任职或方向待核。 已收录 3 位学者，个人主页 2、CV 2、指标 2。 已提取数学系教授、副教授及助理教授等现任分组，并用 CV 和科研门户确认部分研究方向。荣休和兼职名单及数学科学研究所的合聘范围仍待对账。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/6 个登记来源，22 条任职或方向待核。 已收录 8 位学者，个人主页 6、CV 6、指标 2。 已提取数学系教授、副教授及助理教授等现任分组，并用 CV 和科研门户确认部分研究方向。荣休和兼职名单及数学科学研究所的合聘范围仍待对账。 查数学系现任名册缓存、校方具名任职门户、研究者学术主页及直接相关致真数学科学学院。Martin Li 个人页明列 2026 年晋升教授。",
       "rosterLinks": [
+        [
+          "Department of Mathematics · institutional experts list",
+          "https://www.cpr.cuhk.edu.hk/en/news-centre/experts-list/details/?search_category=department-of-mathematics"
+        ],
         [
           "港中大数字科研门户 · 数学系人员",
           "https://research.cuhk.edu.hk/en/organisations/department-of-mathematics/persons/"
@@ -6192,6 +6200,10 @@
         [
           "数学系 Professors",
           "https://www.math.cuhk.edu.hk/people/academic-staff/professors"
+        ],
+        [
+          "Zhizhen School of Interdisciplinary Mathematical Sciences · mathematics faculty",
+          "https://research.cuhk.edu.hk/en/persons/zhiyu-zhang/"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -6830,15 +6842,23 @@
     },
     {
       "id": "hku",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，28 条任职或方向待核。 已收录 2 位学者，个人主页 0、CV 1、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/5 个登记来源，25 条任职或方向待核。 已收录 5 位学者，个人主页 3、CV 3、指标 0。 查理学院数学教师名录、数学系几何组和代数数论组。何旭华校方当前任职为港大，港中文旧个人档为此前任职。",
       "rosterLinks": [
+        [
+          "Mathematics · Algebra and Number Theory",
+          "https://hkumath.hku.hk/web/research/number-theory.php"
+        ],
         [
           "Research: Research Groups",
           "https://hkumath.hku.hk/web/research/group.html"
         ],
         [
           "Department of Mathematics · Geometry",
+          "https://hkumath.hku.hk/web/research/geometry.php"
+        ],
+        [
+          "Mathematics · Geometry group",
           "https://hkumath.hku.hk/web/research/geometry.php"
         ],
         [
@@ -7010,8 +7030,8 @@
     },
     {
       "id": "hkust",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，16 条任职或方向待核。 已收录 7 位学者，个人主页 7、CV 2、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/4 个登记来源，16 条任职或方向待核。 已收录 8 位学者，个人主页 8、CV 3、指标 0。 查数学系现任教职入口、主要研究方向和具名校方研究档案；已有教师以同一档案补主页和 CV。",
       "rosterLinks": [
         [
           "Mathematics",
@@ -7020,6 +7040,10 @@
         [
           "理学院数学师资目录",
           "https://science.hkust.edu.hk/about/our_people?academic-unit=3008&show=faculty-members"
+        ],
+        [
+          "Department of Mathematics · research fields",
+          "https://www.math.hkust.edu.hk/about_us/?menu=2"
         ],
         [
           "数学系人员目录",
@@ -30783,6 +30807,47 @@
       "recordStatus": "directory"
     },
     {
+      "id": "kwok-wai-chan",
+      "name": "Kwok Wai Chan",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cuhk",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://research.cuhk.edu.hk/en/persons/kwok-wai-chan/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [
+        "Complex geometry, mirror symmetry and quantization"
+      ],
+      "homepage": "https://www.math.cuhk.edu.hk/~kwchan/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, mirror symmetry and quantization",
+          "url": "https://research.cuhk.edu.hk/en/persons/kwok-wai-chan/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "man-chun-lee",
       "name": "Man Chun Lee",
       "aliases": [],
@@ -30867,11 +30932,11 @@
       "affiliations": [
         {
           "schoolId": "cuhk",
-          "department": "数学系",
-          "title": "Associate Professor",
-          "url": "https://www.math.cuhk.edu.hk/people/academic-staff/martinli",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://sites.google.com/view/martinli/home",
           "type": "primary",
-          "checkedAt": "2026-11-24"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
@@ -30880,10 +30945,10 @@
       "tags": [
         "Differential geometry, geometric analysis and minimal surfaces"
       ],
-      "homepage": "https://www.math.cuhk.edu.hk/~martinli/",
+      "homepage": "https://sites.google.com/view/martinli/home",
       "homepageStatus": null,
-      "cvUrl": "https://www.math.cuhk.edu.hk/~martinli/cv.pdf",
-      "cvType": null,
+      "cvUrl": "https://www.math.cuhk.edu.hk/~martinli/webpage-files/cv.pdf",
+      "cvType": "pdf",
       "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
@@ -30895,10 +30960,168 @@
       "directoryEvidence": [
         {
           "text": "Differential geometry, geometric analysis and minimal surfaces",
-          "url": "https://www.math.cuhk.edu.hk/~martinli/cv.pdf"
+          "url": "https://sites.google.com/view/martinli/home"
         }
       ],
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "michael-mcbreen",
+      "name": "Michael McBREEN",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cuhk",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://research.cuhk.edu.hk/en/persons/michael-mcbreen/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/mmcbreen/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/mmcbreen/teaching-cv",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and differential geometry, especially symplectic geometry",
+          "url": "https://research.cuhk.edu.hk/en/persons/michael-mcbreen/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "qiao-he",
+      "name": "Qiao He",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cuhk",
+          "department": "Zhizhen School of Interdisciplinary Mathematical Sciences",
+          "title": "Assistant Professor",
+          "url": "https://qiaohe-math.github.io/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://qiaohe-math.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://qiaohe-math.github.io/papers/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry, particularly Shimura varieties and arithmetic cycles",
+          "url": "https://qiaohe-math.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "zhiyu-zhang",
+      "name": "Zhiyu Zhang",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cuhk",
+          "department": "Zhizhen School of Interdisciplinary Mathematical Sciences",
+          "title": "Associate Professor",
+          "url": "https://research.cuhk.edu.hk/en/persons/zhiyu-zhang/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://stanford.edu/~zyuzhang/CV2026.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry, especially Shimura varieties and arithmetic cycles",
+          "url": "https://stanford.edu/~zyuzhang/CV2026.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ziquan-yang",
+      "name": "Ziquan Yang",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "cuhk",
+          "department": "Department of Mathematics",
+          "title": "Chiu Chin Yin Assistant Professor of Mathematics",
+          "url": "https://www.cpr.cuhk.edu.hk/en/expert/yang-ziquan/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/zqyang",
+      "homepageStatus": null,
+      "cvUrl": "https://drive.google.com/file/d/18cn4f90m_fMdEOhCh9hgSZda59v7ZVRD/view?usp=sharing",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and arithmetic geometry, especially hyperkähler varieties, Hodge and Tate conjectures and Shimura varieties",
+          "url": "https://sites.google.com/view/zqyang"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -43794,6 +44017,86 @@
       "recordStatus": "directory"
     },
     {
+      "id": "chun-yin-hui",
+      "name": "Chun Yin HUI",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "hku",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.scifac.hku.hk/people/hui-chun-yin",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://hkumath.hku.hk/MathWWW/people.php?faculty.chhui",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry and algebraic number theory",
+          "url": "https://hkumath.hku.hk/web/research/number-theory.php"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "jiang-hua-lu",
+      "name": "Jiang-Hua LU",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "hku",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://www.scifac.hku.hk/people/lu-jianghua",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "Differential geometry, Poisson geometry and symplectic geometry"
+      ],
+      "homepage": "https://hkumath.hku.hk/~jhlu/",
+      "homepageStatus": null,
+      "cvUrl": "https://hkumath.hku.hk/~jhlu/resume-lu.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, Poisson geometry and symplectic geometry",
+          "url": "https://hub.hku.hk/cris/rp/rp00753"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ngaiming-mok",
       "name": "Ngaiming MOK",
       "aliases": [],
@@ -43831,6 +44134,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "xuhua-he",
+      "name": "Xuhua HE",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "hku",
+          "department": "Department of Mathematics",
+          "title": "Chair Professor of Mathematics",
+          "url": "https://www.scifac.hku.hk/people/he-xuhua",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://hkumath.hku.hk/~xuhuahe/",
+      "homepageStatus": null,
+      "cvUrl": "https://hkumath.hku.hk/~xuhuahe/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, with a focus on arithmetic geometry, flag varieties and algebraic groups",
+          "url": "https://hkumath.hku.hk/~xuhuahe/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -43875,17 +44217,57 @@
       "recordStatus": "directory"
     },
     {
+      "id": "huailiang-chang",
+      "name": "Huailiang Chang",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "hkust",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/mahlchang/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://www.math.hkust.edu.hk/~mahlchang/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry, including enumerative geometry and string theory",
+          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/mahlchang/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "qingyuan-jiang",
       "name": "Qingyuan JIANG",
       "aliases": [],
       "affiliations": [
         {
           "schoolId": "hkust",
-          "department": "数学系",
+          "department": "Department of Mathematics",
           "title": "Assistant Professor",
-          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/jiangqy",
+          "url": "https://facultyprofiles.hkust.edu.hk/profiles.php?profile=qingyuan-jiang-jiangqy",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
@@ -43906,11 +44288,11 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Algebraic Geometry, Derived Algebraic Geometry, Derived Categories, Chow Theory, Quot Schemes, Donaldson-Thomas theory, Geometric Representation Theory",
-          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/jiangqy"
+          "text": "Algebraic geometry, derived algebraic geometry and geometric representation theory",
+          "url": "https://sites.google.com/view/qyjiang/research"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -43920,26 +44302,23 @@
       "affiliations": [
         {
           "schoolId": "hkust",
-          "department": "数学系",
+          "department": "Department of Mathematics",
           "title": "Assistant Professor",
-          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/maqho",
+          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/maqho/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
         "algebraic"
       ],
       "tags": [
-        "Representation Theory",
-        "Algebraic Geometry",
-        "Hecke Algebras and Quantum Groups",
-        "Topology"
+        "Algebraic geometry and representation theory"
       ],
       "homepage": "https://quocho.com/",
       "homepageStatus": null,
       "cvUrl": "https://quocho.com/assets/cv-ho.pdf",
-      "cvType": null,
+      "cvType": "pdf",
       "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
@@ -43950,11 +44329,11 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Representation Theory; Algebraic Geometry; Hecke Algebras and Quantum Groups; Topology",
-          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/maqho"
+          "text": "Algebraic geometry and representation theory",
+          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/maqho/"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -44005,11 +44384,11 @@
       "affiliations": [
         {
           "schoolId": "hkust",
-          "department": "数学系",
-          "title": "Associate Professor / UG Programs Coordinator",
-          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/mafong",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/mafong/",
           "type": "primary",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
       "fields": [
@@ -44017,11 +44396,11 @@
         "differential"
       ],
       "tags": [],
-      "homepage": "https://www.math.hkust.edu.hk/~mafong",
+      "homepage": "https://frederickfong.notion.site/",
       "homepageStatus": null,
-      "cvUrl": null,
-      "cvType": null,
-      "cvStatus": "独立 CV 待核对。",
+      "cvUrl": "https://www.math.hkust.edu.hk/~mafong/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
       "publicationsUrl": null,
       "publicationCounts": [],
       "opportunities": [],
@@ -44031,11 +44410,11 @@
       "papers": [],
       "directoryEvidence": [
         {
-          "text": "Differential Geometry, Geometric Analysis, Geometric Flows, Complex Geometry",
-          "url": "https://www.math.hkust.edu.hk/people/faculty/profile/mafong"
+          "text": "Differential geometry, complex geometry, geometric analysis and geometric flows",
+          "url": "https://www.math.hkust.edu.hk/~mafong/cv.pdf"
         }
       ],
-      "checkedAt": "2026-11-23",
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -64680,6 +65059,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "yusuf-bars-kartal",
+      "name": "Yusuf Barış Kartal",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nus",
+          "department": "Department of Mathematics",
+          "title": "Assistant Professor (NUS Presidential Young Professor)",
+          "url": "https://www.math.nus.edu.sg/people/regular-faculty/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://ybkartal.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://ybkartal.github.io/cv-general.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, especially symplectic geometry, Floer theory and homological mirror symmetry",
+          "url": "https://ybkartal.github.io/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
