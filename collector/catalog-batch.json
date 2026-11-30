@@ -1546,9 +1546,13 @@
     },
     {
       "id": "ut-austin",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/5 个登记来源，34 条任职或方向待核。 已收录 7 位学者，个人主页 4、CV 2、指标 0。 已逐页读取公开目录的正式教师两类筛选结果，覆盖全部 10 页、98 条带公开职级的记录。按页面显示保留荣休身份。笼统方向标签仍待核。 已用可读取的官方个人页校验若干职级和子方向。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/7 个登记来源，33 条任职或方向待核。 已收录 8 位学者，个人主页 4、CV 2、指标 0。 已逐页读取公开目录的正式教师两类筛选结果，覆盖全部 10 页、98 条带公开职级的记录。按页面显示保留荣休身份。笼统方向标签仍待核。 已用可读取的官方个人页校验若干职级和子方向。 交叉正式教师与几何、代数专题，沿用现任名录结果。Emeritus 分栏中明确已荣休的 Caffarelli 与 Allcock 有具名出处。",
       "rosterLinks": [
+        [
+          "Mathematics · Algebra",
+          "https://math.utexas.edu/research/algebra"
+        ],
         [
           "数学系 Algebra",
           "https://math.utexas.edu/research/algebra"
@@ -1568,6 +1572,10 @@
         [
           "数学系研究方向",
           "https://math.utexas.edu/research"
+        ],
+        [
+          "Mathematics · Geometry",
+          "https://math.utexas.edu/research/geometry"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -1658,9 +1666,17 @@
     },
     {
       "id": "berkeley",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，12 条任职或方向待核。 已收录 8 位学者，个人主页 2、CV 1、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/4 个登记来源，6 条任职或方向待核。 已收录 14 位学者，个人主页 4、CV 2、指标 0。 核数学系教师、代数及几何拓扑，兼读校方人员角色。Shende 本人注明仍保留 Berkeley 副教授、目前休假。",
       "rosterLinks": [
+        [
+          "Mathematics · Algebra academic group",
+          "https://math.berkeley.edu/research/areas/algebra"
+        ],
+        [
+          "Mathematics · Geometry and Topology current roster",
+          "https://math.berkeley.edu/research/areas/geometry-topology"
+        ],
         [
           "数学系 Geometry/Topology",
           "https://math.berkeley.edu/research/areas/geometry-topology"
@@ -1994,8 +2010,8 @@
     },
     {
       "id": "geneva",
-      "coverage": "sample",
-      "coverageNote": "已解析 12/26 个登记来源，83 条任职或方向待核。 已收录 10 位学者，个人主页 10、CV 7、指标 0。 数学组索引核对 25 当前具名、7 荣誉和 16 历史条目。热带几何组单独核 1 现任、19 前成员和 5 名已毕业博士，旧分组与 Roma Tor Vergata、图卢兹 CNRS、Tübingen 和 Sorbonne 现职交叉。理论物理完整通讯录英法一致共 56 人，46 人有具名职位说明。另核 Cosmology 27 人、Sonner 组、GWSC 和跨院 G·IST。逐页读取 SwissMAP 当前综合 19 页 223 项，其中 69 项以 UNIGE 署名，并核 6 页教授、2 页高级科研、6 页博士后和 7 页博士生。英法数学总名录及部分个人页直访为安全验证页，保留可读公开索引、项目档、大学当期教学和任职档。若干当前合约、跨院名录和数学总表仍待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 12/26 个登记来源，83 条任职或方向待核。 已收录 10 位学者，个人主页 10、CV 7、指标 0。 数学组索引核对 25 当前具名、7 荣誉和 16 历史条目。热带几何组单独核 1 现任、19 前成员和 5 名已毕业博士，旧分组与 Roma Tor Vergata、图卢兹 CNRS、Tübingen 和 Sorbonne 现职交叉。理论物理完整通讯录英法一致共 56 人，46 人有具名职位说明。另核 Cosmology 27 人、Sonner 组、GWSC 和跨院 G·IST。逐页读取 SwissMAP 当前综合 19 页 223 项，其中 69 项以 UNIGE 署名，并核 6 页教授、2 页高级科研、6 页博士后和 7 页博士生。英法数学总名录及部分个人页直访为安全验证页，保留可读公开索引、项目档、大学当期教学和任职档。若干当前合约、跨院名录和数学总表仍待核。 沿用已经核过的数学三部门、研究组总索引和热带几何具名档。",
       "rosterLinks": [
         [
           "Mathematics · Algèbre et Géométrie",
@@ -2518,8 +2534,8 @@
     },
     {
       "id": "vienna",
-      "coverage": "sample",
-      "coverageNote": "已解析 20/51 个登记来源，202 条任职或方向待核。 已收录 11 位学者，个人主页 10、CV 5、指标 2。 数学学院英文 405 具名员工及德文镜像。数学三方向总页七个分组，另核代数、应用 PDE、计算与数据、动力系统等方向。几何 PDE 独立现任分册含 3 常任、2 PI、4 博士后、2 博士前、3 访问。复分析组织另分常任、访问、博士前后和离任。FWF Einstein 几何团队、ESI、WPI 四类成员、数学物理以及 VSM 与 TU Wien 联合结构分别查阅。u:cris 组织 Persons 403，动态 u:find 静态仅有壳，旧 staff 404，改读现行学院名单及个别 u:cris。部分科研人员合同、跨院成员和其余方向待对账。",
+      "coverage": "overview",
+      "coverageNote": "已解析 20/51 个登记来源，202 条任职或方向待核。 已收录 11 位学者，个人主页 10、CV 5、指标 2。 数学学院英文 405 具名员工及德文镜像。数学三方向总页七个分组，另核代数、应用 PDE、计算与数据、动力系统等方向。几何 PDE 独立现任分册含 3 常任、2 PI、4 博士后、2 博士前、3 访问。复分析组织另分常任、访问、博士前后和离任。FWF Einstein 几何团队、ESI、WPI 四类成员、数学物理以及 VSM 与 TU Wien 联合结构分别查阅。u:cris 组织 Persons 403，动态 u:find 静态仅有壳，旧 staff 404，改读现行学院名单及个别 u:cris。部分科研人员合同、跨院成员和其余方向待对账。 沿用数学学院主要名册、代数、分析与几何结构、几何 PDE 和复分析组。",
       "rosterLinks": [
         [
           "Faculty of Mathematics · Academic staff",
@@ -4010,9 +4026,13 @@
     },
     {
       "id": "michigan",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/3 个登记来源，39 条任职或方向待核。 已收录 8 位学者，个人主页 7、CV 5、指标 1。 已解析官方 Tenured, Tenure Track 页面及代数、代数几何分类页。研究方向混合标签、短期任职及其他院系待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/4 个登记来源，34 条任职或方向待核。 已收录 13 位学者，个人主页 12、CV 9、指标 1。 已解析官方 Tenured, Tenure Track 页面及代数、代数几何分类页。研究方向混合标签、短期任职及其他院系待核。 核数学教师、代数与代数几何、几何及拓扑。Wei Ho 的 Michigan 教职按本人注明为休假；Princeton 科研与教学身份另有原记录。",
       "rosterLinks": [
+        [
+          "Mathematics · Geometry & Topology research group",
+          "https://lsa.umich.edu/math/research/topology.html"
+        ],
         [
           "数学系 People",
           "https://lsa.umich.edu/math/people.html"
@@ -4302,9 +4322,13 @@
     },
     {
       "id": "washington",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，11 条任职或方向待核。 已收录 10 位学者，个人主页 8、CV 2、指标 1。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/2 个登记来源，8 条任职或方向待核。 已收录 13 位学者，个人主页 11、CV 3、指标 1。 用数学教职和公开逐方向人员表核对代数、微分、复几何，联属、荣休及短期 Acting 职位按校方显示。",
       "rosterLinks": [
+        [
+          "Mathematics · Faculty Research Interests",
+          "https://math.washington.edu/research-fields"
+        ],
         [
           "数学系 Faculty",
           "https://math.washington.edu/people/faculty"
@@ -4918,8 +4942,8 @@
     },
     {
       "id": "johns-hopkins",
-      "coverage": "sample",
-      "coverageNote": "已解析 23/44 个登记来源，140 条任职或方向待核。 已逐条核对 Data Science and AI Institute · 2026–27 Postdoctoral Research Fellows、数学系 · Faculty、Associated Faculty、Postdoctoral Fellows 和 Emeriti。 已收录 8 位学者，个人主页 7、CV 7、指标 6。 读完数学系 50 张和应用数学与统计系常规 50、次聘与研究兼职 31、博士后 15 张卡片。交叉查看 MINDS 常任和 Research Faculty、AMS 研究分组与 DSAI 新任名单。补记不变量理论、黎曼优化、形状统计和计算几何的交叉人员。 MINDS 另核录常规 40、科研 5、Fellows 4、博士后 2 位，分辨旧校名和现任。DSAI 巡查了 22 位新聘公告及其分页目录，截至本批完整分页人员仍需复核。 续核 DSAI 目录第 1–15 页 180 张具名卡。截至本次校方目录报告 24 页 280 条，公开命令行入口返回 HTTP 403，公开网页索引第 16–24 页也无法读取；剩余 100 条成员卡未查全。补查 DSAI 2026–27 在岗博士后 5 人、关联中心总表、物理的宇宙学与引力 15 人及理论粒子 7 人。确认 Bah、Berti 和 Carroll 的交叉方向。Chi Li 的 2026-08-12 CV 同时列 Rutgers Professor 和 JHU Research Professor；保留已证双任职。复核八位已入库学者的公开 CV、论文书目和引用归属，有访问失败和同名混入的字段保留逐人记录。",
+      "coverage": "overview",
+      "coverageNote": "已解析 23/45 个登记来源，140 条任职或方向待核。 已逐条核对 Data Science and AI Institute · 2026–27 Postdoctoral Research Fellows、数学系 · Faculty、Associated Faculty、Postdoctoral Fellows 和 Emeriti。 已收录 8 位学者，个人主页 7、CV 7、指标 6。 读完数学系 50 张和应用数学与统计系常规 50、次聘与研究兼职 31、博士后 15 张卡片。交叉查看 MINDS 常任和 Research Faculty、AMS 研究分组与 DSAI 新任名单。补记不变量理论、黎曼优化、形状统计和计算几何的交叉人员。 MINDS 另核录常规 40、科研 5、Fellows 4、博士后 2 位，分辨旧校名和现任。DSAI 巡查了 22 位新聘公告及其分页目录，截至本批完整分页人员仍需复核。 续核 DSAI 目录第 1–15 页 180 张具名卡。截至本次校方目录报告 24 页 280 条，公开命令行入口返回 HTTP 403，公开网页索引第 16–24 页也无法读取；剩余 100 条成员卡未查全。补查 DSAI 2026–27 在岗博士后 5 人、关联中心总表、物理的宇宙学与引力 15 人及理论粒子 7 人。确认 Bah、Berti 和 Carroll 的交叉方向。Chi Li 的 2026-08-12 CV 同时列 Rutgers Professor 和 JHU Research Professor；保留已证双任职。复核八位已入库学者的公开 CV、论文书目和引用归属，有访问失败和同名混入的字段保留逐人记录。 沿用数学和应用数学主要人员对账，交叉研究生的方向介绍。Chi Li 的已核跨校档案沿用。",
       "rosterLinks": [
         [
           "Applied Mathematics and Statistics · Secondary Appointments and Research and Adjunct Faculty",
@@ -5060,6 +5084,10 @@
         [
           "Data Science and AI Institute · 22 New Faculty",
           "https://ai.jhu.edu/news/data-science-and-ai-institute-announces-22-new-faculty/"
+        ],
+        [
+          "Mathematics · Graduate research areas",
+          "https://mathematics.jhu.edu/graduate/"
         ],
         [
           "Mathematical Institute for Data Science · Faculty",
@@ -6214,8 +6242,8 @@
     },
     {
       "id": "upenn",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/31 个登记来源，1 条任职或方向待核。 已收录 16 位学者，个人主页 14、CV 10、指标 11。 数学 Standing Faculty 40 条，总表 144 条，联聘 11 条，讲师与博士后 16 条。专门访客、研究生页返回 504，用总表和具名档补证。核对官方 2026 毕业典礼荣休段和校董档。Dennis DeTurck 已有即将退休公告，仍缺生效日期。物理现任 46、联属 5、荣休 13、研究员 6、博士后 30、博士生 122、访问 28、讲师 5、历史纪念 7。粒子宇宙学中心总表七页 69 位，理论 12、实验 14、博士后 12、学生 28、访问 3，均核至末页。核对 AMCS 98 卡、CIS 120 卡、图形及 PSL。以具名主聘区分数学联聘与访客，一人一档。新增跨院 F-theory、软物质几何及几何建模。论文和引用分开复核，预印本重收、同名和拆档记录在复核表。独立纯数研究组入口返回 504，数学访问和博士后研究方向仍有公开资料缺口。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/31 个登记来源，1 条任职或方向待核。 已收录 16 位学者，个人主页 14、CV 10、指标 11。 数学 Standing Faculty 40 条，总表 144 条，联聘 11 条，讲师与博士后 16 条。专门访客、研究生页返回 504，用总表和具名档补证。核对官方 2026 毕业典礼荣休段和校董档。Dennis DeTurck 已有即将退休公告，仍缺生效日期。物理现任 46、联属 5、荣休 13、研究员 6、博士后 30、博士生 122、访问 28、讲师 5、历史纪念 7。粒子宇宙学中心总表七页 69 位，理论 12、实验 14、博士后 12、学生 28、访问 3，均核至末页。核对 AMCS 98 卡、CIS 120 卡、图形及 PSL。以具名主聘区分数学联聘与访客，一人一档。新增跨院 F-theory、软物质几何及几何建模。论文和引用分开复核，预印本重收、同名和拆档记录在复核表。独立纯数研究组入口返回 504，数学访问和博士后研究方向仍有公开资料缺口。 沿用数学在任、系总表、联聘和应用数学中的具名方向。研究方向的独立组页访问受限，相关出处及个别退休时间待核保留。",
       "rosterLinks": [
         [
           "Applied Mathematics and Computational Science · Faculty",
@@ -6554,8 +6582,8 @@
     },
     {
       "id": "tum",
-      "coverage": "sample",
-      "coverageNote": "已解析 12/32 个登记来源，180 条任职或方向待核。 已收录 6 位学者，个人主页 6、CV 6、指标 2。 数学系分栏有 44 教授、2 兼职、8 荣休、2 荣休兼职，另有 160 学术人员。英文代数组当前 23、历史 35，德文当前另增两人。核查离散微分几何、可视化、拓扑、应用计算拓扑、数学分析与 PDE、量子几何和跨院三类项目。联合 LMU–TUM 数学页 30、物理页 41，理论粒子物理 7 组入口，IAS 访问页仅见 2019 年度 28 人。FIS 直访及英德末页 403，公开索引只能核首屏 50/63。111 份校园动态卡静态响应为加载占位，另有 3 条无链接。交叉核实 Alim 双聘、Marveggio 2026-10 代理教授、Cicalese 离任、Szewieczek 当前在 Innsbruck，以及 Steinmeier 2025 学位。部分合约、人员方向和跨单位组别仍在核对。",
+      "coverage": "overview",
+      "coverageNote": "已解析 12/32 个登记来源，180 条任职或方向待核。 已收录 6 位学者，个人主页 6、CV 6、指标 2。 数学系分栏有 44 教授、2 兼职、8 荣休、2 荣休兼职，另有 160 学术人员。英文代数组当前 23、历史 35，德文当前另增两人。核查离散微分几何、可视化、拓扑、应用计算拓扑、数学分析与 PDE、量子几何和跨院三类项目。联合 LMU–TUM 数学页 30、物理页 41，理论粒子物理 7 组入口，IAS 访问页仅见 2019 年度 28 人。FIS 直访及英德末页 403，公开索引只能核首屏 50/63。111 份校园动态卡静态响应为加载占位，另有 3 条无链接。交叉核实 Alim 双聘、Marveggio 2026-10 代理教授、Cicalese 离任、Szewieczek 当前在 Innsbruck，以及 Steinmeier 2025 学位。部分合约、人员方向和跨单位组别仍在核对。 沿用数学教授名单和代数、离散微分几何、几何可视化公开分组，继续保留原人事疑点。",
       "rosterLinks": [
         [
           "Analysis and PDE",
@@ -7318,8 +7346,8 @@
     },
     {
       "id": "rudn",
-      "coverage": "sample",
-      "coverageNote": "已解析 9/43 个登记来源，132 条任职或方向待核。 已收录 7 位学者，个人主页 3、CV 2、指标 5。 核对 RUDN 俄语数理学院、尼科尔斯基研究所及其子单位人员、微分方程组在任与历史名单、引力中心和工程学院曲面部门。法定教育 11 个项目目录共有 147 位去重的具名师资，补证 Krasnov、Bolokhov 和 Rynkovskaya 等人的职级。俄文 FizMat 员工筛选与部分部门总数仍有缺项，研究岗与名册未列人员的当前职级或研究方向需逐项补证。学校人员卡明确校内 Stepanov 为光谱，和比萨／HSE 度量几何学者同名。引力中心旧卡中 Kassandrov 已由校刊纪念确认去世；Bronnikov 与 Ivashchuk 仍有研究联属，外部同时任职及校方历史聘期分别记录。Ivanov 与 Krasnov 的 OpenAlex 档案有跨人合并和重复版本，分别用同刊全索引及 Math-Net.Ru 完整科研论文栏回退。",
+      "coverage": "overview",
+      "coverageNote": "已解析 9/43 个登记来源，132 条任职或方向待核。 已收录 7 位学者，个人主页 3、CV 2、指标 5。 核对 RUDN 俄语数理学院、尼科尔斯基研究所及其子单位人员、微分方程组在任与历史名单、引力中心和工程学院曲面部门。法定教育 11 个项目目录共有 147 位去重的具名师资，补证 Krasnov、Bolokhov 和 Rynkovskaya 等人的职级。俄文 FizMat 员工筛选与部分部门总数仍有缺项，研究岗与名册未列人员的当前职级或研究方向需逐项补证。学校人员卡明确校内 Stepanov 为光谱，和比萨／HSE 度量几何学者同名。引力中心旧卡中 Kassandrov 已由校刊纪念确认去世；Bronnikov 与 Ivashchuk 仍有研究联属，外部同时任职及校方历史聘期分别记录。Ivanov 与 Krasnov 的 OpenAlex 档案有跨人合并和重复版本，分别用同刊全索引及 Math-Net.Ru 完整科研论文栏回退。 沿用法定数学师资、主要数学研究所及研究中心公开名单和方向交叉。",
       "rosterLinks": [
         [
           "FizMat · Учёные",
@@ -8462,8 +8490,8 @@
     },
     {
       "id": "hu-berlin",
-      "coverage": "sample",
-      "coverageNote": "已解析 4/11 个登记来源，10 条任职或方向待核。 已收录 10 位学者，个人主页 10、CV 4、指标 9。 AGNES 全表读取 431 个具名行，其中 417 个去重且可提取完整 ID。教学索引有历史条目且缺部分当期教席，作为补证。另核 MATH+ 数学分栏、2026–27 课程、数学研究报告、RTG 2965 的 HU 分栏、KMPB 和 RTG 2575 人员组。Schüth、Wendl、Walpuski、Mohnke 的几何教学和研究分别核实。Thomas Krämer 现为 Hamburg 教授，Floccari 于 2025-10 起在本校为博士后，Bakker 现属 UIC。院系主站德英目录和物理总入口遇 Anubis，现行各职类另用具名档补查。RTG 中部分联属成员的聘期和研究待核，CS／交叉课题组和正式学术任职的整体范围仍需补证。",
+      "coverage": "overview",
+      "coverageNote": "已解析 4/11 个登记来源，10 条任职或方向待核。 已收录 10 位学者，个人主页 10、CV 4、指标 9。 AGNES 全表读取 431 个具名行，其中 417 个去重且可提取完整 ID。教学索引有历史条目且缺部分当期教席，作为补证。另核 MATH+ 数学分栏、2026–27 课程、数学研究报告、RTG 2965 的 HU 分栏、KMPB 和 RTG 2575 人员组。Schüth、Wendl、Walpuski、Mohnke 的几何教学和研究分别核实。Thomas Krämer 现为 Hamburg 教授，Floccari 于 2025-10 起在本校为博士后，Bakker 现属 UIC。院系主站德英目录和物理总入口遇 Anubis，现行各职类另用具名档补查。RTG 中部分联属成员的聘期和研究待核，CS／交叉课题组和正式学术任职的整体范围仍需补证。 沿用数学人员、专门研究任职和当年几何教学资料复核。",
       "rosterLinks": [
         [
           "AGNES · Mathematics personnel index",
@@ -9242,8 +9270,8 @@
     },
     {
       "id": "iit-kharagpur",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/8 个登记来源，2 条任职或方向待核。 已收录 13 位学者，个人主页 6、CV 6、指标 0。 已查院系 Faculty 入口、官方科研概况、继续教育项目与院系内部实验室。科研概况列 37 名教师但未具名，实验室名单仅覆盖该组，两条线索均无法覆盖院系全量方向。已核对一位代数几何研究者。 2026-11-29 通过本校个人档案的 Faculty 侧栏补出数学 40 人及物理 47 人两份具名完整索引，补入已确认的代数簇、拟复结构、极小曲面、Poisson 几何和相对论曲率方向。数学、物理、CSE、机械工程总入口的命令行 HTTPS 连接失败，官方索引中的部分单人档仍可读。当前仍需核对部分个人研究、计算／工程方向，以及理论研究中心 26 位联属名册（中心入口超时）；保留校级待核。 Swanand Ravindra Khare 的矩阵流形数值优化和代数几何研讨班需要进一步区分独立几何研究与常规工具。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/8 个登记来源，2 条任职或方向待核。 已收录 13 位学者，个人主页 6、CV 6、指标 0。 已查院系 Faculty 入口、官方科研概况、继续教育项目与院系内部实验室。科研概况列 37 名教师但未具名，实验室名单仅覆盖该组，两条线索均无法覆盖院系全量方向。已核对一位代数几何研究者。 2026-11-29 通过本校个人档案的 Faculty 侧栏补出数学 40 人及物理 47 人两份具名完整索引，补入已确认的代数簇、拟复结构、极小曲面、Poisson 几何和相对论曲率方向。数学、物理、CSE、机械工程总入口的命令行 HTTPS 连接失败，官方索引中的部分单人档仍可读。当前仍需核对部分个人研究、计算／工程方向，以及理论研究中心 26 位联属名册（中心入口超时）；保留校级待核。 Swanand Ravindra Khare 的矩阵流形数值优化和代数几何研讨班需要进一步区分独立几何研究与常规工具。 沿用数学系个人档案中的 40 个具名师资及直接相关的理论研究与代数几何入口。校级目录 HTTP 受限仍保留。",
       "rosterLinks": [
         [
           "Department of Mathematics · Faculty & areas of research",
@@ -11326,8 +11354,8 @@
     },
     {
       "id": "heriot-watt",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/10 个登记来源，18 条任职或方向待核。 已收录 8 位学者，个人主页 6、CV 3、指标 3。 沿用已有科研门户数学索引，再核 Structure and Symmetry 17 卡、Analysis and Probability 15 卡、Applied and Computational Mathematics 14 卡，以及 AGT、Mathematical Physics、AGQ 联合导师与博士生和 Tait 旧名册。以当期任职档区别联合组、导师与教授，校际正式联聘保留单一学者 ID。校方科研门户数学直连和前三个分页均返回 403，英国 staff 动态入口只返回页壳，还须核对可见索引缺页、荣休与访问名单、Dubai 和 Malaysia 人员及校际研究中心的完整当期覆盖。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/10 个登记来源，18 条任职或方向待核。 已收录 8 位学者，个人主页 6、CV 3、指标 3。 沿用已有科研门户数学索引，再核 Structure and Symmetry 17 卡、Analysis and Probability 15 卡、Applied and Computational Mathematics 14 卡，以及 AGT、Mathematical Physics、AGQ 联合导师与博士生和 Tait 旧名册。以当期任职档区别联合组、导师与教授，校际正式联聘保留单一学者 ID。校方科研门户数学直连和前三个分页均返回 403，英国 staff 动态入口只返回页壳，还须核对可见索引缺页、荣休与访问名单、Dubai 和 Malaysia 人员及校际研究中心的完整当期覆盖。 沿用数学主目录、Structure and Symmetry、Analysis and Probability 及相关几何交叉研究。",
       "rosterLinks": [
         [
           "Edinburgh Mathematical Physics Group · Staff",
@@ -12086,8 +12114,8 @@
     },
     {
       "id": "ohio-state",
-      "coverage": "sample",
-      "coverageNote": "已解析 23/25 个登记来源，13 条任职或方向待核。 已收录 16 位学者，个人主页 14、CV 3、指标 0。 读取官网 9 个任职分栏，共 398 张卡片，包括 1 位 Chair、80 位 Faculty、31 科研／访问、7 联属、57 荣休、34 讲师、25 职员、145 研究生、18 学生助理。另读取涉及三个方向的 7 个学术分组筛选，组内研究专长及各校区继续逐项核。 同名逐项对读官网研究总表，确认 78 位具名专长和任职配对；特别补查 Mansfield 代数几何学者。 已逐条比对 5 个官方校区筛选 Columbus 357, Lima 3, Mansfield 5, Marion 12, Newark 8。校区标签有多选，未标校区的人员沿用总目录。",
+      "coverage": "overview",
+      "coverageNote": "已解析 23/25 个登记来源，13 条任职或方向待核。 已收录 16 位学者，个人主页 14、CV 3、指标 0。 读取官网 9 个任职分栏，共 398 张卡片，包括 1 位 Chair、80 位 Faculty、31 科研／访问、7 联属、57 荣休、34 讲师、25 职员、145 研究生、18 学生助理。另读取涉及三个方向的 7 个学术分组筛选，组内研究专长及各校区继续逐项核。 同名逐项对读官网研究总表，确认 78 位具名专长和任职配对；特别补查 Mansfield 代数几何学者。 已逐条比对 5 个官方校区筛选 Columbus 357, Lima 3, Mansfield 5, Marion 12, Newark 8。校区标签有多选，未标校区的人员沿用总目录。 沿用正式数学教师和三学科方向组及具名研究陈述，跨校园涉及数学的正式任职已有原始档。",
       "rosterLinks": [
         [
           "RTG Arithmetic, Combinatorics and Topology of Algebraic Varieties",
@@ -12722,8 +12750,8 @@
     },
     {
       "id": "glasgow",
-      "coverage": "sample",
-      "coverageNote": "已解析 15/25 个登记来源，26 条任职或方向待核。 已收录 10 位学者，个人主页 8、CV 2、指标 9。 官方数学与统计学院按职务分五栏，共 328 项（学术研究教学 121、助教 84、行政支持 17、联属 16、荣誉和访问 90）。读取数学九个专题组的内嵌名册及 Core Structures 具名研究描述，重复任职与个人方向仍需核实。 对照官方岗位说明和研究生奖学金分栏，将具名 Graduate Teaching Assistant、Teaching Assistant 和 MacLaurin Scholar 的记录归入教学支持或博士生角色。其余学术和关联专长继续逐名核实。 本批逐人重查 66 条具名入口中的 65 份可读档案。复核辛消解、Frobenius 几何、特征簇、相关拓扑，以及统计与教学岗位。仍有个别档案无公开具体方向。",
+      "coverage": "overview",
+      "coverageNote": "已解析 15/25 个登记来源，26 条任职或方向待核。 已收录 10 位学者，个人主页 8、CV 2、指标 9。 官方数学与统计学院按职务分五栏，共 328 项（学术研究教学 121、助教 84、行政支持 17、联属 16、荣誉和访问 90）。读取数学九个专题组的内嵌名册及 Core Structures 具名研究描述，重复任职与个人方向仍需核实。 对照官方岗位说明和研究生奖学金分栏，将具名 Graduate Teaching Assistant、Teaching Assistant 和 MacLaurin Scholar 的记录归入教学支持或博士生角色。其余学术和关联专长继续逐名核实。 本批逐人重查 66 条具名入口中的 65 份可读档案。复核辛消解、Frobenius 几何、特征簇、相关拓扑，以及统计与教学岗位。仍有个别档案无公开具体方向。 沿用学校在任教研名册和代数几何、几何拓扑分组，助教、荣誉、访客按原名册。",
       "rosterLinks": [
         [
           "Mathematical Physics · Frobenius structures and geometric invariants",
@@ -17977,6 +18005,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alexander-givental",
+      "name": "Alexander Givental",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "berkeley",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.berkeley.edu/people/faculty/alexander-givental",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "现有链接由不同学者共用，未核实到独立个人主页。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and algebraic geometry, symplectic geometry, Gromov–Witten theory and mirror symmetry",
+          "url": "https://math.berkeley.edu/people?dept=Geometry%2FTopology&role%5B0%5D=33&topics=All"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "ben-davison",
       "name": "Ben Davison",
       "aliases": [],
@@ -18071,6 +18139,46 @@
       "recordStatus": "directory"
     },
     {
+      "id": "david-nadler",
+      "name": "David Nadler",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "berkeley",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.berkeley.edu/people/faculty/david-nadler",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://math.berkeley.edu/~nadler/",
+      "homepageStatus": null,
+      "cvUrl": "https://math.berkeley.edu/~nadler/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and algebraic geometry, symplectic geometry, toric geometry and geometric representation theory",
+          "url": "https://math.berkeley.edu/~nadler/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "john-lott",
       "name": "John Lott",
       "aliases": [],
@@ -18115,6 +18223,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "katrin-wehrheim",
+      "name": "Katrin Wehrheim",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "berkeley",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor",
+          "url": "https://math.berkeley.edu/people/faculty/katrin-wehrheim",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "现有链接由不同学者共用，未核实到独立个人主页。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic geometry, gauge theory and geometric analysis",
+          "url": "https://math.berkeley.edu/sites/default/files/bulk_7/Newsletter2013.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -18220,6 +18367,85 @@
       "recordStatus": "directory"
     },
     {
+      "id": "michael-hutchings",
+      "name": "Michael Hutchings",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "berkeley",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.berkeley.edu/people/faculty/michael-hutchings",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "现有链接由不同学者共用，未核实到独立个人主页。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic and contact geometry, and embedded contact homology",
+          "url": "https://math.berkeley.edu/people?dept=Geometry%2FTopology&role%5B0%5D=33&topics=All"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "mina-aganagic",
+      "name": "Mina Aganagic",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "berkeley",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.berkeley.edu/people/faculty/mina-aganagic",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": "现有链接由不同学者共用，未核实到独立个人主页。",
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry and complex geometry, enumerative geometry, mirror symmetry and Calabi–Yau varieties",
+          "url": "https://math.berkeley.edu/people/faculty/mina-aganagic"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "richard-bamler",
       "name": "Richard Bamler",
       "aliases": [],
@@ -18315,6 +18541,46 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "vivek-shende",
+      "name": "Vivek Shende",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "berkeley",
+          "department": "Department of Mathematics",
+          "title": "Associate Professor (on leave)",
+          "url": "https://math.berkeley.edu/people/faculty/shende",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://sites.google.com/view/vivek-shende/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and algebraic geometry, holomorphic curves, symplectic geometry and microlocal sheaf theory",
+          "url": "https://sites.google.com/view/vivek-shende/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -54274,6 +54540,85 @@
       "recordStatus": "directory"
     },
     {
+      "id": "alejandro-uribe",
+      "name": "Alejandro Uribe",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "michigan",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/uribe.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "http://www.math.lsa.umich.edu/~uribe/",
+      "homepageStatus": null,
+      "cvUrl": "https://prod.lsa.umich.edu/content/dam/michigan-lsa/people-update/cv/uribe-04242025-112304-vitaBrevisbiblioMarch25.pdf",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic geometry, geometric quantization and spectral geometry",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/uribe.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "alex-wright",
+      "name": "Alex Wright",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "michigan",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/alexmw.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "https://websites.umich.edu/~alexmw/",
+      "homepageStatus": null,
+      "cvUrl": "https://websites.umich.edu/~alexmw/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry and algebraic geometry, moduli spaces of Riemann surfaces, Teichmüller and flat geometry",
+          "url": "https://websites.umich.edu/~alexmw/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "alexander-perry",
       "name": "Alexander Perry",
       "aliases": [],
@@ -54507,6 +54852,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "lydia-bieri",
+      "name": "Lydia Bieri",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "michigan",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/lbieri.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://websites.umich.edu/~lbieri/",
+      "homepageStatus": null,
+      "cvUrl": "https://public.websites.umich.edu/~lbieri/CVLydiaBieri.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, geometric analysis, Lorentzian geometry and mathematical general relativity",
+          "url": "https://websites.umich.edu/~lbieri/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "mattias-jonsson",
       "name": "Mattias Jonsson",
       "aliases": [],
@@ -54611,6 +54995,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "richard-canary",
+      "name": "Richard Canary",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "michigan",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/canary.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://websites.umich.edu/~canary/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, hyperbolic three-manifolds, Kleinian groups and geometric structures",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/canary.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "sam-payne",
       "name": "Sam Payne",
       "aliases": [],
@@ -54658,6 +55081,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "wei-ho",
+      "name": "Wei Ho",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "michigan",
+          "department": "Department of Mathematics",
+          "title": "Professor (on leave)",
+          "url": "https://prod.lsa.umich.edu/math/people/faculty/wei-ho.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://websites.umich.edu/~weiho/",
+      "homepageStatus": null,
+      "cvUrl": "https://web.math.princeton.edu/~who/cv.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry, rational points and arithmetic invariant theory",
+          "url": "https://websites.umich.edu/~weiho/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -117801,6 +118263,45 @@
       "recordStatus": "directory"
     },
     {
+      "id": "timothy-perutz",
+      "name": "Timothy Perutz",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "ut-austin",
+          "department": "数学系",
+          "title": "Associate Professor",
+          "url": "https://math.utexas.edu/directory/timothy-perutz",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, symplectic topology, pseudo-holomorphic curves and mirror symmetry",
+          "url": "https://math.utexas.edu/directory/timothy-perutz"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "carel-faber",
       "name": "Carel Faber",
       "aliases": [
@@ -120652,6 +121153,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "bianca-viray",
+      "name": "Bianca Viray",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "washington",
+          "department": "Department of Mathematics",
+          "title": "Professor",
+          "url": "https://math.washington.edu/people/bianca-viray",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.math.washington.edu/~bviray/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.math.washington.edu/~bviray/bvirayCV.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Algebraic geometry, arithmetic geometry, rational points and algebraic cycles",
+          "url": "https://sites.math.washington.edu/~bviray/papers.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "cynthia-vinzant",
+      "name": "Cynthia Vinzant",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "washington",
+          "department": "Department of Mathematics",
+          "title": "Robert B. Warfield, Jr., Endowed Professor",
+          "url": "https://math.washington.edu/people/cynthia-vinzant",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [],
+      "homepage": "https://sites.math.washington.edu/~vinzant/research.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Real algebraic geometry, hyperbolic polynomials, determinantal representations and convex algebraic geometry",
+          "url": "https://sites.math.washington.edu/~vinzant/research.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "daniel-pollack",
       "name": "Daniel Pollack",
       "aliases": [],
@@ -121000,6 +121579,45 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "steffen-rohde",
+      "name": "Steffen Rohde",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "washington",
+          "department": "Department of Mathematics",
+          "title": "Professor; Nemerever Faculty Fellow",
+          "url": "https://math.washington.edu/people/steffen-rohde",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "complex"
+      ],
+      "tags": [],
+      "homepage": "http://sites.math.washington.edu/~rohde/index.html",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Complex geometry, conformal maps, geometric function theory and random conformal structures",
+          "url": "https://math.washington.edu/research-fields"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
