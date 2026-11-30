@@ -1690,9 +1690,13 @@
     },
     {
       "id": "kyoto",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/2 个登记来源，36 条任职或方向待核。 已收录 11 位学者，个人主页 3、CV 0、指标 2。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/3 个登记来源，36 条任职或方向待核。 已收录 11 位学者，个人主页 3、CV 0、指标 2。 沿用数学主系、RIMS、几何及代数领域具名方向与教职。此前提供的日本语姓名与个人角色延续使用。",
       "rosterLinks": [
+        [
+          "Department of Mathematics · Faculty and research fields",
+          "https://www.math.kyoto-u.ac.jp/en/people/faculty"
+        ],
         [
           "数学系 Faculty",
           "https://www.math.kyoto-u.ac.jp/ja/people/faculty"
@@ -3062,8 +3066,8 @@
     },
     {
       "id": "sjtu",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/6 个登记来源，3 条任职或方向待核。 已收录 5 位学者，个人主页 2、CV 0、指标 0。 已对照吴文俊数学中心的基础数学团队和职称可核的校级个人简介。研究中心的宽泛组标签、旧博士后目录和现行个人任职页分别登记，旧名单职级需复核。 已沿用吴文俊中心基础数学组并交叉致远学院具名教师与数学科学学院导师研究方向，补几何教师。学院级当前正式教师入口仍受限，校级教师主页检索页读取出现 DNS 错误；仍保留样本状态。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/7 个登记来源，3 条任职或方向待核。 已收录 6 位学者，个人主页 2、CV 0、指标 0。 已对照吴文俊数学中心的基础数学团队和职称可核的校级个人简介。研究中心的宽泛组标签、旧博士后目录和现行个人任职页分别登记，旧名单职级需复核。 已沿用吴文俊中心基础数学组并交叉致远学院具名教师与数学科学学院导师研究方向，补几何教师。学院级当前正式教师入口仍受限，校级教师主页检索页读取出现 DNS 错误；仍保留样本状态。 沿用吴文俊数学中心、致远学院并用可读的校级数学教师入口补现任。校级入口列有公开主页的 18 人，几何全体教研人员范围未公开完整；旧招生表不能确认现任职称。",
       "rosterLinks": [
         [
           "RESEARCH GROUPS - 高校国际化示范学院推进计划网站",
@@ -3072,6 +3076,10 @@
         [
           "数学科学学院 · 数学导师科研方向",
           "https://postd.sjtu.edu.cn/info/1068/1189_1.htm"
+        ],
+        [
+          "校级教师主页 · 数学科学学院",
+          "https://faculty.sjtu.edu.cn/xyjs_list.jsp?id=1774&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1001"
         ],
         [
           "吴文俊数学中心基础数学团队",
@@ -3374,8 +3382,8 @@
     },
     {
       "id": "zju",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/6 个登记来源，14 条任职或方向待核。 已收录 7 位学者，个人主页 7、CV 0、指标 0。 新增数学交叉研究中心的教研人员入口，并以出版方与 OpenAlex 复核王枫的代表作。院系、研究中心跨聘关系及未公开方向人员继续待核。 跨校核对确认 Hjalte Axel Frellesvig 现任物理学院青年教授及博士生导师，原作分类积分关联的代数曲线和 K3 曲面。 本校整体名册仍待逐校核完全。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/8 个登记来源，14 条任职或方向待核。 已收录 10 位学者，个人主页 8、CV 1、指标 0。 新增数学交叉研究中心的教研人员入口，并以出版方与 OpenAlex 复核王枫的代表作。院系、研究中心跨聘关系及未公开方向人员继续待核。 跨校核对确认 Hjalte Axel Frellesvig 现任物理学院青年教授及博士生导师，原作分类积分关联的代数曲线和 K3 曲面。 本校整体名册仍待逐校核完全。 核现任数学交叉中心、数学高等研究院和数学科学学院可达个人档。数学科学学院总名册仍不可访问，位置与可达入口均保留。",
       "rosterLinks": [
         [
           "浙江大学王枫公开主页",
@@ -3384,6 +3392,14 @@
         [
           "浙江大学数学科学学院师资",
           "https://math.zju.edu.cn/szdw/list.htm"
+        ],
+        [
+          "数学科学学院 · 李奇睿现任及研究",
+          "https://mypage.zju.edu.cn/qrli"
+        ],
+        [
+          "浙江大学 · 数学高等研究院具名专长与任职",
+          "https://www.zju.edu.cn/2022/0706/c69344a2601798/page.htm"
         ],
         [
           "数学科学学院江文帅教师主页",
@@ -4694,8 +4710,8 @@
     },
     {
       "id": "zjnu",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/3 个登记来源，108 条任职或方向待核。 已收录 2 位学者，个人主页 0、CV 0、指标 1。 已查数学科学学院现任师资队伍、校方学术报告与近期出版社署名，确认复几何和整体微分几何。博士招生名单包含跨单位合作，个人归属仍需对照。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/4 个登记来源，108 条任职或方向待核。 已收录 2 位学者，个人主页 0、CV 0、指标 1。 已查数学科学学院现任师资队伍、校方学术报告与近期出版社署名，确认复几何和整体微分几何。博士招生名单包含跨单位合作，个人归属仍需对照。 沿用数学科学学院现任人员与公开代数几何研究范围。未给个人专长的老师和合作导师保留原记录。",
       "rosterLinks": [
         [
           "数学科学学院师资队伍",
@@ -4703,6 +4719,10 @@
         ],
         [
           "数学科学学院数学学科",
+          "https://sxxy.zjnu.edu.cn/2023/0922/c16670a447649/page.htm"
+        ],
+        [
+          "数学科学学院 · 数学学科背景与团队方向",
           "https://sxxy.zjnu.edu.cn/2023/0922/c16670a447649/page.htm"
         ],
         [
@@ -5022,12 +5042,16 @@
     },
     {
       "id": "hit",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/3 个登记来源，7 条任职或方向待核。 已收录 2 位学者，个人主页 0、CV 0、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/4 个登记来源，7 条任职或方向待核。 已收录 2 位学者，个人主页 0、CV 0、指标 0。 沿用官方教授与副教授的具名任职和研究方向。计算代数几何与几何分析已确认，宽泛跨专业标签仍留原范围。",
       "rosterLinks": [
         [
           "数学学院副教授",
           "https://math.hit.edu.cn/fjs/list.htm"
+        ],
+        [
+          "数学学院 · 教授名录及具名研究方向",
+          "https://math.hit.edu.cn/js/list.htm"
         ],
         [
           "数学学院教授",
@@ -5574,8 +5598,8 @@
     },
     {
       "id": "shanghai-university",
-      "coverage": "sample",
-      "coverageNote": "已解析 3/5 个登记来源，89 条任职或方向待核。 已收录 3 位学者，个人主页 3、CV 0、指标 0。 已核录数学系教授、副教授和讲师三栏的公开姓名。分栏重复和缺少个人方向的记录仍待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 3/6 个登记来源，89 条任职或方向待核。 已收录 3 位学者，个人主页 3、CV 0、指标 0。 已核录数学系教授、副教授和讲师三栏的公开姓名。分栏重复和缺少个人方向的记录仍待核。 沿用数学系教授、副教授、讲师三个级别，与学院公开研究领域和已有几何任职交叉。",
       "rosterLinks": [
         [
           "理学院数学系师资力量",
@@ -5596,6 +5620,10 @@
         [
           "理学院教师队伍",
           "https://scicol.shu.edu.cn/szdw/jsdw.htm"
+        ],
+        [
+          "理学院数学系 · 研究方向与研究生教育",
+          "https://math.shu.edu.cn/rcpy/yjsjy.htm"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -8478,8 +8506,8 @@
     },
     {
       "id": "nju",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，13 条任职或方向待核。 已收录 9 位学者，个人主页 0、CV 0、指标 0。 已读取数学系按拼音排列的中文现任师资目录。方向空白的教师、独立中心和其他院系合聘范围仍待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/5 个登记来源，13 条任职或方向待核。 已收录 10 位学者，个人主页 0、CV 0、指标 0。 已读取数学系按拼音排列的中文现任师资目录。方向空白的教师、独立中心和其他院系合聘范围仍待核。 采用数学系正式名册与学院按拼音的现任人员及具名具体研究。黄鹏飞在两入口的任职标签差异已登记。",
       "rosterLinks": [
         [
           "Department of mathematics",
@@ -8495,6 +8523,10 @@
         ],
         [
           "数学学院教师队伍",
+          "https://math.nju.edu.cn/sxxx/jzyg/apypl/index.html"
+        ],
+        [
+          "数学学院 · 教师队伍及本人研究方向",
           "https://math.nju.edu.cn/sxxx/jzyg/apypl/index.html"
         ]
       ],
@@ -9206,8 +9238,8 @@
     },
     {
       "id": "bit",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，33 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 0、指标 0。 已核录数学与统计学院数学系官方中文名册的 35 人。另查代数李理论与分析实验室并用个人页核实几何学者，其余教师细分方向与研究中心的共同任职仍待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/5 个登记来源，33 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 0、指标 0。 已核录数学与统计学院数学系官方中文名册的 35 人。另查代数李理论与分析实验室并用个人页核实几何学者，其余教师细分方向与研究中心的共同任职仍待核。 沿用中文数学系现任具名主要教师与个人方向证据。系级名册另有站点访问问题，已解析的读取记录和当前校方个人档仍可用。",
       "rosterLinks": [
         [
           "数学与统计学院 · 数学系师资",
@@ -9224,6 +9256,10 @@
         [
           "数学与统计学院师资机构目录",
           "https://math.bit.edu.cn/szdw/jgml/index.htm"
+        ],
+        [
+          "数学系 · 个人档案示例与现任研究交叉",
+          "https://math.bit.edu.cn/szdw/jgml/sxx/xx/index.htm"
         ]
       ],
       "checkedAt": "2026-11-24"
@@ -9670,12 +9706,16 @@
     },
     {
       "id": "ucas",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/5 个登记来源，67 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 0、指标 1。 已查看数学科学学院相关名录及校级个人页，核对两位教师的教授任职与研究方向。中科院相关院所双聘和院系覆盖仍待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/6 个登记来源，67 条任职或方向待核。 已收录 2 位学者，个人主页 2、CV 0、指标 1。 已查看数学科学学院相关名录及校级个人页，核对两位教师的教授任职与研究方向。中科院相关院所双聘和院系覆盖仍待核。 沿用研究生院数学专任、分析数学与微分方程和几何拓扑教研室。院所与大学只有公开具名授课和任职锚点时才建立关联。",
       "rosterLinks": [
         [
           "师资队伍",
           "https://math.ucas.ac.cn/szdw"
+        ],
+        [
+          "数学科学学院 · 教研室与几何拓扑",
+          "https://math.ucas.ac.cn/index.php/zh-CN/about/jiaoyanshi"
         ],
         [
           "数学科学学院教研室",
@@ -9962,9 +10002,13 @@
     },
     {
       "id": "ntu-taiwan",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，3 条任职或方向待核。 已收录 17 位学者，个人主页 0、CV 0、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/2 个登记来源，3 条任职或方向待核。 已收录 17 位学者，个人主页 0、CV 0、指标 0。 沿用數學系專任、特聘與合聘的具名專長，校外教師的歸属以現任來源為準。",
       "rosterLinks": [
+        [
+          "臺大數學系 · 研究領域",
+          "https://www.math.ntu.edu.tw/fields"
+        ],
         [
           "数学系或所属学院人员入口",
           "https://www.math.ntu.edu.tw/people/faculties"
@@ -11102,11 +11146,15 @@
     },
     {
       "id": "bnu",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/2 个登记来源，11 条任职或方向待核。 已收录 4 位学者，个人主页 4、CV 0、指标 0。 已查几何教研室个人页以及方程组交叉方向，并核实公开论文计数口径。还需对账校区和研究中心的相关任职。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/3 个登记来源，11 条任职或方向待核。 已收录 5 位学者，个人主页 4、CV 0、指标 0。 已查几何教研室个人页以及方程组交叉方向，并核实公开论文计数口径。还需对账校区和研究中心的相关任职。 校级数学专任与学院几何拓扑教研室交叉，用具名职务、专长或公开成果确认。",
       "rosterLinks": [
         [
           "北京师范大学数学科学学院",
+          "https://math.bnu.edu.cn/jzg/bmfl/jhjys/index.htm"
+        ],
+        [
+          "数学科学学院 · 几何教研室教师",
           "https://math.bnu.edu.cn/jzg/bmfl/jhjys/index.htm"
         ],
         [
@@ -12170,9 +12218,21 @@
     },
     {
       "id": "sysu",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/1 个登记来源，2 条任职或方向待核。 已收录 6 位学者，个人主页 0、CV 0、指标 0。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/4 个登记来源，2 条任职或方向待核。 已收录 10 位学者，个人主页 0、CV 0、指标 0。 交叉珠海和广州两校区数学名册，以及广州 2026 几何与代数组。广州部分分页直读受限，具名研究及职级用校方公开索引与研究页交叉。",
       "rosterLinks": [
+        [
+          "广州数学学院 · 2026 年几何与代数团队",
+          "https://math.sysu.edu.cn/article/3966"
+        ],
+        [
+          "数学学院广州校区 · 副教授",
+          "https://math.sysu.edu.cn/associate-professors"
+        ],
+        [
+          "数学学院广州校区 · 教授",
+          "https://math.sysu.edu.cn/professors"
+        ],
         [
           "珠海数学学院师资目录（广州需另核）",
           "https://mathzh.sysu.edu.cn/faculty"
@@ -12538,8 +12598,8 @@
     },
     {
       "id": "tohoku",
-      "coverage": "sample",
-      "coverageNote": "已解析 2/3 个登记来源，14 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 1、指标 0。 已查 MCCS 数学人员、理学院数学和校级日语科研门户。已核对复几何及代数几何人员与机构公开论文统计，其他研究组及合聘待核。",
+      "coverage": "overview",
+      "coverageNote": "已解析 2/4 个登记来源，14 条任职或方向待核。 已收录 4 位学者，个人主页 2、CV 2、指标 0。 已查 MCCS 数学人员、理学院数学和校级日语科研门户。已核对复几何及代数几何人员与机构公开论文统计，其他研究组及合聘待核。 数学理学部、信息科学应用／纯粹数学教室与全校数学共创中心交叉，异名和旧个人职级以可见的当期院系与 CV 为准。",
       "rosterLinks": [
         [
           "MCCS · 東北大学の数学の人たち",
@@ -12548,6 +12608,10 @@
         [
           "数学系（ 数学科・数学専攻 ）｜東北大学理学部｜受験生の方へ",
           "https://www.sci.tohoku.ac.jp/examinee/dep_08.html"
+        ],
+        [
+          "GSIS Mathematics · People and Research Specialization",
+          "https://www.math.is.tohoku.ac.jp/english/people/index.html"
         ],
         [
           "数学系或所属学院人员入口",
@@ -13510,8 +13574,8 @@
     },
     {
       "id": "xjtu",
-      "coverage": "sample",
-      "coverageNote": "已解析 1/4 个登记来源，2 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 0、指标 0。 已提取现任数学系中文名录的人名和个人页链接。英文 Professors 页面未显示完整名单，教授职级与校内外研究单位待逐人对账。",
+      "coverage": "overview",
+      "coverageNote": "已解析 1/5 个登记来源，2 条任职或方向待核。 已收录 1 位学者，个人主页 1、CV 0、指标 0。 已提取现任数学系中文名录的人名和个人页链接。英文 Professors 页面未显示完整名单，教授职级与校内外研究单位待逐人对账。 对照数学系教师姓名、院系介绍中的正式职级及李东升具名几何分析专长。英文网站未显示完整名单，按中文入口核。",
       "rosterLinks": [
         [
           "数学系-西安交通大学数学与统计学院",
@@ -13528,6 +13592,10 @@
         [
           "数学系或所属学院人员入口",
           "https://faculty-en.xjtu.edu.cn/discipline_teacher.jsp?id=2744&lang=en&st=0&urltype=tsites.DisciplineTeacherList&wbtreeid=1031"
+        ],
+        [
+          "数学与统计学院 · 数学系现任教研及研究方向",
+          "https://math.xjtu.edu.cn/jgsz/xszx/sxx.htm"
         ]
       ],
       "checkedAt": "2026-11-23"
@@ -20624,6 +20692,47 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-786027d1b535",
+      "name": "卢广存",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "bnu",
+          "department": "数学科学学院",
+          "title": "教授",
+          "url": "https://math.bnu.edu.cn/jzg/bmfl/jhjys/212980.htm",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "微分几何、辛几何、Gromov–Witten 不变量和非线性分析"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "微分几何、辛几何、Gromov–Witten 不变量和非线性分析",
+          "url": "https://math.bnu.edu.cn/jzg/bmfl/jhjys/212980.htm"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -62555,6 +62664,48 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-141e07bb5a59",
+      "name": "黄鹏飞",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "nju",
+          "department": "数学学院",
+          "title": "研究员（至诚青年教授）",
+          "url": "https://math.nju.edu.cn/jzyg/apypl/20250902/i336232.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [
+        "代数几何、微分几何、非阿贝尔 Hodge 理论及数学物理"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "代数几何、微分几何、非阿贝尔 Hodge 理论及数学物理",
+          "url": "https://math.nju.edu.cn/jzyg/apypl/20250902/i336232.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "aaron-greicius",
       "name": "Aaron Greicius",
       "aliases": [],
@@ -92975,6 +93126,48 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-54ebb5c5580d",
+      "name": "高云",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sjtu",
+          "department": "数学科学学院",
+          "title": "副教授",
+          "url": "https://zhiyuan.sjtu.edu.cn/html/zhiyuan/faculty_view.php?id=709",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex"
+      ],
+      "tags": [
+        "代数几何、复几何、全纯映射和有界对称域"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "代数几何、复几何、全纯映射和有界对称域",
+          "url": "https://math.szu.edu.cn/info/1050/4460.htm"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "andrea-carlo-giuseppe-mennucci",
       "name": "Andrea Carlo Giuseppe Mennucci",
       "aliases": [],
@@ -98733,6 +98926,47 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-a8eebc0db789",
+      "name": "宋雷",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sysu",
+          "department": "数学学院（广州校区）",
+          "title": "教授",
+          "url": "https://math.sysu.edu.cn/teacher/559",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [
+        "代数几何"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "代数几何",
+          "url": "https://math.sysu.edu.cn/teacher/559"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "person-93f8e74af986",
       "name": "张磊",
       "aliases": [],
@@ -98815,6 +99049,47 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-911c3721688f",
+      "name": "朱熹平",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sysu",
+          "department": "数学学院（广州校区）",
+          "title": "教授",
+          "url": "https://math.sysu.edu.cn/teacher/642",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "微分几何、几何分析、黎曼几何与 Ricci 流"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "微分几何、几何分析、黎曼几何与 Ricci 流",
+          "url": "https://math.sysu.edu.cn/teacher/642"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "person-0758e9be836a",
       "name": "李铎",
       "aliases": [],
@@ -98858,6 +99133,47 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-43218874ce87",
+      "name": "胡建勋",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sysu",
+          "department": "数学学院（广州校区）",
+          "title": "教授",
+          "url": "https://math.sysu.edu.cn/professors",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "微分几何、辛几何、Gromov–Witten 不变量与数学物理"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "微分几何、辛几何、Gromov–Witten 不变量与数学物理",
+          "url": "https://math.sysu.edu.cn/teacher/484"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -98945,6 +99261,47 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-9113ab832ed2",
+      "name": "黄显涛",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "sysu",
+          "department": "数学学院（广州校区）",
+          "title": "教授",
+          "url": "https://math.sysu.edu.cn/professors",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "微分几何、几何分析、Ricci 曲率与几何流"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "微分几何、几何分析、Ricci 曲率与几何流",
+          "url": "https://math.sysu.edu.cn/teacher/2744"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -99588,6 +99945,84 @@
       "recordStatus": "directory"
     },
     {
+      "id": "junya-takahashi",
+      "name": "Junya Takahashi",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "tohoku",
+          "department": "Graduate School of Information Sciences · Mathematics",
+          "title": "Assistant Professor",
+          "url": "https://www.math.is.tohoku.ac.jp/english/people/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, spectral geometry and collapsing of Riemannian manifolds",
+          "url": "https://www.math.is.tohoku.ac.jp/english/people/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "kei-funano",
+      "name": "Kei Funano",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "tohoku",
+          "department": "Graduate School of Information Sciences · Mathematics",
+          "title": "Associate Professor",
+          "url": "https://www.math.is.tohoku.ac.jp/english/people/index.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry, especially Riemannian geometry, spectral geometry and quantitative geometry",
+          "url": "https://www.math.is.tohoku.ac.jp/english/people/index.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "person-080a81a4b16f",
       "name": "松村 慎一",
       "aliases": [
@@ -99651,6 +100086,49 @@
         }
       ],
       "checkedAt": "2026-11-24",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-fa8bf3e02e0b",
+      "name": "高橋 良輔",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "tohoku",
+          "department": "大学院理学研究科 数学専攻",
+          "title": "准教授",
+          "url": "https://www.sci.tohoku.ac.jp/examinee/dep_08.html",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "complex",
+        "differential"
+      ],
+      "tags": [
+        "複素幾何、微分幾何、幾何解析、代数幾何および Kähler 幾何"
+      ],
+      "homepage": "https://sites.google.com/view/ryosuke-takahashi/",
+      "homepageStatus": null,
+      "cvUrl": "https://sites.google.com/view/ryosuke-takahashi/cv",
+      "cvType": null,
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "複素幾何、微分幾何、幾何解析、代数幾何および Kähler 幾何",
+          "url": "https://sites.google.com/view/ryosuke-takahashi/"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -129655,6 +130133,47 @@
       "recordStatus": "directory"
     },
     {
+      "id": "person-88e329a3f82b",
+      "name": "刘一峰",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "zju",
+          "department": "数学高等研究院",
+          "title": "求是讲席教授",
+          "url": "https://liuyf0719.github.io/assets/Liu_Yifeng_CV_2601.pdf",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic"
+      ],
+      "tags": [
+        "代数几何、算术几何、代数数论和自守形式"
+      ],
+      "homepage": "https://liuyf0719.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://liuyf0719.github.io/assets/Liu_Yifeng_CV_2601.pdf",
+      "cvType": "pdf",
+      "cvStatus": null,
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "代数几何、算术几何、代数数论和自守形式",
+          "url": "https://www.zju.edu.cn/2022/0706/c69344a2601798/page.htm"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "person-e15d590150e5",
       "name": "吴洁",
       "aliases": [],
@@ -129734,6 +130253,47 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-6fae3c8f809c",
+      "name": "李奇睿",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "zju",
+          "department": "数学科学学院",
+          "title": "长聘副教授",
+          "url": "https://mypage.zju.edu.cn/qrli",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [
+        "微分几何、几何分析、非线性偏微分方程"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "微分几何、几何分析、非线性偏微分方程",
+          "url": "https://mypage.zju.edu.cn/qrli"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
@@ -129933,6 +130493,48 @@
         }
       ],
       "checkedAt": "2026-11-23",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "person-689418735c3e",
+      "name": "阮勇斌",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "zju",
+          "department": "数学高等研究院",
+          "title": "教授",
+          "url": "https://news.hnu.edu.cn/info/1004/39635.htm",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "algebraic",
+        "differential"
+      ],
+      "tags": [
+        "微分几何、辛几何、代数几何、Calabi–Yau 几何与 Gromov–Witten 理论"
+      ],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": null,
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [],
+      "directoryEvidence": [
+        {
+          "text": "微分几何、辛几何、代数几何、Calabi–Yau 几何与 Gromov–Witten 理论",
+          "url": "https://www.zju.edu.cn/2021/1122/c32708a2444000/pagem.htm"
+        }
+      ],
+      "checkedAt": "2026-11-30",
       "recordStatus": "directory"
     },
     {
