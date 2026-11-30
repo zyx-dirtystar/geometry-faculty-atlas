@@ -11891,7 +11891,7 @@
     {
       "id": "dtu",
       "coverage": "sample",
-      "coverageNote": "已解析 1/10 个登记来源，0 条任职或方向待核。 已收录 14 位学者，个人主页 12、CV 8、指标 1。 已提取 Section for Mathematics 的公开人员卡，核对研究门户中的微分几何和有限域代数曲线学者。其他数学研究组与跨院任职待对账。 从哥本哈根合作记录交叉确认 DTU 的 Hauberg、Feragen 与 Bærentzen，复核公开数学组及现任名单补 Markvorsen、Montanucci、Vedrana Andersen Dahl。完整跨院对账继续。 数学分部 12 张现任或荣休人员卡逐人有结论，补 Henriksen，确认 Gravesen 荣休。已保存 Visual Computing 官方名单，继续查该组及其它相关院系的公开人员。 核取 Compute 十个分部的官方分组入口，详存认知系统 49 条人员记录及相邻分部的具名研究人员卡。补 Peter Røgen、Georgios Arvanitidis、Lars Kai Hansen、Anders Bjorholm Dahl 和 Jeppe Revall Frisvad。明确记录 Visual Computing、科学计算、算法与认知系统教师的方向结论。物理 Faculty Plus 网页直读无人员正文，继续用分组和机构科研档交叉。",
+      "coverageNote": "已解析 1/14 个登记来源，0 条任职或方向待核。 已收录 17 位学者，个人主页 14、CV 10、指标 1。 已提取 Section for Mathematics 的公开人员卡，核对研究门户中的微分几何和有限域代数曲线学者。其他数学研究组与跨院任职待对账。 从哥本哈根合作记录交叉确认 DTU 的 Hauberg、Feragen 与 Bærentzen，复核公开数学组及现任名单补 Markvorsen、Montanucci、Vedrana Andersen Dahl。完整跨院对账继续。 数学分部 12 张现任或荣休人员卡逐人有结论，补 Henriksen，确认 Gravesen 荣休。已保存 Visual Computing 官方名单，继续查该组及其它相关院系的公开人员。 核取 Compute 十个分部的官方分组入口，详存认知系统 49 条人员记录及相邻分部的具名研究人员卡。补 Peter Røgen、Georgios Arvanitidis、Lars Kai Hansen、Anders Bjorholm Dahl 和 Jeppe Revall Frisvad。明确记录 Visual Computing、科学计算、算法与认知系统教师的方向结论。物理 Faculty Plus 网页直读无人员正文，继续用分组和机构科研档交叉。 从官方公开人员目录恢复计算机与应用数学 507 条、土木与机械 593 条、物理全员 361 条及物理 Faculty Plus 50 条。继续针对未核教师的 281 份具名任职档和 194 份可读作品目录审核研究方向；其中文章和简介均空的 79 个入口需补查。证实现任 Theodora Kontogianni、Nicki Skafte Detlefsen 和 Ulrik Lund Andersen 的几何原作。",
       "rosterLinks": [
         [
           "DTU Compute · People of Cognitive Systems",
@@ -11926,8 +11926,24 @@
           "https://www.compute.dtu.dk/Sections/Stat"
         ],
         [
+          "DTU Compute · full staff",
+          "https://www.compute.dtu.dk/About-us/Staff"
+        ],
+        [
+          "DTU Construct · full staff",
+          "https://construct.dtu.dk/About-us/staff"
+        ],
+        [
           "数学系或所属学院人员入口",
           "https://www.compute.dtu.dk/Sections/Math"
+        ],
+        [
+          "DTU Physics · full staff",
+          "https://physics.dtu.dk/About/staff/staff_list"
+        ],
+        [
+          "DTU Physics · Faculty Plus",
+          "https://physics.dtu.dk/About/staff/Faculty_Plus"
         ],
         [
           "DTU Compute · Visual Computing",
@@ -29877,6 +29893,52 @@
       "recordStatus": "directory"
     },
     {
+      "id": "nicki-skafte-detlefsen",
+      "name": "Nicki Skafte Detlefsen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Associate Professor of Cognitive Systems",
+          "url": "https://www.dtu.dk/english/person/nicki-skafte-detlefsen?id=77347",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://www.skaftenicki.dev/",
+      "homepageStatus": null,
+      "cvUrl": null,
+      "cvType": null,
+      "cvStatus": "独立 CV 待核对。",
+      "publicationsUrl": "https://orbit.dtu.dk/en/publications/deep-diffeomorphic-transformer-networks/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Deep Diffeomorphic Transformer Networks",
+          "year": 2018,
+          "url": "https://doi.org/10.1109/CVPR.2018.00463",
+          "type": "会议 DOI"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of diffeomorphic transformations and shape registration",
+          "url": "https://doi.org/10.1109/CVPR.2018.00463"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
       "id": "peter-beelen",
       "name": "Peter Beelen",
       "aliases": [],
@@ -30078,6 +30140,98 @@
         {
           "text": "Differential geometry and stochastic Riemannian geometry of data manifolds, geodesic kernels and geometric statistics",
           "url": "https://openaccess.thecvf.com/content_cvpr_2015/html/Feragen_Geodesic_Exponential_Kernels_2015_CVPR_paper.html"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "theodora-kontogianni",
+      "name": "Theodora Kontogianni",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Applied Mathematics and Computer Science",
+          "title": "Associate Professor of 3D Computer Vision",
+          "url": "https://www.dtu.dk/english/person/theodora-kontogianni?id=219202",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": "https://theodorakontogianni.github.io/",
+      "homepageStatus": null,
+      "cvUrl": "https://theodorakontogianni.github.io/Kontogianni_CV.pdf",
+      "cvType": "个人 PDF（较早版本）",
+      "cvStatus": null,
+      "publicationsUrl": "https://orbit.dtu.dk/en/persons/theodora-kontogianni/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "DualConvMesh-Net: Joint Geodesic and Euclidean Convolutions on 3D Meshes",
+          "year": 2020,
+          "url": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Schult_DualConvMesh-Net_Joint_Geodesic_and_Euclidean_Convolutions_on_3D_Meshes_CVPR_2020_paper.pdf",
+          "type": "会议公开原作"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Computational differential geometry of 3D surfaces, geodesic convolution on meshes and geometric data processing",
+          "url": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Schult_DualConvMesh-Net_Joint_Geodesic_and_Euclidean_Convolutions_on_3D_Meshes_CVPR_2020_paper.pdf"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "recordStatus": "directory"
+    },
+    {
+      "id": "ulrik-lund-andersen",
+      "name": "Ulrik Lund Andersen",
+      "aliases": [],
+      "affiliations": [
+        {
+          "schoolId": "dtu",
+          "department": "Department of Physics",
+          "title": "Professor of Quantum Optics and Quantum Information",
+          "url": "https://orbit.dtu.dk/en/persons/ulrik-lund-andersen/",
+          "type": "primary",
+          "checkedAt": "2026-11-30"
+        }
+      ],
+      "fields": [
+        "differential"
+      ],
+      "tags": [],
+      "homepage": null,
+      "homepageStatus": null,
+      "cvUrl": "https://findit.dtu.dk/cvuploads/6551/2016-12%20CV%2C%20Ulrik%20Lund%20Andersen.pdf",
+      "cvType": "校方存档个人 PDF（较早版本）",
+      "cvStatus": null,
+      "publicationsUrl": "https://orbit.dtu.dk/en/persons/ulrik-lund-andersen/",
+      "publicationCounts": [],
+      "opportunities": [],
+      "identityNote": "已从公开师资目录匹配任职与研究方向。作者 ID、文章计数和引用仍待核对。",
+      "metrics": [],
+      "identityUrl": null,
+      "papers": [
+        {
+          "title": "Even-odd splitting of the Gaussian quantum Fisher information: from symplectic geometry to metrology",
+          "year": 2026,
+          "url": "https://weizmann.elsevierpure.com/en/publications/even-odd-splitting-of-the-gaussian-quantum-fisher-information-fro/",
+          "type": "学校论文档"
+        }
+      ],
+      "directoryEvidence": [
+        {
+          "text": "Differential geometry and symplectic geometry of Gaussian quantum states, Fisher information decompositions",
+          "url": "https://weizmann.elsevierpure.com/en/publications/even-odd-splitting-of-the-gaussian-quantum-fisher-information-fro/"
         }
       ],
       "checkedAt": "2026-11-30",
